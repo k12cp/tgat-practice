@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121110">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>สนามซ้อม TGAT·TPAT</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* ธีม "กระดาษดำ + ปากกาไฮไลต์": เทาอุ่นชุดเดียว + สีเน้นสีเดียว (ไฮไลต์เหลือง) ใช้เฉพาะปุ่มหลัก/สิ่งที่เลือก
+   ไม่ใช้ gradient / เงา / glow · มุมมนน้อย · แบ่งส่วนด้วยเส้นบาง ไม่ห่อทุกอย่างเป็นการ์ด
+   คำศัพท์ใช้ตัวมีเชิงแบบพจนานุกรม · ตัวเลขใช้ mono · ทุกขนาดเป็น rem ให้ปุ่มซูมขยายทั้งแอป */
+:root {
+  --zoom: 1;
+  --bg: #121110; --s1: #1a1917; --s2: #23211e; --s3: #2f2c28; --line: #35322d;
+  --ink: #ede9e1; --muted: #a39d93;
+  --hi: #dcf25c; --on-hi: #1b1d08; --hi-soft: #262a12;
+  --pri: var(--hi); --pri-2: var(--hi); --pri-soft: var(--hi-soft); --teal: var(--hi); --teal-soft: var(--hi-soft);
+  --ok: #86cf8a; --ok-soft: #18231a; --bad: #f2806f; --bad-soft: #2c1a17; --amber: #e9b44c; --amber-soft: #2a2213;
+  --sans: "IBM Plex Sans Thai", "Noto Sans Thai", system-ui, sans-serif;
+  --serif: "Noto Serif Thai", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --r: .6rem;
+  --pen1: #ede9e1; --pen2: #dcf25c; --pen3: #f2806f;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+html { font-size: calc(100% * var(--zoom)); }
+html, body { margin: 0; background: var(--bg); color: var(--ink); }
+body { font-family: var(--sans); font-size: 1rem; line-height: 1.55; overscroll-behavior-y: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible + span, .seg input:focus-visible + span { outline: 2px solid var(--hi); outline-offset: 2px; }
+.ic { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.page { max-width: 36rem; margin: 0 auto; min-height: 100dvh; padding: env(safe-area-inset-top) max(1.1rem, env(safe-area-inset-right)) 0 max(1.1rem, env(safe-area-inset-left)); }
+
+/* ---------- ชิ้นส่วนร่วม ---------- */
+.topbar { position: sticky; top: 0; z-index: 5; background: var(--bg); display: flex; align-items: center; gap: .5rem; min-height: 3.5rem; padding-top: env(safe-area-inset-top); margin-top: calc(-1 * env(safe-area-inset-top)); border-bottom: 1px solid var(--line); margin-bottom: .5rem; }
+.topbar .title { flex: 1; min-width: 0; font-weight: 600; font-size: 1.05rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.topbar .sub { flex: 1; text-align: center; color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
+.ib { display: inline-grid; place-items: center; width: 2.9rem; height: 2.9rem; border-radius: var(--r); border: 0; background: transparent; color: var(--ink); margin-left: -.6rem; }
+.ib:active { background: var(--s2); }
+.ib:disabled { opacity: .35; cursor: default; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 3.4rem; padding: .6rem 1rem;
+  border-radius: var(--r); border: 1px solid var(--line); background: var(--s1); color: var(--ink); font-weight: 600; font-size: 1rem;
+  transition: background-color .15s, border-color .15s;
+}
+.btn:active:not(:disabled) { background: var(--s3); }
+.btn:disabled { opacity: .4; cursor: default; }
+.btn.pri, .btn.teal { background: var(--hi); border-color: var(--hi); color: var(--on-hi); }
+.btn.pri:active:not(:disabled), .btn.teal:active:not(:disabled) { background: #c6dc4f; }
+.btn.ok { border-color: var(--ok); color: var(--ok); }
+.btn.bad { border-color: var(--bad); color: var(--bad); }
+.btn.ghost { background: transparent; border-color: transparent; }
+.btn.sm { min-height: 2.9rem; font-size: .92rem; font-weight: 500; }
+.row { display: flex; gap: .6rem; }
+.row > * { flex: 1; }
+.card { background: var(--s1); border: 1px solid var(--line); border-radius: .9rem; padding: 1.1rem; }
+.label { font-size: .8rem; color: var(--muted); font-weight: 500; }
+.muted { color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.chip { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--line); background: transparent; border-radius: var(--r); padding: .45rem .8rem; min-height: 2.75rem; font-size: .93rem; transition: background-color .15s, border-color .15s; }
+.chip[aria-pressed="true"] { background: var(--hi-soft); border-color: var(--hi); color: var(--ink); }
+.chip .n { color: var(--muted); font-family: var(--mono); font-size: .78rem; font-variant-numeric: tabular-nums; }
+.seg { display: flex; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.seg > button, .seg > label { flex: 1; }
+.seg > * + * { border-left: 1px solid var(--line); }
+.seg > button { border: 0; background: none; min-height: 2.9rem; font-size: .92rem; color: var(--muted); }
+.seg > button[aria-pressed="true"] { background: var(--hi); color: var(--on-hi); font-weight: 600; }
+.seg input { position: absolute; opacity: 0; }
+.seg label span { display: block; text-align: center; padding: .5rem .3rem; min-height: 2.9rem; color: var(--muted); font-size: .95rem; }
+.seg label small { display: block; font-size: .72rem; font-weight: 400; }
+.seg input:checked + span { background: var(--hi); color: var(--on-hi); font-weight: 600; }
+.progress { height: 2px; background: var(--line); overflow: hidden; }
+.progress i { display: block; height: 100%; background: var(--ink); transition: width .25s ease-out; }
+.badge { display: inline-flex; align-items: center; font-size: .72rem; font-weight: 500; padding: 0 .4rem; border-radius: .3rem; border: 1px solid currentColor; line-height: 1.5; }
+.badge.e { color: var(--amber); }
+.badge.m { color: var(--ink); }
+.badge.s { color: var(--muted); }
+.toast { position: fixed; left: 50%; bottom: calc(7rem + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: .6rem 1rem; border-radius: var(--r); font-size: .95rem; z-index: 50; font-weight: 500; }
+
+/* ---------- หน้าแรก: ตัวเลขนับถอยหลังเป็นพาดหัว · รายการแบ่งด้วยเส้น ---------- */
+.hub-head { padding: 2rem 0 1.4rem; }
+.kicker { color: var(--muted); font-size: .88rem; }
+.cd { display: flex; align-items: flex-end; gap: .7rem; margin: .3rem 0 .6rem; }
+.cd-n { font-family: var(--mono); font-weight: 600; font-size: 4.6rem; line-height: .9; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.cd-u { font-size: 1.05rem; line-height: 1.3; padding-bottom: .2rem; }
+.streak-line { display: flex; align-items: center; gap: .4rem; margin: 0; color: var(--muted); font-size: .93rem; }
+.streak-line b { color: var(--ink); font-family: var(--mono); }
+.streak-line.on .ic { color: var(--amber); }
+.list { border-top: 1px solid var(--line); }
+.subj { display: flex; align-items: center; gap: 1rem; width: 100%; text-align: left; padding: 1.05rem 0; border: 0; border-bottom: 1px solid var(--line); background: none; }
+.subj:active { background: var(--s1); }
+.subj-tag { flex: none; width: 3.1rem; font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+.subj-body { flex: 1; display: grid; gap: .1rem; min-width: 0; }
+.subj b { font-size: 1.2rem; font-weight: 600; }
+.subj-meta { font-size: .85rem; color: var(--muted); }
+.section-label { margin: 2rem 0 .3rem; }
+.lrow { display: flex; align-items: center; gap: .8rem; width: 100%; min-height: 3.2rem; padding: .4rem 0; border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left; font-size: .95rem; }
+.lrow .ic { color: var(--muted); }
+.lrow > span { flex: 1; }
+button.lrow:active { background: var(--s1); }
+.zoom { display: flex; align-items: center; gap: .2rem; }
+.zoom .ib { margin: 0; border: 1px solid var(--line); width: 2.75rem; height: 2.75rem; }
+.zoom output { font-family: var(--mono); font-size: .85rem; min-width: 3.2rem; text-align: center; color: var(--muted); }
+.foot-note { font-size: .8rem; color: var(--muted); margin: 1.4rem 0 2rem; }
+
+/* ---------- ศัพท์ (เต็มจอ: แถบบน / เนื้อหา / ปุ่มล่างสำหรับนิ้วโป้ง) ---------- */
+#vocab.page { height: 100dvh; min-height: 0; display: flex; flex-direction: column; padding-bottom: 0; }
+#vocab main { flex: 1; overflow-y: auto; padding: .25rem 0 1rem; }
+#vocab footer { display: grid; gap: .6rem; padding: .75rem 0 calc(.9rem + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: var(--bg); }
+.h2 { font-size: .8rem; color: var(--muted); font-weight: 500; margin: 1.4rem 0 .5rem; }
+.sess { display: block; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); padding: .85rem 0; }
+.h2 + .sess { border-top: 1px solid var(--line); }
+.sess:active { background: var(--s1); }
+.sess .t { font-weight: 600; }
+.sess .m { color: var(--muted); font-size: .85rem; margin-top: .1rem; }
+.meter { height: 2px; background: var(--line); margin-top: .55rem; overflow: hidden; }
+.meter i { display: block; height: 100%; background: var(--ok); }
+.empty { color: var(--muted); padding: 2rem 0; display: grid; gap: .5rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.empty .ic { display: none; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stat { padding: .8rem 0 .7rem .8rem; }
+.stat:first-child { padding-left: 0; }
+.stat + .stat { border-left: 1px solid var(--line); }
+.stat b { display: block; font-family: var(--mono); font-weight: 600; font-size: 1.5rem; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.stat span { color: var(--muted); font-size: .75rem; }
+.wl { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.wl li { display: flex; gap: .6rem; align-items: center; padding: .65rem .4rem .65rem 0; border-bottom: 1px solid var(--line); }
+.wl .wd { flex: 1; min-width: 0; }
+.wl .w { font-family: var(--serif); font-weight: 600; }
+.wl .p { color: var(--muted); font-size: .8rem; font-style: italic; }
+.wl .th { font-size: .9rem; color: var(--muted); }
+.wl .sc { font-family: var(--mono); font-size: .8rem; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sc .p { font-style: normal; } .sc .r { color: var(--ok); } .sc .x { color: var(--bad); }
+.stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 1rem 0; touch-action: pan-y; position: relative; }
+.flash {
+  position: relative; width: 100%; min-height: 58%; border-radius: .9rem; background: var(--s1);
+  border: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 1.5rem; user-select: none; animation: pop .18s ease-out;
+}
+.flash.back { border-color: var(--muted); }
+.flash .big, .prompt .big { font-family: var(--serif); font-size: 2.3rem; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+.flash .th-big { font-size: 1.6rem; font-weight: 500; line-height: 1.45; }
+.flash .meta { display: flex; gap: .45rem; align-items: center; margin-top: .5rem; }
+.pos { color: var(--muted); font-family: var(--serif); font-style: italic; font-size: .95rem; }
+.flash .hint { position: absolute; bottom: 1rem; color: var(--muted); font-size: .8rem; }
+.flash .stamp { position: absolute; top: 1rem; font-weight: 600; font-size: .9rem; padding: .15rem .6rem; border-radius: .3rem; border: 1.5px solid; opacity: 0; transition: opacity .1s; }
+.flash .stamp.yes { left: 1rem; color: var(--ok); }
+.flash .stamp.no { right: 1rem; color: var(--bad); }
+.flash.go-r .stamp.yes, .flash.go-l .stamp.no { opacity: 1; }
+@keyframes pop { from { opacity: .3; } to { opacity: 1; } }
+.prompt { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 1rem .5rem; gap: .5rem; }
+.prompt .th-big { font-size: 1.6rem; font-weight: 500; }
+.opts { display: grid; gap: .5rem; }
+.opt { display: flex; align-items: center; gap: .8rem; text-align: left; min-height: 3.5rem; padding: .5rem .9rem; border-radius: var(--r); border: 1px solid var(--line); background: var(--s1); transition: background-color .15s, border-color .15s; }
+.opt:active { background: var(--s2); }
+.opt .bub, .choice .bub { flex: none; width: 1.2rem; color: var(--muted); font-family: var(--mono); font-weight: 500; font-size: .9rem; }
+.opt.ok { border-color: var(--ok); background: var(--ok-soft); } .opt.ok .bub { color: var(--ok); }
+.opt.bad { border-color: var(--bad); background: var(--bad-soft); } .opt.bad .bub { color: var(--bad); }
+/* text completion: อ่านบทความสบายตา · ช่องว่าง = เลขช่อง + ขีดเส้นใต้ · ช่องที่กำลังถามไฮไลต์ */
+.tc-title { font-family: var(--serif); font-size: 1.2rem; margin: .6rem 0 .3rem; }
+.passage { font-size: 1.02rem; line-height: 1.95; margin: 0 0 .8rem; }
+.blank { border-bottom: 1.5px solid var(--muted); padding: 0 .2rem; white-space: nowrap; font-weight: 600; }
+.blank i { font-style: normal; font-family: var(--mono); font-size: .72rem; color: var(--muted); margin-right: .25rem; vertical-align: .15em; }
+.blank.cur { background: var(--hi); border-color: var(--hi); color: var(--on-hi); border-radius: .25rem .25rem 0 0; }
+.blank.cur i { color: var(--on-hi); }
+.blank.ok { color: var(--ok); border-color: var(--ok); } .blank.bad { color: var(--bad); border-color: var(--bad); }
+.seg > button:disabled { opacity: .45; cursor: default; line-height: 1.2; }
+.seg small { font-size: .7rem; }
+/* grammar: ประโยคโจทย์ตัวใหญ่ · สีโครงประโยคตอนเฉลย ประธาน/V. แท้/กรรม · ตัวเลือกที่ขั้นคิดตัดทิ้งจะจาง */
+.gq { font-size: 1.15rem; line-height: 1.95; margin: .8rem 0 .4rem; }
+.g-s, .g-v, .g-o { border-bottom: 2px solid; }
+.g-s { color: #8fb8f0; } .g-v { color: var(--bad); } .g-o { color: var(--ok); }
+.gstep { display: grid; gap: .45rem; padding: .7rem 0; border-top: 1px solid var(--line); margin-top: .5rem; }
+.gstep.done { color: var(--muted); font-size: .9rem; padding: .45rem 0; margin: 0; }
+.gstep .r { color: var(--ok); } .gstep .x { color: var(--bad); }
+.doc details { border-bottom: 1px solid var(--line); }
+.doc summary { cursor: pointer; font-weight: 600; padding: .85rem 0; min-height: 2.75rem; list-style: none; display: flex; justify-content: space-between; gap: .5rem; }
+.doc summary::-webkit-details-marker { display: none; }
+.doc summary::after { content: "+"; color: var(--muted); font-family: var(--mono); } .doc details[open] summary::after { content: "−"; }
+.doc details > div { padding-bottom: .8rem; }
+.doc p, .doc li { line-height: 1.75; }
+.doc p { margin: .4rem 0; } .doc ul, .doc ol { margin: .3rem 0; padding-left: 1.3rem; }
+.doc li.sub { list-style: none; margin-left: .2rem; color: var(--muted); } .doc li.sub::before { content: "– "; }
+.doc b { color: var(--hi); font-weight: 600; } .doc i { font-family: var(--serif); }
+.doc blockquote { margin: .6rem 0; padding: .3rem .8rem; border-left: 3px solid var(--line); color: var(--muted); }
+.tbl { overflow-x: auto; margin: .5rem 0; } .tbl table { border-collapse: collapse; font-size: .88rem; min-width: 100%; }
+.tbl td { border-bottom: 1px solid var(--line); padding: .45rem .5rem .45rem 0; vertical-align: top; } .tbl tr:first-child td { color: var(--muted); font-size: .8rem; }
+.opt.cut { opacity: .35; text-decoration: line-through; }
+.big-score { font-family: var(--mono); font-size: 3.6rem; font-weight: 600; margin: 1.5rem 0 0; font-variant-numeric: tabular-nums; text-align: center; }
+.center { text-align: center; }
+
+/* ---------- อนุกรม TGAT2 ---------- */
+#series { padding-bottom: calc(2rem + env(safe-area-inset-bottom)); }
+#series > section { display: grid; gap: 1rem; }
+#series h2 { font-size: 1.3rem; margin: 0; }
+.field { display: grid; gap: .4rem; border: 0; margin: 0; padding: 0; min-width: 0; }
+input[type=text] { font: inherit; font-family: var(--mono); padding: .65rem .85rem; min-height: 3rem; border: 1px solid var(--line); border-radius: var(--r); background: var(--bg); color: var(--ink); width: 100%; }
+.drill-entry { display: flex; align-items: center; gap: .9rem; width: 100%; text-align: left; padding: .9rem 0; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: transparent; }
+.drill-entry span { display: grid; flex: 1; }
+.drill-entry small { color: var(--muted); font-size: .85rem; }
+.bar { display: flex; justify-content: space-between; align-items: center; gap: .5rem; font-size: .9rem; color: var(--muted); }
+.timer { font-family: var(--mono); font-size: 1.15rem; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.timer.over { color: var(--bad); } .timer.paused { color: var(--muted); }
+.seq { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; align-items: baseline; }
+.seq b { font-family: var(--mono); font-weight: 600; font-size: 1.55rem; font-variant-numeric: tabular-nums; }
+.seq b.hole { color: var(--on-hi); background: var(--hi); padding: 0 .5rem; border-radius: .3rem; min-width: 2.2rem; text-align: center; }
+.choices { display: grid; gap: .5rem; }
+.choice { display: flex; align-items: center; gap: .9rem; text-align: left; width: 100%; padding: .5rem .9rem; min-height: 3.4rem; border-radius: var(--r); border: 1px solid var(--line); background: var(--bg); transition: background-color .15s, border-color .15s; }
+.choice:active:not(:disabled) { background: var(--s2); }
+.choice .val { font-family: var(--mono); font-weight: 600; font-size: 1.3rem; font-variant-numeric: tabular-nums; }
+.choice.picked { border-color: var(--ink); } .choice.picked .bub { color: var(--ink); }
+.choice.right { border-color: var(--ok); background: var(--ok-soft); } .choice.right .bub { color: var(--ok); }
+.choice.wrong { border-color: var(--bad); background: var(--bad-soft); }
+.choice:disabled { cursor: default; }
+.fb { padding: .2rem 0 .2rem .9rem; display: grid; gap: .3rem; border-left: 3px solid; }
+.fb.ok { border-color: var(--ok); } .fb.bad { border-color: var(--bad); }
+.fb .tip, .kbd { color: var(--muted); font-size: .88rem; }
+.score { font-family: var(--mono); font-size: 3rem; font-weight: 600; line-height: 1; }
+.rstats { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .6rem; }
+.rstats div { display: grid; gap: .1rem; }
+.rstats b { font-family: var(--mono); font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.review { display: grid; gap: .75rem; }
+.review .item { border-top: 1px solid var(--line); padding-top: .75rem; display: grid; gap: .35rem; }
+.review .item:first-child { border-top: 0; padding-top: 0; }
+.review .seq b { font-size: 1.05rem; }
+.pill { display: inline-block; font-size: .8rem; padding: .1rem .5rem; border-radius: .3rem; border: 1px solid var(--bad); color: var(--bad); }
+.hist { margin: 0; padding: 0; list-style: none; display: grid; gap: .3rem; font-size: .9rem; color: var(--muted); }
+.hist li { display: flex; justify-content: space-between; gap: .5rem; font-variant-numeric: tabular-nums; }
+#quiz { position: relative; }
+/* ปุ่มจบ/ข้อถัดไป ติดล่างจอเสมอ ไม่ต้องเลื่อนหาหลังตอบ */
+.qfoot { position: sticky; bottom: 0; z-index: 2; background: var(--s1); margin: 0 -1.1rem -1.1rem; padding: .6rem 1.1rem calc(.8rem + env(safe-area-inset-bottom)); border-radius: 0 0 .9rem .9rem; border-top: 1px solid var(--line); }
+.tapnext { position: fixed; inset: 0; z-index: 4; background: transparent; border: 0; }
+#pad { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; border-radius: .9rem; }
+#quiz.drawing #pad { pointer-events: auto; touch-action: none; cursor: crosshair; outline: 1px dashed var(--hi); outline-offset: -2px; }
+.tools { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.tool, .swatch { min-width: 2.75rem; min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center; gap: .35rem; padding: 0 .7rem; border-radius: var(--r); border: 1px solid var(--line); background: transparent; }
+.tool:disabled { opacity: .4; cursor: default; }
+#drawBtn[aria-pressed="true"] { background: var(--hi); border-color: var(--hi); color: var(--on-hi); font-weight: 600; }
+.swatch { padding: 0; } .swatch.eraser { padding: 0 .7rem; }
+.swatch i { width: 1.3rem; height: 1.3rem; border-radius: 50%; }
+.swatch[aria-pressed="true"] { border-color: var(--ink); }
+.grp { display: grid; gap: .6rem; }
+.grp-head { display: flex; justify-content: space-between; align-items: center; }
+.link { background: none; border: 0; color: var(--ink); text-decoration: underline; text-underline-offset: .2em; font-weight: 500; padding: .4rem 0; min-height: 2.75rem; }
+.pats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr)); gap: .45rem; }
+.pat { position: relative; cursor: pointer; }
+.pat input { position: absolute; opacity: 0; }
+.pat > span { display: grid; gap: .2rem; padding: .6rem .85rem; border: 1px solid var(--line); border-radius: var(--r); min-height: 2.75rem; }
+.pat code { font-family: var(--mono); font-size: .85rem; color: var(--muted); overflow-wrap: anywhere; }
+.pat input:checked + span { border-color: var(--hi); background: var(--hi-soft); }
+.pat input:checked + span b::before { content: "✓ "; color: var(--hi); }
+.pat input:focus-visible + span { outline: 2px solid var(--hi); outline-offset: 2px; }
+.sticky-go { position: sticky; bottom: 0; padding: .6rem 0 calc(.6rem + env(safe-area-inset-bottom)); background: var(--bg); z-index: 3; }
+.sticky-go .btn { width: 100%; }
+@media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-vol" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+  <symbol id="i-quiz" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-again" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-hash" viewBox="0 0 24 24"><path d="M4 9h16"/><path d="M4 15h16"/><path d="M10 3 8 21"/><path d="m16 3-2 18"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-5.9-2.4L3.3 16.8a2 2 0 0 1 3-2.8L8 15"/></symbol>
+</svg>
+
+<!-- ================= หน้าแรก ================= -->
+<div id="hub" class="page">
+  <header class="hub-head">
+    <div class="kicker">TGAT + TPAT3 · เสาร์ 30 ม.ค. 2570</div>
+    <div class="cd" id="countdown"><span class="cd-n" id="cdN"></span><span class="cd-u" id="cdU"></span></div>
+    <p class="streak-line" id="streak"></p>
+  </header>
+  <button class="btn pri" id="resume" hidden style="width:100%;margin-bottom:1.2rem;justify-content:flex-start"></button>
+  <nav class="list" aria-label="วิชา">
+    <button class="subj" data-go="vocab">
+      <span class="subj-tag">TGAT1</span>
+      <span class="subj-body"><b>คลังศัพท์</b><span class="subj-meta" id="hubVocab"></span></span>
+      <svg class="ic muted"><use href="#i-chev"/></svg>
+    </button>
+    <button class="subj" data-go="tc">
+      <span class="subj-tag">TGAT1</span>
+      <span class="subj-body"><b>Text completion</b><span class="subj-meta" id="hubTC"></span></span>
+      <svg class="ic muted"><use href="#i-chev"/></svg>
+    </button>
+    <button class="subj" data-go="gram">
+      <span class="subj-tag">TGAT1</span>
+      <span class="subj-body"><b>Grammar</b><span class="subj-meta" id="hubGram"></span></span>
+      <svg class="ic muted"><use href="#i-chev"/></svg>
+    </button>
+    <button class="subj" data-go="series">
+      <span class="subj-tag">TGAT2</span>
+      <span class="subj-body"><b>อนุกรมตัวเลข</b><span class="subj-meta" id="hubSeries"></span></span>
+      <svg class="ic muted"><use href="#i-chev"/></svg>
+    </button>
+  </nav>
+
+  <div class="label section-label">ข้อมูลในเครื่อง</div>
+  <div class="lrow">
+    <span>ขนาดตัวอักษร</span>
+    <div class="zoom" role="group" aria-label="ขนาดตัวอักษร">
+      <button class="ib" id="zoomOut" aria-label="ลดขนาดตัวอักษร">ก−</button>
+      <output id="zoomVal" aria-live="polite">100%</output>
+      <button class="ib" id="zoomIn" aria-label="เพิ่มขนาดตัวอักษร">ก+</button>
+    </div>
+  </div>
+  <button class="lrow" id="install" hidden><svg class="ic"><use href="#i-phone"/></svg><span>ติดตั้งเป็นแอปในมือถือ</span></button>
+  <button class="lrow" id="copyAll"><svg class="ic"><use href="#i-copy"/></svg><span>คัดลอกผลทั้งหมดส่งให้ Claude</span></button>
+  <button class="lrow" id="exportAll"><svg class="ic"><use href="#i-down"/></svg><span>สำรองข้อมูลเป็นไฟล์</span></button>
+  <button class="lrow" id="importAll"><svg class="ic"><use href="#i-up"/></svg><span>กู้คืนจากไฟล์</span></button>
+  <p class="foot-note">โจทย์ในแอปเป็นแนวเลียนแบบ ไม่ใช่ข้อสอบจริง</p>
+</div>
+
+<!-- ================= ศัพท์ TGAT1 (vocab.js วาดลงที่นี่) ================= -->
+<div id="vocab" class="page" hidden></div>
+
+<!-- ================= อนุกรม TGAT2 ================= -->
+<div id="series" class="page" hidden>
+  <div class="topbar">
+    <button class="ib" data-back aria-label="กลับ"><svg class="ic"><use href="#i-back"/></svg></button>
+    <div class="title" id="seriesTitle">อนุกรมตัวเลข</div>
+  </div>
+
+  <section id="setup">
+    <div class="card" style="display:grid;gap:1rem">
+      <div>
+        <div class="label" style="color:var(--teal)">TGAT2 · อนุกรมตัวเลข</div>
+        <p class="kbd" style="margin:.25rem 0 0">หาจำนวนที่แทน ? · 5 ตัวเลือก · สนามจริงมีเวลา 45 วินาทีต่อข้อ</p>
+      </div>
+      <fieldset class="field">
+        <legend class="label">ระดับ</legend>
+        <div class="seg">
+          <label><input type="radio" name="lv" value="1"><span>ง่าย<small>ซ่อนตัวท้าย</small></span></label>
+          <label><input type="radio" name="lv" value="2" checked><span>กลาง<small>แนวสนามจริง</small></span></label>
+          <label><input type="radio" name="lv" value="3"><span>ยาก<small>ซ่อนกลางแถว</small></span></label>
+          <label><input type="radio" name="lv" value="0"><span>สุ่ม<small>ทุกระดับ</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="field">
+        <legend class="label">จำนวนข้อ</legend>
+        <div class="seg">
+          <label><input type="radio" name="n" value="10" checked><span>10</span></label>
+          <label><input type="radio" name="n" value="20"><span>20</span></label>
+          <label><input type="radio" name="n" value="40"><span>40</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="field">
+        <legend class="label">โหมด</legend>
+        <div class="seg">
+          <label><input type="radio" name="mode" value="learn" checked><span>ฝึก<small>เฉลยทันทีทีละข้อ</small></span></label>
+          <label><input type="radio" name="mode" value="exam"><span>สอบจริง<small>เฉลยตอนจบ</small></span></label>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label class="label" for="seed">เลขชุด (เว้นว่าง = สุ่มชุดใหม่ · ใส่เลขเดิม = ทำชุดเดิมซ้ำ)</label>
+        <input type="text" id="seed" inputmode="numeric" placeholder="เช่น 48213" autocomplete="off">
+      </div>
+    </div>
+    <button class="drill-entry" id="toDrill">
+      <svg class="ic" style="color:var(--teal)"><use href="#i-hand"/></svg>
+      <span><strong>ซ้อมมือ</strong><small>เลือกแพทเทิร์นที่อยากฝึกเอง · ไม่จับเวลา</small></span>
+      <svg class="ic muted"><use href="#i-chev"/></svg>
+    </button>
+    <div id="histBox" class="card" hidden>
+      <div class="label" style="margin-bottom:.5rem">ผล 5 ครั้งล่าสุด</div>
+      <ul class="hist" id="hist"></ul>
+    </div>
+    <div class="sticky-go"><button class="btn teal" id="start">เริ่มทำ</button></div>
+  </section>
+
+  <section id="drill" hidden>
+    <p class="kbd" style="margin:0">เลือกได้หลายแบบ · ไม่จับเวลา · ทำไปเรื่อยๆ จนกด "จบชุดนี้"</p>
+    <div class="grp">
+      <div class="grp-head"><span class="label">ออกสอบบ่อย</span><button class="link" data-all="common">เลือกทั้งกลุ่ม</button></div>
+      <div class="pats" id="pats-common"></div>
+    </div>
+    <div class="grp">
+      <div class="grp-head"><span class="label">แพทเทิร์นแหวก</span><button class="link" data-all="weird">เลือกทั้งกลุ่ม</button></div>
+      <div class="pats" id="pats-weird"></div>
+    </div>
+    <div class="sticky-go"><button class="btn teal" id="drillStart" disabled>เลือกแพทเทิร์นก่อน</button></div>
+  </section>
+
+  <section id="quiz" class="card" hidden>
+    <div class="bar">
+      <span id="qNo">ข้อ 1/10</span>
+      <span id="qTag"></span>
+      <span class="timer" id="timer" aria-label="เวลาที่เหลือ">00:00</span>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+    <canvas id="pad" aria-hidden="true"></canvas>
+    <div class="tools">
+      <button class="tool" id="drawBtn" aria-pressed="false">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        <span id="drawLbl">ทด</span>
+      </button>
+      <div class="tools" id="drawTools" hidden>
+        <button class="swatch" data-pen="--pen1" aria-label="ปากกาสีขาว" aria-pressed="true"><i style="background:var(--pen1)"></i></button>
+        <button class="swatch" data-pen="--pen2" aria-label="ปากกาสีม่วง" aria-pressed="false"><i style="background:var(--pen2)"></i></button>
+        <button class="swatch" data-pen="--pen3" aria-label="ปากกาสีแดง" aria-pressed="false"><i style="background:var(--pen3)"></i></button>
+        <button class="tool" id="undo" aria-label="ย้อนกลับ"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
+        <button class="tool" id="redo" aria-label="ทำซ้ำ"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button>
+        <button class="swatch tool eraser" data-pen="erase" aria-label="ยางลบ ลากตรงที่จะลบ" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/></svg><span>ยางลบ</span></button>
+      </div>
+    </div>
+    <div class="label">หาจำนวนที่แทน ?</div>
+    <div class="seq" id="seq" aria-live="polite"></div>
+    <div class="choices" id="choices"></div>
+    <div id="fb" hidden></div>
+    <div class="kbd">คีย์บอร์ด: กด 1–5 เพื่อตอบ · Enter ไปข้อถัดไป</div>
+    <div class="row qfoot">
+      <button class="btn ghost sm" id="quit">จบชุดนี้</button>
+      <button class="btn teal" id="next" hidden>ข้อถัดไป</button>
+    </div>
+  </section>
+
+  <section id="result" hidden>
+    <div class="card" style="display:grid;gap:1rem">
+      <div class="label" id="rTitle"></div>
+      <div class="score" id="rScore"></div>
+      <div class="rstats" id="rStats"></div>
+      <div id="rWeak"></div>
+    </div>
+    <div class="row">
+      <button class="btn teal" id="again"><svg class="ic"><use href="#i-again"/></svg>ชุดใหม่</button>
+      <button class="btn" id="copy"><svg class="ic"><use href="#i-copy"/></svg>ส่งให้ Claude</button>
+    </div>
+    <textarea id="copyBox" readonly hidden rows="3" style="width:100%;font:inherit;font-size:.85rem;background:var(--s1);color:var(--ink);border-radius:.8rem"></textarea>
+    <div class="card review" id="rList"></div>
+  </section>
+</div>
+
+<script src="gen.js" charset="utf-8"></script>
+<script src="words.js" charset="utf-8"></script>
+<script src="vocab-core.js" charset="utf-8"></script>
+<script src="streak.js" charset="utf-8"></script>
+<script src="passages.js" charset="utf-8"></script>
+<script src="gbank.js" charset="utf-8"></script>
+<script>
+// ================= ส่วนกลาง: ที่เก็บข้อมูล, การนำทาง, เครื่องมือ =================
+const $ = (id) => document.getElementById(id);
+const store = { // localStorage อาจใช้ไม่ได้ (โหมดส่วนตัว) — ต้องไม่ทำให้แอปพัง
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+const DATA_KEYS = ['tgat-vocab-v1', 'tgat-tc-v1', 'tgat-gram-v1', 'hist', 'done', 'zoom', 'streak'];
+const practiced = () => store.set('streak', Streak.mark(store.get('streak', null), Streak.key(new Date()))); // เรียกทุกครั้งที่ตอบข้อใดก็ได้
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const icon = (id, cls = '') => `<svg class="ic ${cls}"><use href="#i-${id}"/></svg>`;
+function toast(msg) {
+  const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; t.setAttribute('role', 'status');
+  document.body.append(t); setTimeout(() => t.remove(), 1800);
+}
+function showOnly(id) { for (const p of ['hub', 'vocab', 'series']) $(p).hidden = p !== id; window.scrollTo(0, 0); }
+
+// ปุ่มย้อนกลับของ Android = history.back(); แต่ละหน้าคือฟังก์ชันวาดหน้า เก็บเป็นกอง
+const stack = [];
+function nav(view, replace) {
+  if (replace) { stack[stack.length - 1] = view; history.replaceState({ d: stack.length }, ''); }
+  else { stack.push(view); history.pushState({ d: stack.length }, ''); }
+  view();
+}
+const back = () => history.back();
+addEventListener('popstate', () => {
+  if (stack.length > 1) stack.pop();
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  stack[stack.length - 1]();
+});
+document.addEventListener('click', (e) => { if (e.target.closest('[data-back]')) back(); });
+
+// ซูมตัวอักษรทั้งแอป
+const ZOOMS = [0.9, 1, 1.15, 1.3, 1.5, 1.75, 2];
+let zi = Math.max(0, ZOOMS.indexOf(store.get('zoom', 1)));
+function applyZoom() {
+  document.documentElement.style.setProperty('--zoom', ZOOMS[zi]);
+  $('zoomVal').textContent = Math.round(ZOOMS[zi] * 100) + '%'; store.set('zoom', ZOOMS[zi]);
+  $('zoomOut').disabled = zi === 0; $('zoomIn').disabled = zi === ZOOMS.length - 1;
+}
+$('zoomIn').onclick = () => { zi = Math.min(zi + 1, ZOOMS.length - 1); applyZoom(); };
+$('zoomOut').onclick = () => { zi = Math.max(zi - 1, 0); applyZoom(); };
+applyZoom();
+</script>
+<script src="series.js" charset="utf-8"></script>
+<script src="vocab.js" charset="utf-8"></script>
+<script src="textcomp.js" charset="utf-8"></script>
+<script src="grammar.js" charset="utf-8"></script>
+<script>
+// ================= หน้าแรก =================
+const EXAM = new Date(2027, 0, 30); // TGAT + TPAT3 วันเดียวกัน 30 ม.ค. 2570
+function hub() {
+  showOnly('hub');
+  const days = Math.ceil((EXAM - new Date().setHours(0, 0, 0, 0)) / 864e5);
+  $('countdown').hidden = days < 0;
+  $('cdN').textContent = days === 0 ? 'วันนี้' : days;
+  $('cdU').innerHTML = days === 0 ? 'วันสอบ<br>สู้ๆ' : 'วัน<br>ก่อนสอบ';
+  const st = store.get('streak', null), today = Streak.key(new Date()), n = Streak.current(st, today);
+  $('streak').className = 'streak-line' + (n ? ' on' : '');
+  $('streak').innerHTML = `${icon('flame')}<span>${n ? `ฝึกติดกัน <b>${n}</b> วัน${st.last === today ? '' : ' · วันนี้ยังไม่ได้ฝึก'}` : 'วันนี้ยังไม่ได้ฝึก'}${st?.best > 1 ? ` · ดีสุด ${st.best} วัน` : ''}</span>`;
+  const last = Vocab.last();
+  $('resume').hidden = !last;
+  if (last) $('resume').innerHTML = `${icon('play')}<span style="text-align:left;min-width:0"><span style="display:block">ฝึกศัพท์ต่อ</span><small style="font-weight:400;opacity:.85;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(last.name)}</small></span>`;
+  $('hubVocab').textContent = Vocab.summary();
+  $('hubSeries').textContent = Series.summary();
+  $('hubTC').textContent = TextComp.summary();
+  $('hubGram').textContent = Grammar.summary();
+  $('install').hidden = !installEvt;
+}
+let installEvt = null;
+addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; if (!$('hub').hidden) hub(); });
+$('install').onclick = async () => { installEvt.prompt(); await installEvt.userChoice; installEvt = null; hub(); };
+$('resume').onclick = () => Vocab.open(Vocab.last().id);
+document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => nav({ vocab: Vocab.home, tc: TextComp.setup, gram: Grammar.home, series: Series.setup }[b.dataset.go])));
+
+$('copyAll').onclick = () => {
+  const text = [Vocab.report(), TextComp.report(), Grammar.report(), Series.report()].filter(Boolean).join('\n\n') || 'ยังไม่มีผลฝึก';
+  navigator.clipboard.writeText(text).then(() => toast('คัดลอกแล้ว ไปวางในแชทได้เลย'), () => toast('คัดลอกไม่สำเร็จ'));
+};
+$('exportAll').onclick = () => {
+  const data = {}; for (const k of DATA_KEYS) { const v = localStorage.getItem(k); if (v !== null) data[k] = v; }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: 'tgat-practice', v: 1, data })], { type: 'application/json' }));
+  a.download = `tgat-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+};
+$('importAll').onclick = () => {
+  const inp = document.createElement('input');
+  inp.type = 'file'; inp.accept = '.json,application/json';
+  inp.onchange = async () => {
+    try {
+      const f = JSON.parse(await inp.files[0].text());
+      if (f.app !== 'tgat-practice' || typeof f.data !== 'object') throw 0;
+      if (!confirm('กู้คืนข้อมูลจากไฟล์นี้? ข้อมูลปัจจุบันในเครื่องจะถูกแทนที่')) return;
+      for (const k of DATA_KEYS) if (typeof f.data[k] === 'string') localStorage.setItem(k, f.data[k]);
+      location.reload();
+    } catch { toast('ไฟล์ไม่ถูกต้อง'); }
+  };
+  inp.click();
+};
+
+stack.push(hub);
+history.replaceState({ d: 1 }, '');
+hub();
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>
