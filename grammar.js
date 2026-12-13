@@ -46,19 +46,28 @@ const Grammar = (() => {
     on('[data-t]', (e) => { const i = +e.currentTarget.dataset.t; nav(() => tier(i)); });
   }
 
-  // หมวดความสำคัญ = หัวข้อ ### ลำดับที่ i ในส่วน "ลำดับความสำคัญ" ของ grammar-intro.txt · ด่านที่โชว์ = เลขในคอลัมน์ "อยู่ด่าน" ของตาราง
-  let introMd = null;
+  // หมวดความสำคัญ = หัวข้อ ### ลำดับที่ i ในส่วน "ลำดับความสำคัญ" ของ grammar-intro.js · ด่านที่โชว์ = เลขในคอลัมน์ "อยู่ด่าน" ของตาราง
+  const introMd = GRAMMAR_INTRO;
   const TIERS = [['ต้องเก็บ', 'ง่าย หรือ ออกเยอะ'], ['ควรเก็บ', 'ปานกลาง หรือ เจอบ้างแต่ไม่เยอะ'], ['เก็บไว้ก็ดี', 'ยาก หรือ ไม่ค่อยเจอ']];
-  const loadMd = async () => (introMd ||= await fetch('grammar-intro.txt').then((r) => (r.ok ? r.text() : Promise.reject())));
+  const loadMd = async () => introMd;
+  // บท = แถวในตารางของหมวด: | หัวข้อ | อยู่ด่าน | ทำไม | · d=0 คือยังไม่มีในแอป
   async function tier(i) {
     render(`${topbar(`<div class="title">${TIERS[i][0]}</div>`)}<main><p class="muted">กำลังโหลด…</p></main>`);
     let text;
     try { text = (await loadMd()).split(/^## /m).find((x) => x.startsWith('ลำดับความสำคัญ')).split(/^### /m)[i + 1]; } catch { return toast('โหลดหมวดไม่ได้'); }
-    const ds = [...new Set([...text.matchAll(/^\|[^|\n]*\|\s*(\d)/gm)].map((m) => +m[1]))].sort();
+    const chs = [...text.matchAll(/^\|([^|\n]*)\|([^|\n]*)\|([^|\n]*)\|/gm)]
+      .filter((r) => /^\s*(\d|ไม่มี)/.test(r[2]))
+      .map((r) => ({ name: r[1].trim().replace(/\*\*/g, ''), loc: r[2].trim(), why: r[3].trim(), d: +(r[2].match(/^\s*(\d)/) || [0, 0])[1] }));
+    const ds = [...new Set(chs.map((c) => c.d).filter(Boolean))].sort();
     render(`
     ${topbar(`<div class="title">${TIERS[i][0]} · ${TIERS[i][1]}</div>`)}
     <main>
-      <div class="doc">${md(text.slice(text.indexOf('\n')))}</div>
+      <div class="h2">บทเรียน · ${chs.length} บท</div>
+      ${chs.map((c, k) => `
+      <button class="sess" data-c="${k}"${c.d ? '' : ' disabled'}>
+        <div class="t">${k + 1}. ${esc(c.name)}</div>
+        <div class="m">${c.d ? `ด่าน ${esc(c.loc)}` : 'ยังไม่มีในแอป'} · ${inl(c.why)}</div>
+      </button>`).join('')}
       <div class="h2">ฝึกด่านที่อยู่ในหมวดนี้ · ${MODE[mode]}</div>
       ${ds.map((d) => { const p = pctOf(inLv(d)); return `
       <button class="sess" data-d="${d}">
@@ -66,14 +75,33 @@ const Grammar = (() => {
         <div class="m">${SUB[d]} · ${inLv(d).length} ข้อ${p === null ? '' : ` · ถูก ${p}%`}</div>
         <div class="meter"><i style="width:${p ?? 0}%"></i></div>
       </button>`; }).join('')}
-      <div class="h2">คำนำ · วิธีคิดและวิธีตัดตัวเลือก</div>
-      <div class="chips">${ds.map((d) => `<button class="chip" data-i="${d}">ด่าน ${d}</button>`).join('')}</div>
     </main>`);
+    on('[data-c]', (e) => { const c = chs[+e.currentTarget.dataset.c]; nav(() => chapter(c)); });
     on('[data-d]', (e) => { const d = +e.currentTarget.dataset.d; nav(() => (mode === 'learn' && !db.intro[d] ? intro(d) : play(d, pick(d)))); });
-    on('[data-i]', (e) => { const d = +e.currentTarget.dataset.i; nav(() => intro(d)); });
   }
 
-  // คำนำมาจาก grammar-intro.txt (ไฟล์เดียวกับที่ผู้ใช้ตรวจ) · แบ่งตามหัวข้อ "## " → d=0 ลำดับความสำคัญ, d=1–5 ด่าน
+  // เนื้อหาบท = หัวข้อ ### ในคำนำด่าน d ที่คอลัมน์ "อยู่ด่าน" ชี้ (ขั้น 1–2 / แบบ ก / ข้อยกเว้น)
+  function chapter(c) {
+    const parts = (introMd.split(/^## /m).find((x) => x.startsWith(`ด่าน ${c.d} `)) || '').split(/^### /m).slice(1);
+    const rest = c.loc.slice(1), g = rest.match(/แบบ (\S)/), s = rest.match(/ขั้น (\d)(?:–(\d))?/);
+    const keys = g ? [`แบบ ${g[1]}`] : rest.includes('ข้อยกเว้น') ? ['ข้อยกเว้น'] : s ? Array.from({ length: (s[2] || s[1]) - s[1] + 1 }, (_, j) => `ขั้นที่ ${+s[1] + j} `) : null;
+    // ไม่ระบุขั้น → เอาหัวข้อย่อยที่มีคำแรกของชื่อบท (เช่น parallel, used to) · ไม่เจอเลย = ทั้งด่าน
+    const kw = c.name.split(/ [(+/→]/)[0].toLowerCase();
+    const sel = keys ? parts.filter((p) => keys.some((k) => p.startsWith(k))) : parts.filter((p) => p.toLowerCase().includes(kw));
+    let body = md((sel.length ? sel : parts).map((p) => '### ' + p).join('\n'));
+    if (sel.length) body = body.replaceAll('<details>', '<details open>');
+    render(`${topbar(`<div class="title">${esc(c.name)}</div>`)}
+    <main>
+      <p class="muted" style="font-size:.85rem">ด่าน ${esc(c.loc)} · ${LV[c.d]} · ${inl(c.why)}</p>
+      <div class="doc">${body}</div>
+      <button class="sess" data-i="${c.d}"><div class="t">อ่านคำนำด่าน ${c.d} ทั้งหมด</div><div class="m">วิธีคิด · ตัดตัวเลือก · ตัวอย่าง · กับดัก</div></button>
+    </main>
+    <footer><button class="btn pri" id="go">${icon('play')}ฝึกด่าน ${c.d} · ${MODE[mode]}</button></footer>`);
+    on('[data-i]', () => nav(() => intro(c.d)));
+    on('#go', () => nav(() => play(c.d, pick(c.d))));
+  }
+
+  // คำนำมาจาก grammar-intro.js (ไฟล์เดียวกับที่ผู้ใช้ตรวจ) · แบ่งตามหัวข้อ "## " → d=0 ลำดับความสำคัญ, d=1–5 ด่าน
   async function intro(d) {
     render(`${topbar('<div class="title">คำนำ</div>')}<main class="doc"><p class="muted">กำลังโหลด…</p></main>`);
     try { await loadMd(); } catch { return toast('โหลดคำนำไม่ได้'); }
@@ -85,9 +113,9 @@ const Grammar = (() => {
     on('#go', () => { mode = 'learn'; nav(() => play(d, pick(d)), true); });
   }
 
+  const inl = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>').replace(/`(.+?)`/g, '<code>$1</code>');
   // markdown แบบย่อ: ### หัวข้อ, **หนา**, *เอียง*, ตาราง |, - และ 1. (บรรทัดย่อหน้า = ข้อย่อย), > , ---
   function md(src) {
-    const inl = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>').replace(/`(.+?)`/g, '<code>$1</code>');
     const out = [];
     let open = '';
     const close = () => { if (open) out.push(open); open = ''; };

@@ -2,6 +2,7 @@
 const Vocab = (() => {
   const { parse, shuffle, makeChoices } = VocabCore;
   const ALL = parse(VOCAB_CATS);
+  const SENT = VocabCore.parseSent(VSENT);
   const BY = new Map(ALL.map((x) => [x.w, x]));
   const CAT = Object.fromEntries(VOCAB_CATS.map((c) => [c.id, c]));
   const { SRC_LABEL } = VocabCore;
@@ -86,11 +87,13 @@ const Vocab = (() => {
   }
 
   // ---------- สร้าง session ----------
-  const pick = { cats: new Set(VOCAB_CATS.map((c) => c.id)), srcs: new Set(['e', 'm', 's']), count: 20 };
+  const pick = { cats: new Set(VOCAB_CATS.map((c) => c.id)), srcs: new Set(['e', 'm', 's']), count: 20, fresh: false };
   function createView() {
-    const pool = ALL.filter((x) => pick.cats.has(x.cat) && pick.srcs.has(x.src));
+    const used = new Set(db.sessions.flatMap((s) => s.words)); // คำที่อยู่ใน session ไหนก็ได้ (ลบ session แล้วคำกลับมาเป็นคำใหม่)
+    const pool = ALL.filter((x) => pick.cats.has(x.cat) && pick.srcs.has(x.src) && !(pick.fresh && used.has(x.w)));
     const n = pick.count === 0 ? pool.length : Math.min(pick.count, pool.length);
     const allOn = pick.cats.size === VOCAB_CATS.length;
+    const label = allOn ? 'ผสม' : [...pick.cats].map((c) => CAT[c].name.split(' ')[0]).join('+');
     render(`
     ${topbar('<div class="title">สร้าง session</div>')}
     <main>
@@ -103,19 +106,59 @@ const Vocab = (() => {
       <div class="chips">
         ${Object.entries(SRC_LABEL).map(([k, t]) => `<button class="chip" data-src="${k}" aria-pressed="${pick.srcs.has(k)}"><span class="badge ${k}">${t}</span></button>`).join('')}
       </div>
-      <div class="h2">จำนวนคำ</div>
+      <div class="h2">คำที่ใช้</div>
+      <div class="chips">
+        <button class="chip" id="fresh" aria-pressed="${pick.fresh}">เฉพาะคำที่ยังไม่เคยอยู่ใน session<span class="n">${ALL.length - used.size}</span></button>
+      </div>
+      <div class="h2">จำนวนคำ (สุ่ม)</div>
       <div class="seg">${[10, 20, 30, 50, 0].map((k) => `<button data-n="${k}" aria-pressed="${pick.count === k}">${k || 'ทั้งหมด'}</button>`).join('')}</div>
-      <p class="muted center" style="font-size:.9rem">${pick.cats.size ? `มีคำให้สุ่ม ${pool.length} คำ` : 'เลือกอย่างน้อย 1 หมวด'}</p>
+      <p class="muted center" style="font-size:.9rem">${pick.cats.size ? `มีคำให้เลือก ${pool.length} คำ` : 'เลือกอย่างน้อย 1 หมวด'}</p>
     </main>
-    <footer><button class="btn pri" id="go" ${n < 4 ? 'disabled' : ''}>${icon('check')}สร้าง session (${n} คำ)</button></footer>`);
+    <footer><div class="row">
+      <button class="btn" id="hand" ${pool.length ? '' : 'disabled'}>${icon('hand')}เลือกคำเอง</button>
+      <button class="btn pri" id="go" ${n < 4 ? 'disabled' : ''}>${icon('check')}สุ่ม ${n} คำ</button></div></footer>`);
+    on('#fresh', () => { pick.fresh = !pick.fresh; createView(); });
+    on('#hand', () => nav(() => handView(pool, label)));
     on('#mix', () => { allOn ? pick.cats.clear() : VOCAB_CATS.forEach((c) => pick.cats.add(c.id)); createView(); });
     on('[data-cat]', (e) => { const c = e.currentTarget.dataset.cat; pick.cats.has(c) ? pick.cats.delete(c) : pick.cats.add(c); createView(); });
     on('[data-src]', (e) => { const k = e.currentTarget.dataset.src; pick.srcs.has(k) ? pick.srcs.delete(k) : pick.srcs.add(k); createView(); });
     on('[data-n]', (e) => { pick.count = +e.currentTarget.dataset.n; createView(); });
     on('#go', () => {
       const words = shuffle(pool).slice(0, n).map((x) => x.w);
-      const label = allOn ? 'ผสม' : [...pick.cats].map((c) => CAT[c].name.split(' ')[0]).join('+');
       const s = newSession(label, words);
+      nav(() => sessionView(s.id), true);
+    });
+  }
+
+  // ---------- เลือกคำเอง: แตะคำเพื่อเลือก ค้นหาได้ ----------
+  function handView(pool, label) {
+    const sel = new Set();
+    render(`
+    ${topbar('<div class="title">เลือกคำเอง</div>')}
+    <main>
+      <input type="text" id="q" placeholder="ค้นหาคำ / คำแปล" autocomplete="off" style="font-family:inherit;margin-bottom:.5rem">
+      <ul class="wl">${pool.map((x) => `<li data-w="${esc(x.w)}" role="checkbox" aria-checked="false" tabindex="0" style="cursor:pointer">
+        <span class="tick">${icon('check')}</span>
+        <div class="wd"><span class="w">${esc(x.w)}</span> <span class="p">${x.pos}</span><div class="th">${esc(x.th)}</div></div></li>`).join('')}</ul>
+    </main>
+    <footer><button class="btn pri" id="mk" disabled>${icon('check')}สร้าง session (0 คำ)</button></footer>`);
+    const mk = $('mk');
+    const toggle = (li) => {
+      const w = li.dataset.w, on = !sel.has(w);
+      on ? sel.add(w) : sel.delete(w);
+      li.setAttribute('aria-checked', on);
+      mk.disabled = !sel.size; mk.lastChild.textContent = `สร้าง session (${sel.size} คำ)`;
+    };
+    root.querySelectorAll('[data-w]').forEach((li) => {
+      li.addEventListener('click', () => toggle(li));
+      li.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(li); } });
+    });
+    $('q').addEventListener('input', (e) => {
+      const t = e.target.value.trim().toLowerCase();
+      root.querySelectorAll('[data-w]').forEach((li) => { li.hidden = t && !li.textContent.toLowerCase().includes(t); });
+    });
+    on('#mk', () => {
+      const s = newSession(`${label} (เลือกเอง)`, pool.map((x) => x.w).filter((w) => sel.has(w)));
       nav(() => sessionView(s.id), true);
     });
   }
@@ -240,14 +283,19 @@ const Vocab = (() => {
       if (i >= list.length) return finishRound(s, 'quiz', list.length, right, missed, words);
       const t = BY.get(list[i]);
       const dir = dirOf();
-      const ch = makeChoices(t, ALL);
-      const label = (x) => (dir === 'en' ? esc(x.th) : `${esc(x.w)} <span class="p muted" style="font-size:.85rem">(${x.pos})</span>`);
+      // มีประโยคเติมคำ → ใช้ประโยค (ตัวลวงเลือกไว้แล้วใน vsent.js) ไม่มีค่อยถามคำแปลแบบเดิม
+      const q = SENT.get(t.w);
+      const ch = q ? shuffle([t, ...q.d.map((w) => BY.get(w))]) : makeChoices(t, ALL);
+      const label = (x) => (q || dir !== 'en' ? `${esc(x.w)} <span class="p muted" style="font-size:.85rem">(${x.pos})</span>` : esc(x.th));
+      const ask = q
+        ? `<div class="sent">${esc(q.s).replace('___', '<span class="blank">______</span>')}</div><div class="muted" style="font-size:.9rem">เลือกคำที่เติมในช่องว่าง</div>`
+        : dir === 'en' ? `<div class="big">${esc(t.w)}</div><div class="meta" style="display:flex;gap:.4rem">${posTag(t)}${badge(t)}</div>${sayBtn}` : `<div class="th-big">${esc(t.th)}</div><div class="muted" style="font-size:.9rem">เลือกคำภาษาอังกฤษ</div>`;
       locked = false;
       render(`
       ${playBar(`ข้อ ${i + 1}/${list.length} · ถูก ${right}`)}
       <div class="progress"><i style="width:${Math.round((100 * i) / list.length)}%"></i></div>
       <div class="prompt">
-        ${dir === 'en' ? `<div class="big">${esc(t.w)}</div><div class="meta" style="display:flex;gap:.4rem">${posTag(t)}${badge(t)}</div>${sayBtn}` : `<div class="th-big">${esc(t.th)}</div><div class="muted" style="font-size:.9rem">เลือกคำภาษาอังกฤษ</div>`}
+        ${ask}
       </div>
       <footer><div class="opts">${ch.map((x, k) => `<button class="opt" data-k="${k}"><span class="bub">${k + 1}</span><span>${label(x)}</span></button>`).join('')}</div></footer>`);
       on('#say', () => speak(t.w));
@@ -263,8 +311,11 @@ const Vocab = (() => {
           if (x === t) b.classList.add('ok');
           else if (x === picked) b.classList.add('bad');
         });
-        if (ok) return setTimeout(() => { i++; draw(); }, 550);
+        const blank = root.querySelector('.blank');
+        if (blank) { blank.textContent = t.w; blank.classList.add(ok ? 'ok' : 'bad'); }
+        if (ok) return setTimeout(() => { i++; draw(); }, q ? 1000 : 550);
         // ตอบผิด: รอให้อ่านเฉลยก่อน แตะตรงไหนก็ได้เพื่อไปต่อ (ปุ่มใสคลุมจอ หายเองเมื่อวาดหน้าใหม่)
+        if (q) root.querySelectorAll('[data-k]').forEach((b) => b.lastElementChild.insertAdjacentHTML('beforeend', ` <span class="muted" style="font-size:.85rem">= ${esc(ch[+b.dataset.k].th)}</span>`));
         root.querySelector('.prompt').insertAdjacentHTML('beforeend', `<div class="muted" style="font-size:.9rem">${esc(t.w)} = ${esc(t.th)}<br>แตะตรงไหนก็ได้เพื่อไปข้อต่อไป</div>`);
         root.insertAdjacentHTML('beforeend', '<button class="tapnext" aria-label="ไปข้อต่อไป"></button>');
         root.querySelector('.tapnext').onclick = () => { i++; draw(); };

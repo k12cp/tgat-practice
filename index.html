@@ -120,6 +120,7 @@ button.lrow:active { background: var(--s1); }
 .sess:active { background: var(--s1); }
 .sess .t { font-weight: 600; }
 .sess .m { color: var(--muted); font-size: .85rem; margin-top: .1rem; }
+.sess:disabled { opacity: .5; cursor: default; }
 .meter { height: 2px; background: var(--line); margin-top: .55rem; overflow: hidden; }
 .meter i { display: block; height: 100%; background: var(--ok); }
 .empty { color: var(--muted); padding: 2rem 0; display: grid; gap: .5rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -133,6 +134,11 @@ button.lrow:active { background: var(--s1); }
 .wl { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
 .wl li { display: flex; gap: .6rem; align-items: center; padding: .65rem .4rem .65rem 0; border-bottom: 1px solid var(--line); }
 .wl .wd { flex: 1; min-width: 0; }
+.wl .tick { flex: none; width: 1.6rem; height: 1.6rem; margin-left: .4rem; border: 1.5px solid var(--line); border-radius: .35rem; display: grid; place-items: center; }
+.wl .tick .ic { width: 1rem; height: 1rem; opacity: 0; }
+.wl li[aria-checked="true"] { background: var(--hi-soft); }
+.wl li[aria-checked="true"] .tick { background: var(--hi); border-color: var(--hi); color: var(--on-hi); }
+.wl li[aria-checked="true"] .tick .ic { opacity: 1; }
 .wl .w { font-family: var(--serif); font-weight: 600; }
 .wl .p { color: var(--muted); font-size: .8rem; font-style: italic; }
 .wl .th { font-size: .9rem; color: var(--muted); }
@@ -157,6 +163,9 @@ button.lrow:active { background: var(--s1); }
 @keyframes pop { from { opacity: .3; } to { opacity: 1; } }
 .prompt { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 1rem .5rem; gap: .5rem; }
 .prompt .th-big { font-size: 1.6rem; font-weight: 500; }
+.prompt .sent { font-family: var(--serif); font-size: 1.35rem; line-height: 1.6; text-align: left; }
+.sent .blank { display: inline-block; min-width: 4.5em; border-bottom: 2px solid var(--muted, #888); text-align: center; font-weight: 700; }
+.sent .blank.ok { color: var(--ok, #4ade80); } .sent .blank.bad { color: var(--bad, #f87171); }
 .opts { display: grid; gap: .5rem; }
 .opt { display: flex; align-items: center; gap: .8rem; text-align: left; min-height: 3.5rem; padding: .5rem .9rem; border-radius: var(--r); border: 1px solid var(--line); background: var(--s1); transition: background-color .15s, border-color .15s; }
 .opt:active { background: var(--s2); }
@@ -179,6 +188,8 @@ button.lrow:active { background: var(--s1); }
 .g-s { color: #8fb8f0; } .g-v { color: var(--bad); } .g-o { color: var(--ok); }
 .gstep { display: grid; gap: .45rem; padding: .7rem 0; border-top: 1px solid var(--line); margin-top: .5rem; }
 .gstep.done { color: var(--muted); font-size: .9rem; padding: .45rem 0; margin: 0; }
+.lg-prem { margin: .8rem 0 1rem; padding-left: 1.4rem; display: grid; gap: .45rem; font-size: 1.05rem; line-height: 1.7; }
+.lg-concl { font-size: 1.1rem; font-weight: 600; line-height: 1.7; margin: .2rem 0 .4rem; padding: .5rem .8rem; border-left: 3px solid var(--hi); background: var(--s1); }
 .gstep .r { color: var(--ok); } .gstep .x { color: var(--bad); }
 .doc details { border-bottom: 1px solid var(--line); }
 .doc summary { cursor: pointer; font-weight: 600; padding: .85rem 0; min-height: 2.75rem; list-style: none; display: flex; justify-content: space-between; gap: .5rem; }
@@ -311,9 +322,19 @@ input[type=text] { font: inherit; font-family: var(--mono); padding: .65rem .85r
       <span class="subj-body"><b>Grammar</b><span class="subj-meta" id="hubGram"></span></span>
       <svg class="ic muted"><use href="#i-chev"/></svg>
     </button>
+    <button class="subj" data-go="qr">
+      <span class="subj-tag">TGAT1</span>
+      <span class="subj-body"><b>Question–Response</b><span class="subj-meta" id="hubQR"></span></span>
+      <svg class="ic muted"><use href="#i-chev"/></svg>
+    </button>
     <button class="subj" data-go="series">
       <span class="subj-tag">TGAT2</span>
       <span class="subj-body"><b>อนุกรมตัวเลข</b><span class="subj-meta" id="hubSeries"></span></span>
+      <svg class="ic muted"><use href="#i-chev"/></svg>
+    </button>
+    <button class="subj" data-go="logic">
+      <span class="subj-tag">TGAT2</span>
+      <span class="subj-body"><b>สรุปความ</b><span class="subj-meta" id="hubLogic"></span></span>
       <svg class="ic muted"><use href="#i-chev"/></svg>
     </button>
   </nav>
@@ -456,9 +477,12 @@ input[type=text] { font: inherit; font-family: var(--mono); padding: .65rem .85r
 <script src="gen.js" charset="utf-8"></script>
 <script src="words.js" charset="utf-8"></script>
 <script src="vocab-core.js" charset="utf-8"></script>
+<script src="vsent.js" charset="utf-8"></script>
 <script src="streak.js" charset="utf-8"></script>
 <script src="passages.js" charset="utf-8"></script>
 <script src="gbank.js" charset="utf-8"></script>
+<script src="logic-gen.js" charset="utf-8"></script>
+<script src="qrbank.js" charset="utf-8"></script>
 <script>
 // ================= ส่วนกลาง: ที่เก็บข้อมูล, การนำทาง, เครื่องมือ =================
 const $ = (id) => document.getElementById(id);
@@ -466,7 +490,7 @@ const store = { // localStorage อาจใช้ไม่ได้ (โหม�
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
-const DATA_KEYS = ['tgat-vocab-v1', 'tgat-tc-v1', 'tgat-gram-v1', 'hist', 'done', 'zoom', 'streak'];
+const DATA_KEYS = ['tgat-vocab-v1', 'tgat-tc-v1', 'tgat-gram-v1', 'tgat-logic-v1', 'tgat-qr-v1', 'hist', 'done', 'zoom', 'streak'];
 const practiced = () => store.set('streak', Streak.mark(store.get('streak', null), Streak.key(new Date()))); // เรียกทุกครั้งที่ตอบข้อใดก็ได้
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const icon = (id, cls = '') => `<svg class="ic ${cls}"><use href="#i-${id}"/></svg>`;
@@ -506,7 +530,10 @@ applyZoom();
 <script src="series.js" charset="utf-8"></script>
 <script src="vocab.js" charset="utf-8"></script>
 <script src="textcomp.js" charset="utf-8"></script>
+<script src="grammar-intro.js" charset="utf-8"></script>
 <script src="grammar.js" charset="utf-8"></script>
+<script src="logic.js" charset="utf-8"></script>
+<script src="qr.js" charset="utf-8"></script>
 <script>
 // ================= หน้าแรก =================
 const EXAM = new Date(2027, 0, 30); // TGAT + TPAT3 วันเดียวกัน 30 ม.ค. 2570
@@ -526,16 +553,18 @@ function hub() {
   $('hubSeries').textContent = Series.summary();
   $('hubTC').textContent = TextComp.summary();
   $('hubGram').textContent = Grammar.summary();
+  $('hubLogic').textContent = Logic.summary();
+  $('hubQR').textContent = QResp.summary();
   $('install').hidden = !installEvt;
 }
 let installEvt = null;
 addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; if (!$('hub').hidden) hub(); });
 $('install').onclick = async () => { installEvt.prompt(); await installEvt.userChoice; installEvt = null; hub(); };
 $('resume').onclick = () => Vocab.open(Vocab.last().id);
-document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => nav({ vocab: Vocab.home, tc: TextComp.setup, gram: Grammar.home, series: Series.setup }[b.dataset.go])));
+document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => nav({ vocab: Vocab.home, tc: TextComp.setup, gram: Grammar.home, series: Series.setup, logic: Logic.home, qr: QResp.home }[b.dataset.go])));
 
 $('copyAll').onclick = () => {
-  const text = [Vocab.report(), TextComp.report(), Grammar.report(), Series.report()].filter(Boolean).join('\n\n') || 'ยังไม่มีผลฝึก';
+  const text = [Vocab.report(), TextComp.report(), Grammar.report(), QResp.report(), Series.report(), Logic.report()].filter(Boolean).join('\n\n') || 'ยังไม่มีผลฝึก';
   navigator.clipboard.writeText(text).then(() => toast('คัดลอกแล้ว ไปวางในแชทได้เลย'), () => toast('คัดลอกไม่สำเร็จ'));
 };
 $('exportAll').onclick = () => {
