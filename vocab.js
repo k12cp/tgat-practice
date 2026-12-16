@@ -284,7 +284,7 @@ const Vocab = (() => {
       const t = BY.get(list[i]);
       const dir = dirOf();
       // มีประโยคเติมคำ → ใช้ประโยค (ตัวลวงเลือกไว้แล้วใน vsent.js) ไม่มีค่อยถามคำแปลแบบเดิม
-      const q = SENT.get(t.w);
+      const qs = SENT.get(t.w), q = qs && qs[Math.floor(Math.random() * qs.length)];
       const ch = q ? shuffle([t, ...q.d.map((w) => BY.get(w))]) : makeChoices(t, ALL);
       const label = (x) => (q || dir !== 'en' ? `${esc(x.w)} <span class="p muted" style="font-size:.85rem">(${x.pos})</span>` : esc(x.th));
       const ask = q

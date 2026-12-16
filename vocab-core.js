@@ -48,8 +48,12 @@
   // บทความ text completion: "ข้อความ [คำตอบ|ลวง|ลวง|ลวง] ข้อความ" → parts สลับ ข้อความ/ช่อง ({ opts } ตัวแรกคือคำตอบ)
   const parsePassage = (s) => s.split(/\[([^\]]+)\]/).map((x, i) => (i % 2 ? { opts: x.split('|') } : x));
 
-  // ประโยค quiz: 'คำ|ประโยค ___|ลวง|ลวง|ลวง' → Map คำ → { s, d: [ลวง] }
-  const parseSent = (text) => new Map(text.trim().split('\n').map((l) => { const [w, s, ...d] = l.split('|').map((x) => x.trim()); return [w, { s, d }]; }));
+  // ประโยค quiz: 'คำ|ประโยค ___|ลวง|ลวง|ลวง' (คำเดียวมีได้หลายบรรทัด) → Map คำ → [{ s, d: [ลวง] }]
+  const parseSent = (text) => {
+    const m = new Map();
+    for (const l of text.trim().split('\n')) { const [w, s, ...d] = l.split('|').map((x) => x.trim()); if (!m.has(w)) m.set(w, []); m.get(w).push({ s, d }); }
+    return m;
+  };
 
   globalThis.VocabCore = { POS, SRC, SRC_LABEL, parse, shuffle, canDistract, makeChoices, parsePassage, parseSent };
 })();
