@@ -207,6 +207,20 @@ button.lrow:active { background: var(--s1); }
 .big-score { font-family: var(--mono); font-size: 3.6rem; font-weight: 600; margin: 1.5rem 0 0; font-variant-numeric: tabular-nums; text-align: center; }
 .center { text-align: center; }
 
+/* ---------- ตรวจคะแนน: กระดาษคำตอบ · ฝนเฉลย = ไฮไลต์ · ฝนคำตอบ = หมึกขาว ---------- */
+.lc-sit { margin: .1rem 0 .8rem; color: var(--muted); font-style: italic; }
+.lc-line { margin: 0 0 .7rem; line-height: 1.75; }
+.lc-line > b { font-family: var(--mono); font-size: .82rem; color: var(--muted); font-weight: 500; margin-right: .5rem; }
+.blank.pick { border-color: var(--ink); }
+.gr-row { display: flex; align-items: center; gap: .5rem; padding: .3rem 0; border-bottom: 1px solid var(--line); }
+.gr-n { flex: none; width: 2.2rem; font-family: var(--mono); font-size: .9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gr-b { flex: none; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 1.5px solid var(--line); background: transparent; color: var(--muted); font-family: var(--mono); font-size: .9rem; transition: background-color .12s, border-color .12s; }
+.gr-b:active { background: var(--s2); }
+.gr-sheet.ans .gr-b[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 600; }
+.gr-sheet.key .gr-b[aria-pressed="true"] { background: var(--hi); border-color: var(--hi); color: var(--on-hi); font-weight: 600; }
+.gr-x { color: var(--bad); display: inline-grid; }
+.gr-mono { font-family: var(--mono); }
+
 /* ---------- อนุกรม TGAT2 ---------- */
 #series { padding-bottom: calc(2rem + env(safe-area-inset-bottom)); }
 #series > section { display: grid; gap: 1rem; }
@@ -327,6 +341,11 @@ input[type=text] { font: inherit; font-family: var(--mono); padding: .65rem .85r
       <span class="subj-body"><b>Question–Response</b><span class="subj-meta" id="hubQR"></span></span>
       <svg class="ic muted"><use href="#i-chev"/></svg>
     </button>
+    <button class="subj" data-go="lc">
+      <span class="subj-tag">TGAT1</span>
+      <span class="subj-body"><b>Long conversation</b><span class="subj-meta" id="hubLC"></span></span>
+      <svg class="ic muted"><use href="#i-chev"/></svg>
+    </button>
     <button class="subj" data-go="series">
       <span class="subj-tag">TGAT2</span>
       <span class="subj-body"><b>อนุกรมตัวเลข</b><span class="subj-meta" id="hubSeries"></span></span>
@@ -335,6 +354,11 @@ input[type=text] { font: inherit; font-family: var(--mono); padding: .65rem .85r
     <button class="subj" data-go="logic">
       <span class="subj-tag">TGAT2</span>
       <span class="subj-body"><b>สรุปความ</b><span class="subj-meta" id="hubLogic"></span></span>
+      <svg class="ic muted"><use href="#i-chev"/></svg>
+    </button>
+    <button class="subj" data-go="grade">
+      <span class="subj-tag">TGAT</span>
+      <span class="subj-body"><b>ตรวจคะแนน</b><span class="subj-meta" id="hubGrade"></span></span>
       <svg class="ic muted"><use href="#i-chev"/></svg>
     </button>
   </nav>
@@ -483,6 +507,7 @@ input[type=text] { font: inherit; font-family: var(--mono); padding: .65rem .85r
 <script src="gbank.js" charset="utf-8"></script>
 <script src="logic-gen.js" charset="utf-8"></script>
 <script src="qrbank.js" charset="utf-8"></script>
+<script src="lcbank.js" charset="utf-8"></script>
 <script>
 // ================= ส่วนกลาง: ที่เก็บข้อมูล, การนำทาง, เครื่องมือ =================
 const $ = (id) => document.getElementById(id);
@@ -490,7 +515,7 @@ const store = { // localStorage อาจใช้ไม่ได้ (โหม�
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
-const DATA_KEYS = ['tgat-vocab-v1', 'tgat-tc-v1', 'tgat-gram-v1', 'tgat-logic-v1', 'tgat-qr-v1', 'hist', 'done', 'zoom', 'streak'];
+const DATA_KEYS = ['tgat-vocab-v1', 'tgat-tc-v1', 'tgat-gram-v1', 'tgat-logic-v1', 'tgat-qr-v1', 'tgat-grade-v1', 'tgat-lc-v1', 'hist', 'done', 'zoom', 'streak'];
 const practiced = () => store.set('streak', Streak.mark(store.get('streak', null), Streak.key(new Date()))); // เรียกทุกครั้งที่ตอบข้อใดก็ได้
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const icon = (id, cls = '') => `<svg class="ic ${cls}"><use href="#i-${id}"/></svg>`;
@@ -534,6 +559,8 @@ applyZoom();
 <script src="grammar.js" charset="utf-8"></script>
 <script src="logic.js" charset="utf-8"></script>
 <script src="qr.js" charset="utf-8"></script>
+<script src="lc.js" charset="utf-8"></script>
+<script src="grade.js" charset="utf-8"></script>
 <script>
 // ================= หน้าแรก =================
 const EXAM = new Date(2027, 0, 30); // TGAT + TPAT3 วันเดียวกัน 30 ม.ค. 2570
@@ -555,16 +582,18 @@ function hub() {
   $('hubGram').textContent = Grammar.summary();
   $('hubLogic').textContent = Logic.summary();
   $('hubQR').textContent = QResp.summary();
+  $('hubLC').textContent = LongConv.summary();
+  $('hubGrade').textContent = Grade.summary();
   $('install').hidden = !installEvt;
 }
 let installEvt = null;
 addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; if (!$('hub').hidden) hub(); });
 $('install').onclick = async () => { installEvt.prompt(); await installEvt.userChoice; installEvt = null; hub(); };
 $('resume').onclick = () => Vocab.open(Vocab.last().id);
-document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => nav({ vocab: Vocab.home, tc: TextComp.setup, gram: Grammar.home, series: Series.setup, logic: Logic.home, qr: QResp.home }[b.dataset.go])));
+document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => nav({ vocab: Vocab.home, tc: TextComp.setup, gram: Grammar.home, series: Series.setup, logic: Logic.home, qr: QResp.home, lc: LongConv.home, grade: Grade.home }[b.dataset.go])));
 
 $('copyAll').onclick = () => {
-  const text = [Vocab.report(), TextComp.report(), Grammar.report(), QResp.report(), Series.report(), Logic.report()].filter(Boolean).join('\n\n') || 'ยังไม่มีผลฝึก';
+  const text = [Vocab.report(), TextComp.report(), Grammar.report(), QResp.report(), LongConv.report(), Series.report(), Logic.report(), Grade.report()].filter(Boolean).join('\n\n') || 'ยังไม่มีผลฝึก';
   navigator.clipboard.writeText(text).then(() => toast('คัดลอกแล้ว ไปวางในแชทได้เลย'), () => toast('คัดลอกไม่สำเร็จ'));
 };
 $('exportAll').onclick = () => {

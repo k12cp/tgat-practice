@@ -1,6 +1,6 @@
 // มีเน็ต → โหลดของใหม่แล้วเก็บลงแคช · ไม่มีเน็ต (ใต้ดิน) → ใช้ของในแคช
 const CACHE = 'tgat-practice';
-const FILES = ['./', 'index.html', 'words.js', 'vocab-core.js', 'vsent.js', 'gen.js', 'series.js', 'vocab.js', 'streak.js', 'passages.js', 'textcomp.js', 'gbank.js', 'grammar.js', 'grammar-intro.js', 'logic-gen.js', 'logic.js', 'qrbank.js', 'qr.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const FILES = ['./', 'index.html', 'words.js', 'vocab-core.js', 'vsent.js', 'gen.js', 'series.js', 'vocab.js', 'streak.js', 'passages.js', 'textcomp.js', 'gbank.js', 'grammar.js', 'grammar-intro.js', 'logic-gen.js', 'logic.js', 'qrbank.js', 'qr.js', 'lcbank.js', 'lc.js', 'grade.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
