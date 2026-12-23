@@ -196,7 +196,7 @@ const Vocab = (() => {
     on('#del', () => { if (confirm('ลบ session นี้และสถิติของมัน?')) { db.sessions = db.sessions.filter((x) => x !== s); save(); back(); } });
     on('[data-dir]', (e) => { db.dir = e.currentTarget.dataset.dir; save(); sessionView(id); });
     on('#flash', () => nav(() => flashView(id, s.words)));
-    on('#quiz', () => nav(() => quizView(id, s.words)));
+    on('#quiz', () => (s.words.length < 2 ? toast('Quiz ต้องมีอย่างน้อย 2 คำในชุด') : nav(() => quizView(id, s.words))));
     on('#wrong', () => nav(() => quizView(id, wrong)));
   }
 
@@ -276,6 +276,7 @@ const Vocab = (() => {
   function quizView(id, words) {
     const s = findS(id);
     const list = shuffle(words);
+    const pool = s.words.map((w) => BY.get(w)).filter(Boolean); // ตัวเลือกมาจากคำใน session เท่านั้น (ฝึกเฉพาะคำที่ผิดก็ยังใช้ทั้ง session)
     const missed = [];
     let i = 0, right = 0, locked = false;
 
@@ -283,9 +284,11 @@ const Vocab = (() => {
       if (i >= list.length) return finishRound(s, 'quiz', list.length, right, missed, words);
       const t = BY.get(list[i]);
       const dir = dirOf();
-      // มีประโยคเติมคำ → ใช้ประโยค (ตัวลวงเลือกไว้แล้วใน vsent.js) ไม่มีค่อยถามคำแปลแบบเดิม
-      const qs = SENT.get(t.w), q = qs && qs[Math.floor(Math.random() * qs.length)];
-      const ch = q ? shuffle([t, ...q.d.map((w) => BY.get(w))]) : makeChoices(t, ALL);
+      // มีประโยคเติมคำ → ใช้ประโยค ไม่มีค่อยถามคำแปลแบบเดิม
+      // สุ่มมา 5 ประโยค เอาอันที่ตัวลวงใน vsent.js อยู่ใน session มากสุด (ตัวลวงที่ตรวจแล้วว่าไม่กำกวม)
+      const hit = (q) => q.d.filter((w) => s.words.includes(w)).length;
+      const q = shuffle(SENT.get(t.w) || []).slice(0, 5).sort((a, b) => hit(b) - hit(a))[0];
+      const ch = makeChoices(t, pool, Math.random, q?.d);
       const label = (x) => (q || dir !== 'en' ? `${esc(x.w)} <span class="p muted" style="font-size:.85rem">(${x.pos})</span>` : esc(x.th));
       const ask = q
         ? `<div class="sent">${esc(q.s).replace('___', '<span class="blank">______</span>')}</div><div class="muted" style="font-size:.9rem">เลือกคำที่เติมในช่องว่าง</div>`

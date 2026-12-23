@@ -10549,4 +10549,2315 @@ rise|When the referee blew the final whistle, the tired football players struggl
 rise|Underground water levels tend to ___ rapidly after a week of continuous heavy monsoon rainfall.|lie|lay|raise
 rise|Dough made with fresh yeast will always ___ nicely if left in a warm and draft-free room.|lie|lay|raise
 rise|Smoke and sparks began to ___ from the glowing campfire as the hikers added more dry branches.|lie|lay|raise
+fatigue|During the lecture on medieval history, the student fought off severe ___ after studying all night for exams.|vaccine|therapy|injury
+fatigue|While travelling abroad, the backpacker felt overwhelming ___ caused by long flights and time zone changes.|obesity|hygiene|nutrition
+fatigue|The science documentary explained that chronic ___ can impair human cognitive function just as much as alcohol intoxication.|recovery|remedy|treatment
+fatigue|After finishing the grueling cooking competition, the chef collapsed onto a kitchen stool from sheer ___ and relief.|prevention|preservative|additive
+fatigue|Working a twelve-hour shift at the busy restaurant kitchen caused the young cook immense physical ___ by midnight.|consumption|prescription|pharmacy
+fatigue|The historian noted that soldiers in the trenches suffered from extreme combat ___ during the long winter campaigns.|mental health|side effect|deprivation
+fatigue|Although the flight attendant tried to hide her ___, passengers could tell she was exhausted after the red-eye flight.|inflammation|obesity|vaccine
+obesity|The health documentary warned that a sedentary lifestyle combined with sugary snacks can cause severe childhood ___ over time.|deprivation|hygiene|recovery
+obesity|Unlike traditional agrarian diets, modern processed food diets contribute heavily to rising adult ___ rates globally.|treatment|remedy|nutrition
+obesity|In his history book, the professor discussed how wealthy ancient rulers often suffered from health issues related to severe ___ and rich foods.|prevention|preservative|additive
+obesity|The school cafeteria introduced healthier vegetarian lunch options to help fight rising student ___ rates on campus.|mental health|side effect|fatigue
+obesity|The travel blogger observed that changing food habits in developing nations have led to a sharp increase in urban ___ cases.|recovery|remedy|treatment
+obesity|Working on the family farm all day kept the teenagers active and prevented the ___ common among city office workers.|prevention|additive|preservative
+vaccine|The university clinic required all international exchange students to show proof of a valid yellow fever ___ before attending classes.|hygiene|nutrition|deprivation
+vaccine|While travelling through rural villages, the medical volunteer administered a new polio ___ to protect local children.|treatment|remedy|recovery
+vaccine|In his history assignment about modern medicine, the student wrote about how the invention of the smallpox ___ saved millions of lives.|prevention|preservative|additive
+vaccine|Before boarding the cargo ship for an expedition, the sailor received a standard tetanus ___ at the port health center.|consumption|prescription|pharmacy
+vaccine|The veterinary student prepared a rabies ___ for the stray dog brought into the animal shelter by a local farmer.|mental health|side effect|fatigue
+vaccine|Although the travel brochure recommended taking certain pills, it did not mention needing a specific flu ___ for that region.|inflammation|injury|therapy
+vaccine|The historical archive contains letters from scientists celebrating the successful laboratory trials of the polio ___ in the nineteen fifties.|prevention|additive|preservative
+therapy|After injuring his knee on the university soccer pitch, the student underwent physical ___ twice a week to regain full mobility.|hygiene|nutrition|deprivation
+therapy|In the film review, the critic praised the poignant movie scene where the grieving protagonist finally begins grief ___ with a counselor.|prevention|preservative|additive
+therapy|The agricultural college set up a special horticulture ___ where students grew vegetables to help improve their emotional wellbeing.|consumption|prescription|pharmacy
+therapy|While reviewing historical medical practices, the professor explained how ancient Greeks used music and drama as a form of healing ___ for patients.|mental health|side effect|fatigue
+therapy|The cooking show host recommended art ___ as a creative way to unwind after a long day filming in the studio kitchen.|inflammation|injury|vaccine
+therapy|During the history lecture about wartime medicine, the professor described how wounded soldiers received early forms of occupational ___ in field hospitals.|prevention|additive|preservative
+side effect|The movie character experienced temporary dizziness as a strange ___ of taking an experimental sleeping pill.|hygiene|nutrition|deprivation
+side effect|While studying pharmacology at university, the student learned how every powerful medicine carries at least one unwanted ___ for patients.|treatment|remedy|recovery
+side effect|The historical text noted that early herbal medicines often caused stomach upset as an unfortunate ___ of curing infections.|prevention|preservative|additive
+side effect|During the flight to London, the passenger suffered a mild headache, which the airline attendant said was a common ___ of high cabin pressure.|consumption|prescription|pharmacy
+side effect|Working long hours at the animal farm exposed the worker to strong chemicals, resulting in skin irritation as an unexpected ___ .|mental health|fatigue|vaccine
+side effect|The culinary blogger warned readers that eating too many artificial sweeteners can trigger digestive issues as a nasty ___ .|inflammation|injury|therapy
+side effect|When the tourist took the new malaria pill, a strange ___ made her feel drowsy throughout the afternoon safari tour.|recovery|treatment|remedy
+side effect|In the novel set during the industrial revolution, factory workers suffered chronic coughing as a tragic ___ of breathing coal dust daily.|prevention|additive|preservative
+deprivation|The historical documentary detailed how sailors during long sea voyages suffered from severe sleep ___ while navigating stormy oceans.|hygiene|nutrition|recovery
+deprivation|While studying university psychology, the students conducted an experiment on the cognitive impacts of sensory ___ in quiet rooms.|treatment|remedy|prevention
+deprivation|The novel described the tragic plight of villagers facing water ___ during an extreme summer drought in the agricultural valley.|preservative|additive|consumption
+deprivation|During the survival camping trip organised by the university outdoor club, students experienced mild food ___ before finding edible berries.|prescription|pharmacy|mental health
+deprivation|The history book explained how prisoners of war endured harsh psychological ___ during prolonged periods of solitary confinement.|side effect|fatigue|vaccine
+deprivation|The travel writer recounted how sudden fuel ___ left her stranded in a remote mountain village without electricity or heating.|recovery|treatment|remedy
+deprivation|In the biology textbook, researchers studied the effects of light ___ on plant growth in dark laboratory chambers.|prevention|additive|preservative
+treatment|After breaking his arm on the school playground, the student received immediate medical ___ at the university hospital.|hygiene|nutrition|recovery
+treatment|While working on the dairy farm, the veterinarian administered a special hoof ___ to the injured cow in the barn.|additive|consumption|prescription
+treatment|In the movie, the detective sought psychological ___ after experiencing traumatic events during a dangerous criminal investigation.|pharmacy|mental health|side effect
+treatment|The culinary magazine featured an article on how proper soil ___ can improve the yield and flavor of organic tomatoes.|fatigue|vaccine|inflammation
+treatment|When the stray cat was rescued from the street, animal shelter volunteers provided urgent medical ___ for its broken paw.|additive|preservative|consumption
+remedy|Grandmother always insisted that a cup of hot ginger tea is the best traditional ___ for a stubborn winter cold.|hygiene|nutrition|recovery
+remedy|In the historical novel, villagers searched the forest for a rare herbal ___ to cure the mysterious fever spreading through the town.|additive|consumption|prescription
+remedy|During the long bus journey across the country, the traveler sucked on peppermint candies as a simple travel sickness ___ .|pharmacy|mental health|side effect
+remedy|The university cook suggested adding lemon juice to the burnt soup pot as a quick kitchen ___ to neutralize the bitter taste.|fatigue|vaccine|inflammation
+prevention|The school health poster emphasized that hand washing is the single most effective method for disease ___ among students.|hygiene|nutrition|recovery
+prevention|In the agricultural workshop, farmers learned that crop rotation is vital for weed and pest ___ in large fields.|treatment|remedy|preservative
+prevention|While backpacking through the jungle, the traveler used mosquito repellent as an essential insect bite ___ before sunset.|pharmacy|mental health|side effect
+prevention|The university cooking instructor explained that kitchen hygiene and proper food storage are key to safe disease ___ in restaurants.|fatigue|vaccine|inflammation
+prevention|In the detective novel, the police focused their efforts on crime ___ rather than solving burglaries after they occurred.|injury|therapy|deprivation
+prevention|The farm manager implemented strict biosecurity rules as a disease ___ measure to protect the pig pens from outside infections.|additive|preservative|consumption
+recovery|After undergoing major knee surgery at the hospital, the university athlete faced a long six-month ___ period before playing soccer again.|hygiene|nutrition|deprivation
+recovery|The financial news report noted a slow economic ___ in the agricultural sector following the devastating summer drought.|treatment|remedy|prevention
+recovery|In the historical film, the weary soldiers celebrated their slow ___ after weeks of marching through freezing winter mountains.|preservative|additive|consumption
+recovery|The student lost all her research files when her laptop crashed, but luckily she managed a full data ___ using an external backup drive.|side effect|fatigue|vaccine
+recovery|During the mountain climbing expedition, the exhausted climber took a brief rest stop to ensure a safe physical ___ before tackling the final peak.|inflammation|injury|therapy
+recovery|The farmer monitored the rapid ___ of the flooded pasture land once the heavy seasonal rains finally stopped falling.|additive|preservative|consumption
+mental health|The university counseling center organized a workshop to help students manage stress and protect their ___ during exam season.|hygiene|nutrition|recovery
+mental health|Working long hours in the isolated farmhouse without visitors began to take a heavy toll on the farmer's fragile ___ over the winter months.|treatment|remedy|prevention
+mental health|In the film review, the critic praised the movie for its honest and sensitive portrayal of a young artist struggling with severe ___ issues.|preservative|additive|consumption
+mental health|The travel blogger wrote about how solo backpacking trips can boost self-confidence and significantly improve your overall ___ .|prescription|pharmacy|deprivation
+mental health|During the historical lecture, the professor discussed how soldiers returning from the war suffered from hidden wounds to their ___ .|side effect|fatigue|vaccine
+mental health|The school sports coach reminded team members that physical fitness and good sleep habits are closely linked to positive ___ .|recovery|treatment|remedy
+mental health|Reading historical biographies of resilient leaders can offer great inspiration and support for your own personal ___ and emotional growth.|additive|preservative|consumption
+prescription|The doctor wrote a formal ___ for antibiotics so the sick student could pick up the medicine at the campus clinic.|hygiene|nutrition|recovery
+prescription|While working on the cattle ranch, the farmer needed a licensed veterinary ___ before purchasing strong livestock medications from town.|treatment|remedy|prevention
+prescription|In the historical drama set in the Victorian era, the apothecary handed a glass bottle of medicine to the customer holding a crumpled ___ .|preservative|additive|consumption
+prescription|The student studying pharmacy had to memorize hundreds of medical names and abbreviations found on a typical doctor's ___ .|pharmacy|mental health|deprivation
+prescription|When the traveler developed a severe throat infection abroad, visiting a local clinic was necessary to obtain a valid foreign ___ for antibiotics.|side effect|fatigue|vaccine
+prescription|The culinary cookbook joked that following a complex baking recipe feels just like following a strict chemical ___ in a laboratory.|inflammation|injury|therapy
+prescription|During the museum tour of historical artifacts, visitors looked at old glass medicine bottles labeled with faded handwritten ___ notes from nineteenth-century doctors.|recovery|treatment|remedy
+pharmacy|After leaving the doctor's office, the sick student walked down the street to the local ___ to collect her prescribed cough syrup.|hygiene|nutrition|recovery
+pharmacy|While working his summer job as a delivery driver for a neighborhood ___, the student dropped off medicine packages to elderly residents.|treatment|remedy|prevention
+pharmacy|In the historical novel set in Renaissance Italy, the local apothecary shop served as both a herbalist store and a village ___ for remedies.|preservative|additive|consumption
+pharmacy|The travel guide advised tourists to locate the nearest 24-hour ___ before embarking on a trip to a foreign city.|prescription|mental health|deprivation
+pharmacy|During the biology lecture on retail medicine, the professor explained how a modern ___ manages inventory for thousands of different drugs.|side effect|fatigue|vaccine
+pharmacy|The cooking instructor ran out of baking soda and had to rush to the nearby ___ to buy a replacement box before the baking class started.|inflammation|injury|therapy
+pharmacy|When the farmer's cow fell ill in the middle of the night, he drove into town hoping to find an emergency veterinary ___ still open.|recovery|treatment|remedy
+pharmacy|The museum exhibit displayed antique glass jars and pill scales used in an eighteenth-century village ___ to compound custom medicines.|additive|preservative|consumption
+additive|The food science student wrote her university thesis on how chemical preservatives and artificial ___ affect human digestion over time.|hygiene|nutrition|recovery
+additive|While reading the ingredient label on the cereal box, the careful shopper noticed an unfamiliar chemical ___ used to enhance orange color.|treatment|remedy|prevention
+additive|The organic jam manufacturer proudly advertised that its fruit spreads contain no synthetic flavoring ___ to trick customers.|preservative|consumption|prescription
+additive|The agricultural scientist warned farmers against using a certain growth hormone ___ in livestock feed because of potential health risks.|fatigue|vaccine|inflammation
+additive|When reviewing the restaurant menu, the health-conscious diner asked the chef if the salad dressing contained any dairy ___ that could trigger allergies.|injury|therapy|recovery
+additive|The travel journalist reported that street food vendors in the night market sometimes used a banned flavor ___ to make soups taste richer.|treatment|remedy|prevention
+consumption|The environmental documentary urged citizens to reduce their daily water ___ during the severe summer drought.|hygiene|nutrition|recovery
+consumption|While studying economics at university, the students analyzed how rising fuel prices affect household energy ___ across the country.|treatment|remedy|prevention
+consumption|The historical text noted that the rapid ___ of timber during the industrial revolution led to widespread deforestation in the region.|preservative|additive|prescription
+consumption|The travel blogger advised tourists to boil local tap water before human ___ to avoid getting sick in rural villages.|pharmacy|mental health|deprivation
+consumption|During the cooking class, the chef explained that high sugar ___ among children is a growing concern for modern pediatricians.|side effect|fatigue|vaccine
+consumption|The university cafeteria introduced smaller food portions to help students reduce unnecessary food waste and curb excessive calorie ___ .|inflammation|injury|therapy
+consumption|In the documentary about ancient Rome, historians discussed the massive grain ___ required to feed the capital's huge population every month.|recovery|treatment|remedy
+hygiene|The school nurse posted colorful posters in the hallways to teach young students about basic personal ___ and hand washing.|nutrition|recovery|treatment
+hygiene|During the field trip to the dairy farm, students were required to wear plastic boots to maintain strict barn ___ standards.|remedy|prevention|preservative
+hygiene|In the history lesson about the nineteenth century, the teacher explained how Florence Nightingale revolutionized hospital ___ and saved countless soldiers.|additive|consumption|prescription
+hygiene|The travel guide recommended packing hand sanitizer and wet wipes to maintain good food ___ while exploring remote street markets abroad.|pharmacy|mental health|deprivation
+hygiene|The university catering service failed a sudden kitchen inspection because workers neglected basic food preparation ___ rules.|side effect|fatigue|vaccine
+hygiene|When living in a shared university dormitory, keeping the kitchen clean requires cooperation and respect for basic communal ___ among students.|inflammation|injury|therapy
+hygiene|The historical documentary described how the lack of proper urban ___ caused devastating cholera outbreaks in nineteenth-century London.|recovery|treatment|remedy
+hygiene|The organic vegetable farmer washed his hands thoroughly in the packing shed, demonstrating excellent personal ___ before boxing the produce.|preservative|additive|consumption
+nutrition|In the agricultural science class, students learned how soil quality directly affects the mineral ___ of harvested vegetables.|remedy|prevention|preservative
+nutrition|The history book described how poor infant ___ during wartime led to stunted growth and health problems for an entire generation of children.|additive|consumption|prescription
+nutrition|While backpacking through the mountains, the hiker packed lightweight dried nuts and seeds to ensure adequate daily ___ on the trail.|pharmacy|mental health|deprivation
+nutrition|The documentary on school lunch programs highlighted the importance of providing balanced meals with proper ___ for growing children.|side effect|fatigue|vaccine
+nutrition|The culinary arts student spent a semester studying animal and plant ___ to understand how different ingredients benefit the human body.|inflammation|injury|therapy
+nutrition|When the stray dog was rescued, the veterinarian provided intensive care and specialized liquid ___ to help the starving animal gain weight.|recovery|treatment|remedy
+nutrition|The farm owner consulted an agricultural expert to improve the dairy cow feed formula for better milk yield and overall herd ___ .|preservative|additive|consumption
+preservative|The food science student tested various natural chemical compounds to see which one worked best as a safe food ___ in canned tomatoes.|hygiene|nutrition|recovery
+preservative|While shopping at the organic supermarket, the customer looked for bread labels that guaranteed no artificial ___ or coloring was added.|treatment|remedy|prevention
+preservative|In the history of exploration, sailors relied heavily on salt as a natural meat ___ before the invention of modern refrigeration.|additive|consumption|prescription
+preservative|The travel writer noted that traditional street foods in the desert region used heavy spices as a primitive flavor ___ against spoilage.|pharmacy|mental health|deprivation
+preservative|During the university cooking workshop, the instructor explained that freshly baked artisan bread goes stale quickly because it contains zero chemical ___ .|side effect|fatigue|vaccine
+preservative|The documentary on ancient Egyptian mummification showed how priests used special oils and salt mixtures as a bodily ___ to prevent decay.|inflammation|injury|therapy
+preservative|The agricultural processing plant installed a new cooling system to keep fruits fresh without needing harsh chemical ___ treatments.|recovery|treatment|remedy
+inflammation|Applying an ice pack immediately to a twisted ankle helps reduce painful joint ___ and swelling within the first hour.|hygiene|nutrition|recovery
+inflammation|The university sports doctor explained that overtraining can lead to chronic muscle ___ and long-term joint damage for runners.|treatment|remedy|prevention
+inflammation|In the history documentary, medieval surgeons used herbal poultices to treat spear wounds and reduce dangerous skin ___ on the battlefield.|additive|consumption|prescription
+inflammation|While traveling abroad, the tourist ate spicy street food that triggered severe stomach ___ and a miserable night in the hotel room.|pharmacy|mental health|deprivation
+inflammation|The biology textbook described how white blood cells rush to the site of a cut to fight bacteria and cause temporary tissue ___ .|side effect|fatigue|vaccine
+inflammation|During the cooking class, the chef mentioned that turmeric is a natural spice known for helping to reduce internal body ___ when eaten regularly.|injury|therapy|recovery
+inflammation|The farm worker wore protective gloves to prevent skin ___ caused by handling harsh agricultural fertilizers in the open field.|recovery|treatment|remedy
+inflammation|When the dog scratched its ear continuously, the veterinarian diagnosed a painful ear canal ___ that required medicated drops.|preservative|additive|consumption
+injury|The university soccer player suffered a serious knee ___ during the championship match and had to be carried off the field.|hygiene|nutrition|recovery
+injury|While working on the dairy farm, the farmer wore steel-toed boots to prevent foot ___ from heavy machinery or livestock stepping on them.|treatment|remedy|prevention
+injury|In the historical novel about the industrial revolution, a factory worker received a severe hand ___ from operating broken machinery without safety guards.|additive|consumption|prescription
+injury|The travel insurance policy covered emergency medical expenses if a tourist suffered a sports ___ while skiing in the mountains.|pharmacy|mental health|deprivation
+injury|During the physical education class, the teacher led a proper stretching routine to prevent hamstring ___ before the students started running sprints.|side effect|fatigue|vaccine
+injury|The film reviewer praised the action movie stunt coordinator for designing thrilling scenes without causing a single actual ___ to the actors.|therapy|recovery|treatment
+injury|When the cyclist crashed his bicycle into a tree, wearing a sturdy helmet saved him from suffering a fatal head ___ on the pavement.|remedy|prevention|preservative
+injury|The agricultural extension officer advised farmers to check all tractor brakes regularly to avoid tragic harvest ___ in rural communities.|additive|preservative|consumption
+contagious|Because the viral infection is extremely ___, staff members are required to wear medical masks in the office.|insufficient|nutritious|respiratory
+contagious|Although the skin rash looks scary, doctors confirmed that the condition is not ___ to other family members.|respiratory|insufficient|nutritious
+contagious|Health officials warned the public that the flu strain floating around campus this semester is unusually ___ among teenagers.|nutritious|respiratory|insufficient
+contagious|Unlike a broken leg, which is strictly physical damage to one person, a bad cold is ___ and passes easily through a room.|respiratory|insufficient|nutritious
+contagious|The historical quarantine prevented the ___ illness from spreading across the walled trading city during the medieval era.|insufficient|nutritious|respiratory
+contagious|Public health textbooks often describe how a single traveler can bring a ___ disease back through international airport terminals.|nutritious|respiratory|insufficient
+nutritious|Instead of grabbing chips, the student packed a bag of almonds and dried berries because they are far more ___ for afternoon studying.|contagious|insufficient|respiratory
+nutritious|The chef designed a special soup recipe using carrots and lentils to ensure the bowl remained both flavorful and ___ for hikers.|respiratory|contagious|insufficient
+nutritious|While convenience foods save time in the kitchen, homemade vegetable stews are generally much more ___ for growing children.|insufficient|respiratory|contagious
+nutritious|Agricultural researchers are trying to grow a type of rice that is more ___ to help rural communities fight vitamin deficiencies.|respiratory|contagious|insufficient
+nutritious|When reviewing campus cafeteria menus, the student council requested that the kitchen staff provide more ___ meal choices for athletes.|contagious|respiratory|insufficient
+nutritious|Online cooking blogs often feature simple meal prep guides showing how to make cheap ingredients taste great while staying ___ daily.|respiratory|insufficient|contagious
+nutritious|The history documentary explained how sailors survived long ocean voyages by stocking dried meat and hardtack as ___ rations.|contagious|respiratory|insufficient
+insufficient|The online store received negative feedback because the product images were clear, but the warehouse description was ___ and confusing.|nutritious|respiratory|contagious
+insufficient|Historians noted that the Roman garrison lost the battle because they had ___ weapons and low morale during the final siege.|contagious|nutritious|respiratory
+insufficient|If your university scholarship essay contains ___ information about your career goals, the committee will reject the application quickly.|respiratory|contagious|nutritious
+insufficient|Although the recipe called for three cups of flour, the cook realized halfway through mixing that she had ___ amounts left in the jar.|nutritious|respiratory|contagious
+insufficient|The technology startup failed within a year because their initial funding was completely ___ to cover unexpected server maintenance costs.|respiratory|contagious|nutritious
+insufficient|When the historic canal dried up during the drought, farmers found that river water was ___ to irrigate their summer cornfields.|nutritious|respiratory|contagious
+insufficient|Students complaining about ___ Wi-Fi speeds in the campus library started a petition for better router hardware installation.|respiratory|nutritious|contagious
+insufficient|Buying shoes online can be risky if the store provides ___ sizing charts, leading customers to order items that do not fit.|nutritious|contagious|respiratory
+respiratory|The historical coal mine was notorious for filling the tunnels with black dust that severely damaged the workers' ___ health.|nutritious|insufficient|contagious
+respiratory|Air pollution sensors in the city center showed that smog levels were high enough to trigger mild ___ distress in elderly citizens.|insufficient|contagious|nutritious
+respiratory|While the stomach handles digestion, the lungs and trachea are the primary organs that make up the human ___ system.|nutritious|insufficient|contagious
+respiratory|During the biology lecture, the professor explained how oxygen enters the bloodstream through delicate ___ tissues inside the chest.|insufficient|contagious|nutritious
+respiratory|Online fitness influencers often recommend breathing exercises to improve lung capacity and boost overall ___ endurance during cardio workouts.|nutritious|insufficient|contagious
+respiratory|The ancient manuscript detailed herbal teas that medieval monks used to treat persistent coughs and other minor ___ infections.|insufficient|contagious|nutritious
+respiratory|When cooking over an indoor wood fire without proper ventilation, homeowners often experience eye irritation and sudden ___ discomfort.|contagious|nutritious|insufficient
+respiratory|The public health report emphasized that tobacco smoke remains the leading cause of chronic ___ diseases in modern industrial nations.|insufficient|contagious|nutritious
+be allergic to|People with severe pollen issues often need to stay indoors when plants bloom because they tend to ___ spring greenery.|make an appointment|make a reservation|split the bill
+be allergic to|During the baking class, the instructor reminded everyone that some students might ___ dairy products and eggs.|make an appointment|make a reservation|split the bill
+make an appointment|If you want to see the senior academic advisor before registration week closes, you should ___ at the main office desk.|be allergic to|make a reservation|split the bill
+make an appointment|The busy dentist advised her patient to ___ for his six-month root canal check-up before leaving the clinic today.|be allergic to|make a reservation|split the bill
+make an appointment|To get your passport renewed at the municipal bureau without waiting all day, it is best to ___ online beforehand.|be allergic to|make a reservation|split the bill
+make an appointment|After experiencing sudden migraines for a week, the student decided to ___ with the campus health physician.|be allergic to|make a reservation|split the bill
+make an appointment|The auto mechanic told me to ___ for next Tuesday morning so they could inspect my brakes properly.|be allergic to|make a reservation|split the bill
+make an appointment|Clients interested in getting a custom tattoo sleeve must first ___ for a consultation with the head studio artist.|be allergic to|make a reservation|split the bill
+make an appointment|Before visiting the tax consultant to sort out your deductions, you need to ___ by calling their receptionist.|be allergic to|make a reservation|split the bill
+make an appointment|The career counselor urged graduating seniors to ___ for a mock interview session before attending the job fair.|be allergic to|make a reservation|split the bill
+recover from|The doctor advised that proper nutrition is essential for patients to ___ severe viral infections quickly.|take off|put on|call off
+recover from|Citizens trapped inside the burning office building were taken to the hospital to ___ smoke inhalation injuries.|look into|turn off|put off
+recover from|Online shoppers who impulse-bought luxury items during the midnight sale often take weeks to ___ financial shock.|take up|bring up|give away
+recover from|Passengers on the delayed commuter train struggled to ___ the exhaustion caused by the scorching heat.|deal with|turn down|point out
+recover from|Tech companies experiencing sudden server outages usually need a full day to ___ unexpected data loss.|look up|look for|set up
+recover from|Gamers playing hardcore survival titles must wait patiently inside a safe zone to ___ heavy combat damage.|take place|check out|hand in
+recover from|Patients recovering in the orthopedic ward require intensive physical therapy to ___ complex joint replacement surgeries.|run out of|dispose of|enroll in
+recover from|Social media influencers posting controversial opinions online sometimes need months to ___ public backlash.|look after|look up to|catch up with
+dehydration|Runners in the desert marathon must drink plenty of fluids at every checkpoint to avoid severe ___ during the race.|custom|expense|volunteer
+dehydration|The hiker realized he had not packed enough water when he began showing symptoms of severe ___ on the trail.|infrastructure|startup|revenue
+dehydration|During the heatwave, doctors warned elderly citizens to stay indoors and drink extra water to prevent sudden ___ complications.|hygiene|population|expense
+dehydration|A severe lack of drinking water can quickly lead to ___ and heatstroke if you spend too many hours under the direct sun.|surgery|custom|benefit
+dehydration|The athlete collapsed on the field after losing too much body fluid, which doctors immediately diagnosed as acute ___ from overexertion.|surgery|volunteer|expense
+dehydration|Paramedics administered intravenous fluids to the stranded tourist who was suffering from extreme ___ after hours in the sun.|surgery|revenue|startup
+dehydration|To prevent ___ during your long flight, make sure to drink a glass of water every hour instead of just coffee or soda.|custom|expense|startup
+dehydration|The tropical climate caused the workers to sweat profusely, putting them at constant risk of ___ if they skipped their hourly water breaks.|surgery|startup|benefit
+surgery|The orthopedic specialist advised that knee ___ would be the most effective way to restore the injured athlete's mobility.|dehydration|budget|reminder
+surgery|After the accident on the battlefield, the wounded soldier required immediate ___ to save his life.|poverty|welfare|scholarship
+surgery|The orthopedic doctor recommended a minor ___ to repair the torn cartilage in my knee.|welfare|poverty|injury
+surgery|Medical technology has advanced so much that many types of ___ can now be performed using tiny robotic arms.|injury|scholarship|poverty
+surgery|Before undergoing any major ___, patients must discuss all potential risks and recovery times with their physician.|poverty|scholarship|welfare
+surgery|The hospital invested in state-of-the-art equipment to improve the success rate of complex heart ___ procedures.|scholarship|injury|poverty
+surgery|Recovery after abdominal ___ usually requires several days of bed rest and careful monitoring by nurses.|welfare|injury|scholarship
+surgery|Advances in laser technology have made eye ___ much safer and more common than it was a decade ago.|scholarship|poverty|welfare
+surgery|The veterinary team performed successful ___ on the injured stray cat to fix its broken leg.|injury|scholarship|poverty
+overwhelmed|When the sudden wave of late night orders crashed in, the cafe manager felt completely ___ during the dinner rush.|humble|thrifty|moody
+overwhelmed|Juggling three different programming projects at once left the software engineer feeling completely ___ by Friday afternoon.|honest|nervous|diligent
+overwhelmed|The single clerk at the campus registry counter was ___ by the hundreds of students trying to add classes.|passionate|furious|resentful
+overwhelmed|Running a busy animal shelter alone can easily become ___ when hundreds of injured dogs arrive in one week.|sympathetic|concerned|humble
+overwhelmed|She felt ___ by the massive volume of historical documents she had to read before writing her final thesis.|diligent|thrifty|honest
+overwhelmed|The young gamer was ___ by the sheer speed of the multiplayer match and could not keep up with the enemy team.|moody|passionate|furious
+overwhelmed|Volunteers at the food bank were ___ when an unexpected truckload of donations arrived right before closing time.|nervous|resentful|sympathetic
+overwhelmed|The rookie soccer player looked ___ when thousands of fans started chanting his name in the massive stadium.|concerned|humble|thrifty
+humble|Even though he scored the winning goal in the final minute, the striker remained ___ and praised his teammates.|resentful|furious|nervous
+humble|The history professor was remarkably ___ about his bestselling book, insisting that the archival team deserved all the credit.|moody|thrifty|passionate
+humble|Despite building one of the most popular gaming forums on the internet, the creator stayed ___ and answered beginner questions.|diligent|sympathetic|concerned
+humble|An experienced researcher should remain ___ in the face of new scientific discoveries rather than acting superior.|resentful|nervous|diligent
+humble|Even after leading the esports team to a national championship, the captain remained ___ during the live interview.|concerned|sympathetic|honest
+humble|The old watchmaker was proud of his craft yet remained ___ when customers praised his intricate mechanical repair work.|overwhelmed|furious|passionate
+moody|Our coach was unusually ___ before the tournament match, shouting at players one minute and laughing the next.|thrifty|humble|honest
+moody|The history teacher had a ___ personality, so students always checked his facial expressions before asking questions.|passionate|diligent|sympathetic
+moody|Playing online matches with a ___ teammate is difficult because their sudden anger ruins the team communication.|nervous|concerned|overwhelmed
+moody|The weather during our mountain hiking trip was as ___ as our guide, shifting from bright sunshine to heavy rain instantly.|humble|honest|passionate
+moody|When the video game update got delayed again, the online community became ___ and started arguing in the forums.|diligent|sympathetic|nervous
+moody|Teenagers can sometimes be ___ because of hormonal changes, swinging from extreme happiness to sudden sadness without warning.|resentful|thrifty|humble
+concerned|The history museum curator was deeply ___ about the rising humidity levels inside the medieval manuscript room.|furious|moody|thrifty
+concerned|University officials grew ___ when student attendance at morning lectures dropped below fifty percent.|passionate|diligent|humble
+concerned|Volunteers at the community center were ___ regarding the lack of funding for the winter clothing drive.|moody|thrifty|passionate
+concerned|During the casual chat in the cafe, my friend looked ___ about her upcoming university entrance examinations.|diligent|honest|resentful
+nervous|The rookie gamer felt extremely ___ before starting his first live broadcast in front of thousands of viewers.|thrifty|honest|moody
+nervous|Sitting in the university lecture hall, the transfer student felt ___ about introducing himself to the class.|passionate|furious|diligent
+nervous|The volunteer coordinator was a bit ___ while giving her first speech at the city charity gala.|resentful|sympathetic|humble
+nervous|History researchers often feel ___ when handling fragile original letters written centuries ago in the national archive.|moody|passionate|honest
+nervous|Having a brief chat before the job interview helped calm his ___ stomach and racing thoughts.|furious|diligent|resentful
+nervous|Even experienced actors can feel a little ___ backstage before the curtain rises on opening night.|humble|thrifty|moody
+passionate|The young historian was deeply ___ about uncovering forgotten stories from the ancient kingdom.|moody|thrifty|honest
+passionate|During the university seminar, the professor gave a ___ speech about protecting endangered marine wildlife.|furious|diligent|nervous
+passionate|Our team captain is extremely ___ about soccer, spending hours analyzing game tapes after every practice session.|resentful|sympathetic|humble
+passionate|Gamers who are ___ about game design often spend their weekends building custom levels in map editors.|overwhelmed|concerned|thrifty
+passionate|Chatting with a ___ local artist at the gallery opening gave us a fresh perspective on modern sculpture.|honest|resentful|diligent
+passionate|Science teachers must remain ___ if they want to inspire curious teenagers to pursue STEM careers.|sympathetic|overwhelmed|nervous
+passionate|The music instructor was so ___ about classical guitar that every student in his workshop stayed after hours to practice.|humble|concerned|thrifty
+thrifty|By being ___ with his student allowance, he managed to save enough money to buy a new gaming laptop.|furious|moody|honest
+thrifty|The school history club organized a book sale to fund their archive trip in a ___ way without wasting any paper.|passionate|diligent|nervous
+thrifty|Our soccer coach taught us ___ training methods that used recycled equipment instead of buying expensive gear.|resentful|sympathetic|humble
+thrifty|Volunteers at the community kitchen used ___ shopping habits to feed fifty people on a very small donation budget.|moody|furious|passionate
+thrifty|In the casual conversation about saving money, my friend shared some ___ tips for cutting down electricity bills.|honest|diligent|resentful
+thrifty|Gamers looking for cheap deals often wait for seasonal sales rather than buying new titles at full price due to ___ habits.|overwhelmed|concerned|furious
+honest|The young goalkeeper was ___ with the referee, admitting that he had touched the ball outside the penalty box.|moody|thrifty|passionate
+honest|During the history debate, the student gave an ___ assessment of the empire's economic mistakes.|diligent|resentful|nervous
+honest|Chatting with your close friends requires you to be ___ about your feelings rather than hiding your stress.|sympathetic|humble|furious
+honest|The gaming reviewer wrote an ___ critique of the hyped game, pointing out its flaws despite fan backlash.|overwhelmed|concerned|thrifty
+honest|The university professor appreciated the student for being ___ about missing the research deadline due to illness.|diligent|resentful|sympathetic
+honest|A good teammate will always give you ___ feedback on your performance during practice matches.|nervous|humble|furious
+honest|When the wallet was found in the hallway, the student turned it in to the front desk, proving he was completely ___ .|overwhelmed|concerned|thrifty
+sympathetic|The nurse was very ___ toward the injured soccer player, reassuring him that his knee would heal soon.|moody|thrifty|honest
+sympathetic|When my gaming console broke right before the tournament, my friends were quite ___ and let me use theirs.|resentful|furious|humble
+sympathetic|Chatting with a ___ listener can make a huge difference when you are struggling with university stress.|moody|furious|passionate
+sympathetic|The school counselor gave a ___ nod as the teenager explained his difficulties with making new friends.|thrifty|honest|diligent
+sympathetic|Good teammates are always ___ when someone misses an easy goal, offering encouraging words instead of blame.|resentful|nervous|humble
+furious|The soccer coach was ___ when the referee missed a clear penalty in the final minute of the match.|moody|thrifty|honest
+furious|History buffs were ___ when they learned that the old colonial building was demolished to build a parking lot.|passionate|diligent|nervous
+furious|My roommate was ___ because someone used his high-end gaming keyboard without asking permission.|resentful|sympathetic|humble
+furious|During our casual chat at lunch, Mark looked ___ about the sudden cancellation of the university concert.|moody|passionate|thrifty
+furious|Online gamers can become ___ if server lag ruins their ranked match during a tournament grand final.|honest|diligent|resentful
+furious|The museum director was ___ upon discovering that vandals had spray-painted the historic stone monument.|sympathetic|nervous|humble
+diligent|The history researcher was so ___ that she spent three weeks examining every single document in the national archives.|thrifty|honest|moody
+diligent|University students who are ___ with their daily reading assignments usually score higher on their midterm exams.|passionate|furious|nervous
+diligent|Our soccer team captain praised the ___ midfielders who ran tirelessly up and down the pitch for ninety minutes.|resentful|sympathetic|humble
+diligent|Gamers practicing for the regional esports tournament maintained a ___ training schedule of six hours every day.|overwhelmed|concerned|thrifty
+diligent|Volunteers worked in a ___ manner to pack thousands of emergency relief boxes before the storm arrived.|moody|passionate|furious
+diligent|The museum restoration expert was ___ in cleaning the centuries-old painting without damaging the delicate pigments.|sympathetic|nervous|humble
+diligent|A successful history student must be ___ when checking source references to avoid spreading false information.|overwhelmed|concerned|furious
+resentful|Junior players felt ___ when the coach gave all the starting positions to the newer transfer students.|moody|thrifty|honest
+resentful|Some history scholars grew ___ when their original research ideas were published by senior professors without credit.|passionate|diligent|nervous
+resentful|The community volunteers became ___ when the local government took credit for the park cleanup they organized.|overwhelmed|concerned|thrifty
+resentful|The employee became ___ toward her manager after being passed over for promotion three times in a row.|sympathetic|nervous|humble
+reach out|If you are struggling with the final chemistry project, feel free to ___ to our teaching assistant for guidance.|enroll in|hand in|put off
+reach out|During the community health crisis, local volunteers decided to ___ to vulnerable families and deliver fresh groceries.|turn down|break down|take off
+reach out|Employees who experience burnout can ___ to the human resources department to discuss mental health support options.|put up with|apply for|check out
+reach out|Unlike the previous manager, the new director always encourages team members to ___ whenever they face difficult technical problems.|bring up|put aside|cut down on
+reach out|Many nonprofit organizations ___ to international donors in order to secure funding for disaster relief efforts.|figure out|come up with|turn off
+reach out|Because the deadline is approaching, you should ___ to the project coordinator immediately to clarify the requirements.|get along with|set up|give up
+reach out|Students preparing for university entrance exams often ___ to teachers after class for extra practice materials.|look into|take place|look up
+reach out|Although studying abroad can feel lonely at first, you can easily ___ to your campus advisor for emotional support.|look up to|look forward to|take after
+enroll in|If you want to improve your graphic design skills, you should ___ the upcoming weekend workshop before all seats are taken.|reach out|hand in|put off
+enroll in|Many high school seniors decide to ___ an advanced coding bootcamp to prepare for computer science degrees.|turn down|break down|recover from
+enroll in|Unlike his friends who started working immediately after graduation, Mark chose to ___ a full-time university degree.|check out|bring up|put aside
+enroll in|Because professional certifications are in high demand, more working adults now ___ online certificate programs every year.|cut down on|figure out|come up with
+enroll in|Although the tuition fees are quite high, thousands of students still ___ this prestigious international business program.|turn off|get along with|set up
+enroll in|To qualify for the company scholarship, applicants must first ___ an accredited engineering degree program.|give up|look into|take place
+enroll in|Whenever local residents want to learn a foreign language, they can easily ___ community college classes during the autumn semester.|look up|look up to|look forward to
+hand in|Students must ___ their completed lab reports by Friday afternoon to avoid losing marks for late submission.|reach out|enroll in|put off
+hand in|Before leaving the conference room, every participant needs to ___ their evaluation feedback forms to the organizers.|turn down|break down|recover from
+hand in|Although the essay is quite short, you still need to ___ it before the strict midnight deadline.|take off|put up with|apply for
+hand in|Unlike the online quizzes which are graded automatically, these written assignments require you to ___ physical paper copies.|check out|bring up|put aside
+hand in|Employees finishing their remote work contracts should ___ their security badges to the office manager.|cut down on|figure out|come up with
+hand in|Because the professor is strict about deadlines, failing to ___ your research paper on time will result in a lower grade.|turn off|get along with|set up
+hand in|Travelers must ___ their customs declaration forms upon arrival at the international airport terminal.|give up|look into|take place
+hand in|Whenever group projects are finished, team members must ___ the final presentation slides to the instructor.|look up|look up to|look forward to
+enclosed|Please ensure that your signed permission slip is ___ in the stamped envelope before mailing it.|extracurricular|available|confidential
+enclosed|The ___ map in the back of the travel guide showed the hiking trail in great detail.|confidential|available|extracurricular
+enclosed|Travelers found the ___ ticket voucher inside the passport holder just before reaching the airport check-in desk.|extracurricular|confidential|available
+enclosed|Hospital staff checked to see if the patient consent form was ___ in the admission packet.|extracurricular|confidential|available
+extracurricular|Gamers often balance their long gaming hours with ___ activities like outdoor soccer or art clubs.|confidential|available|enclosed
+extracurricular|Students planning to travel abroad should highlight their ___ leadership roles on their college applications.|available|enclosed|confidential
+extracurricular|Music and concert organizing committees look for students with rich ___ experience in stage management.|enclosed|confidential|available
+extracurricular|Volunteering at the animal shelter is a popular ___ project among teenagers in our city.|confidential|available|enclosed
+extracurricular|Hospital volunteers often manage their shifts around school studies and ___ hobbies like piano lessons.|available|confidential|enclosed
+extracurricular|Public transport schedules can be disrupted by students rushing to after-school ___ events.|confidential|enclosed|available
+extracurricular|Many schools require teenagers to participate in at least one ___ sport or club every semester.|enclosed|available|confidential
+extracurricular|The school newsletter dedicated a full page to student achievements in various ___ activities.|available|confidential|enclosed
+confidential|Medical staff in the hospital must treat all patient health records as strictly ___ information.|extracurricular|available|enclosed
+confidential|Volunteers working on the refugee relief project signed a ___ agreement protecting family addresses.|available|enclosed|extracurricular
+confidential|The travel agency keeps client credit card details in a ___ digital database.|available|extracurricular|enclosed
+confidential|Concert organizers kept the secret VIP guest list entirely ___ until the night of the show.|enclosed|available|extracurricular
+confidential|The lawyer reminded her client that their phone conversation about the lawsuit must remain ___ .|available|extracurricular|enclosed
+confidential|Public transport security logs regarding passenger incidents are kept ___ to protect individual privacy.|extracurricular|enclosed|available
+confidential|Government officials discussed ___ diplomatic strategies behind closed doors during the summit.|enclosed|available|extracurricular
+available|Gamers checked online forums to see if the limited-edition graphics card was still ___ for purchase.|extracurricular|enclosed|confidential
+available|There were no seats ___ on the evening flight, so the tourist had to book the morning train.|confidential|extracurricular|enclosed
+available|Music fans rushed to buy concert tickets the moment they became ___ on the official website.|enclosed|confidential|extracurricular
+available|Volunteers checked if there were enough sleeping bags ___ at the community center for the shelter guests.|extracurricular|enclosed|confidential
+available|The head nurse checked which hospital beds were currently ___ for new emergency admissions.|enclosed|confidential|extracurricular
+available|Travel guides list several budget hotels that are affordable and ___ throughout the peak tourist season.|enclosed|confidential|extracurricular
+available|The manager asked if any conference rooms were ___ for the afternoon team meeting.|extracurricular|enclosed|confidential
+reach out|When setting up a new small business, it is important to ___ to local suppliers to build strong partnerships.|come across|hand in|figure out
+reach out|Travelers exploring a foreign country who lose their passports should ___ to their nearest embassy immediately.|turn up|give up|get along with
+reach out|Gamers experiencing recurring server disconnections can ___ to the customer support team via the official forum.|take after|go on|put off
+reach out|Shoppers who receive a damaged item from an online store need to ___ to the seller for a prompt replacement.|go along with|set up|enroll in
+reach out|Tech enthusiasts facing strange bugs in their new smartphones often ___ to online developer communities for troubleshooting.|come up with|put aside|take place
+reach out|A health article suggested that people feeling overwhelmed by stress should ___ to a licensed therapist for guidance.|look for|look up to|call for
+reach out|Environmental researchers studying local conservation projects decided to ___ to volunteer organizations for collaborative fieldwork.|embark on|cut down on|look forward to
+supervise|The space agency assigned a senior engineer to ___ the rocket assembly process before launch.|advertise|abolish|reserve
+supervise|A museum curator had to ___ the installation of the fragile ancient artifacts in the new gallery.|purchase|graduate|acquire
+supervise|The small business owner hired a manager to ___ the daily staff operations while she was away.|acquire|purchase|reserve
+supervise|When playing online multiplayer strategy games, experienced players often ___ the younger team members to secure a win.|acquire|purchase|reserve
+supervise|Online shopping platforms employ automated systems to ___ transactions and prevent fraudulent activity.|reserve|acquire|purchase
+supervise|During the space mission training, instructors closely ___ astronauts handling hazardous equipment simulations.|purchase|acquire|reserve
+supervise|The gallery director carefully watched the staff ___ the hanging of the valuable paintings.|acquire|purchase|reserve
+participate|Students who want to ___ in the upcoming space exploration project must submit their science proposals by Friday.|abolish|advertise|reserve
+participate|Visitors can ___ in the interactive history workshop at the museum this weekend.|reserve|abolish|advertise
+participate|Employees are encouraged to ___ in the annual small business innovation workshop to share new ideas.|advertise|reserve|abolish
+participate|Gamers from around the world eagerly sign up to ___ in the annual online esports tournament.|abolish|advertise|reserve
+participate|Many teenagers choose to ___ in online gaming forums to discuss strategy guides and tips.|reserve|abolish|advertise
+participate|Shoppers who ___ in the holiday loyalty program receive special discounts on electronics.|advertise|reserve|abolish
+participate|Astronauts must undergo rigorous physical training before they ___ in a spacewalk mission.|abolish|advertise|reserve
+participate|Museum members often get exclusive invitations to ___ in behind-the-scenes guided tours.|reserve|abolish|advertise
+evaluate|Mission controllers will ___ the telemetry data from the satellite before granting permission for orbit adjustment.|advertise|reserve|abolish
+evaluate|To ensure quality, the small business owner decided to ___ customer feedback from the past six months.|abolish|advertise|reserve
+evaluate|Game developers constantly ___ player feedback after a beta test to fix bugs and improve balance.|advertise|abolish|reserve
+evaluate|Social media algorithms ___ user engagement metrics to decide which posts appear on your feed.|reserve|abolish|advertise
+evaluate|Shoppers often read online reviews to ___ the quality of a product before making a purchase.|abolish|advertise|reserve
+evaluate|Scientists on the research team had to ___ the telescope images to confirm the discovery of a new asteroid.|reserve|abolish|advertise
+evaluate|The art committee met to ___ each sculpture submitted for the museum's modern exhibition.|advertise|reserve|abolish
+accomplish|Through careful teamwork, the crew managed to ___ their space mission objectives ahead of schedule.|abolish|advertise|reserve
+accomplish|Gamers feel a great sense of satisfaction when they finally ___ a notoriously difficult level.|abolish|advertise|reserve
+accomplish|With the help of new automation tools, the marketing team could ___ their campaign goals much faster.|reserve|abolish|advertise
+accomplish|After months of intense research, the scientists were able to ___ their goal of mapping the distant nebula.|reserve|abolish|advertise
+accomplish|The museum restoration crew worked through the night to ___ the gallery renovation before opening day.|abolish|advertise|reserve
+accomplish|The startup managed to ___ its fundraising target within just two weeks of launching online.|reserve|abolish|advertise
+postpone|Due to severe solar storm warnings, mission control had to ___ the satellite launch until conditions improved.|abolish|advertise|reserve
+postpone|Because of unexpected plumbing repairs in the main gallery, the museum had to ___ its grand opening.|reserve|abolish|advertise
+postpone|The small business had to ___ the staff meeting because the manager came down with a bad fever.|abolish|advertise|reserve
+postpone|When the game servers crashed right before the tournament, organizers had to ___ the matches by two hours.|reserve|abolish|advertise
+postpone|Heavy internet traffic forced the tech company to ___ the software update rollout until late tonight.|abolish|advertise|reserve
+postpone|The online retailer had to ___ the flash sale due to an unexpected glitch in their payment gateway.|reserve|abolish|advertise
+postpone|NASA officials decided to ___ the spacewalk because of dangerous debris floating near the space station.|abolish|advertise|reserve
+postpone|The museum curators had to ___ the artifact exhibition because the shipping crates were delayed.|reserve|abolish|advertise
+responsibility|While everyone enjoys the benefits of the clean neighborhood park, nobody wants to take ___ for picking up the litter.|complaint|colleague|reminder
+responsibility|Balancing part-time work and heavy coursework teaches university students how to manage their time and accept personal ___ effectively.|reputation|supervisor|permission
+responsibility|Instead of pointing fingers at others when the experiment failed, the senior researcher took full ___ for the calculation error.|contractor|assignment|registration
+responsibility|As the new shift leader on the manufacturing floor, he realized that managing safety protocols was his primary ___ from now on.|extension|qualification|requirement
+responsibility|The mayor emphasized during the town hall meeting that civic ___ begins with active participation in local elections.|colleague|employer|scholarship
+responsibility|Every pet owner has the legal ___ to ensure their animals are vaccinated and treated humanely according to state laws.|contract|deadline|registration
+contract|Before starting the apartment renovation, the homeowner carefully reviewed every clause in the building ___ to prevent misunderstandings.|responsibility|opportunity|scholarship
+contract|Although they had been dating for years, they never signed a legal document like a marriage ___ to combine their financial assets.|deadline|registration|requirement
+contract|The professional basketball player signed a lucrative three-year ___ with the city's reigning championship team yesterday morning.|colleague|employer|supervisor
+contract|Legal advisors warned the small startup against signing a binding ___ without having an attorney check the hidden penalties.|reputation|permission|assignment
+contract|The university signed a catering ___ to provide healthy cafeteria meals for more than five thousand students every single day.|complaint|reminder|extension
+contract|Workers at the port walked off the job after negotiations for a new labor ___ broke down late on Friday night.|qualification|contractor|registration
+contract|Buying a house requires signing a complex mortgage ___ that specifies interest rates and monthly repayment amounts.|responsibility|opportunity|deadline
+contract|The freelance graphic designer sent the completed logo design files after the client officially signed the digital service ___ yielding payment.|reputation|supervisor|permission
+employee|Each dedicated ___ at the technology firm received a generous year-end performance bonus for exceeding their quarterly targets.|employer|contractor|supervisor
+employee|An unhappy factory ___ accidentally broke a fragile glass panel after arguing with the floor manager about safety gear.|registration|requirement|qualification
+employee|The retail corporation offered special wellness programs to encourage every part-time and full-time ___ to maintain a healthy lifestyle.|reputation|permission|contract
+employee|During the safety audit, an experienced warehouse ___ demonstrated how to operate the heavy forklift without causing accidents.|responsibility|opportunity|deadline
+opportunity|Studying abroad provides a wonderful ___ for university students to immerse themselves in a different culture and language.|responsibility|contract|deadline
+opportunity|Volunteering at the animal shelter gave her a great ___ to gain practical experience in veterinary science before applying to university.|registration|requirement|qualification
+opportunity|Finding a stable job in a competitive market can be difficult, but networking events create an ___ to meet industry leaders.|contractor|supervisor|achievement
+opportunity|The community center opened its doors to offer a free coding ___ for local teenagers interested in software engineering careers.|permission|complaint|reputation
+opportunity|Missing yesterday's career fair meant losing a golden ___ to hand your resume directly to top multinational recruiters.|reminder|assignment|extension
+opportunity|Traveling to rural villages gives photographers a unique ___ to capture authentic cultural traditions before they disappear.|scholarship|colleague|employer
+opportunity|The sudden drop in airline ticket prices created an unexpected ___ for budget travelers to explore historical sites in Europe.|responsibility|contract|registration
+opportunity|Winning the regional science competition opened up an amazing ___ for the high school senior to study abroad on a full grant.|requirement|qualification|contractor
+employer|The strict labor law requires every Thai ___ to provide mandatory social security coverage and annual medical checkups for workers.|employee|contractor|supervisor
+employer|Finding a supportive and fair ___ is often more important than the starting salary when beginning your career path.|colleague|scholarship|reminder
+employer|The manufacturing company proved to be a responsible ___ by installing advanced air filters to protect its factory staff.|registration|requirement|qualification
+employer|Workers went on strike after the stubborn ___ refused to negotiate better safety standards for the underground mining team.|assignment|extension|complaint
+employer|An innovative tech ___ in Silicon Valley allows staff members to bring their dogs to the office on Fridays.|reputation|permission|opportunity
+employer|Before accepting the job offer, she researched the prospective ___ online to check employee reviews and corporate culture values.|responsibility|contract|deadline
+employer|Government regulations punish any careless ___ who fails to pay minimum wage or ignores mandated overtime compensation rules.|scholarship|reminder|registration
+deadline|The professor announced that the strict ___ for submitting the semester history research paper would be next Friday at midnight.|responsibility|contract|opportunity
+deadline|When working on a busy group project, setting an internal ___ a few days early helps prevent last-minute panic attacks.|employer|registration|requirement
+deadline|Editors enforced a tight publication ___ so the morning newspaper could be printed and distributed across the city before dawn.|qualification|contractor|supervisor
+deadline|Missing the scholarship application ___ meant waiting another whole year before getting a chance to apply for university funding.|achievement|permission|complaint
+deadline|The architect worked through the night to meet the client's impossible ___ for the final blueprint submission.|reputation|reminder|assignment
+deadline|University students often drink excessive amounts of coffee when trying to finish their term papers before the midnight ___ arrives.|extension|scholarship|colleague
+deadline|Online registration systems automatically lock down and reject any further entries the moment the official midnight ___ passes.|employer|registration|requirement
+registration|Students must complete their course ___ online before the university computer system closes access for the new semester.|responsibility|contract|deadline
+registration|Please finalize your official conference ___ by Friday evening to secure your seat in the main auditorium during the keynote speech.|employer|requirement|qualification
+registration|Early online ___ for the marathon opens on Monday, offering a discounted entry fee for runners who sign up first.|contractor|supervisor|achievement
+registration|The museum introduced a free online ticket ___ system to manage visitor numbers and prevent overcrowding in exhibition halls.|permission|complaint|reputation
+registration|Without completing the mandatory vehicle ___ process at the department of transport, driving your newly bought car is illegal.|reminder|assignment|extension
+registration|The language school requires proof of identity during the initial student ___ before assigning classrooms and issuing ID cards.|scholarship|colleague|employer
+registration|The community swimming pool announced that its annual membership ___ will begin on the first day of next month.|requirement|qualification|contractor
+requirement|Meeting the high processing speed ___ is essential for running the latest virtual reality gaming software smoothly without lags.|responsibility|contract|deadline
+requirement|Passing the physical fitness test is a mandatory ___ for anyone who wants to join the elite police rescue academy.|contractor|supervisor|achievement
+requirement|A good command of spoken English is a key ___ for applicants hoping to work at the international airline customer service desk.|permission|complaint|reputation
+requirement|Before buying a pet lizard, you should research its specific dietary and temperature ___ to ensure it stays healthy.|reminder|assignment|extension
+requirement|The software engineer checked every system ___ listed in the manual before installing the heavy database management program.|scholarship|colleague|employer
+qualification|Meeting the minimum educational ___ ensures that candidates can handle the difficult tasks of the specialized medical profession.|responsibility|contract|deadline
+qualification|An important ___ for joining the high school debate team is the ability to speak clearly and persuasively in front of crowds.|contractor|supervisor|achievement
+qualification|Holding a valid pilot license is the primary ___ required before anyone is allowed to fly a commercial passenger airplane.|permission|complaint|reputation
+qualification|The university admissions committee checked each applicant's academic ___ before offering spots in the competitive medical program.|reminder|assignment|extension
+qualification|Having years of experience in kitchen management is a major ___ for anyone applying to be head chef at this restaurant.|scholarship|colleague|employer
+contractor|Before signing an agreement, the homeowner asked the building ___ to provide a detailed estimate of material and labor costs.|responsibility|contract|deadline
+contractor|An external IT ___ secured the hospital's computer database against potential cyber attacks and dangerous malware threats.|employer|registration|requirement
+contractor|The city hired a private road ___ to repave the bumpy highway before the heavy monsoon rainy season begins.|achievement|permission|complaint
+contractor|Always ask for references and check previous projects before hiring a general ___ to remodel your home kitchen.|reputation|reminder|assignment
+contractor|The school administration brought in an electrical ___ to upgrade the old wiring system in the old library building.|extension|scholarship|colleague
+contractor|An experienced landscaping ___ transformed the messy hotel garden into a beautiful tropical paradise with exotic flowers.|responsibility|contract|employer
+contractor|The corporate office hired a cleaning ___ to sanitize all carpets and office desks over the long holiday weekend.|deadline|registration|requirement
+supervisor|Unlike an ordinary team member, the floor ___ is responsible for checking the quality of everyone's daily manufacturing work.|responsibility|contract|deadline
+supervisor|She reported the sudden laboratory equipment malfunction to her senior ___ immediately before leaving the workshop for lunch.|employer|registration|requirement
+supervisor|The factory hired a strict new ___, a person who monitors assembly workers and makes sure production runs without delays.|qualification|contractor|achievement
+supervisor|Employees should discuss any requests for extended vacation leave directly with their direct ___ before booking flights.|permission|complaint|reputation
+supervisor|The friendly office ___ praised the interns for finishing the quarterly financial report ahead of schedule this week.|reminder|assignment|extension
+supervisor|During the safety drill, the shift ___ guided all the terrified office workers toward the nearest emergency exit stairwell.|scholarship|colleague|employer
+supervisor|The strict nursing ___ evaluated how well the student handled the emergency patient care scenario in the hospital ward.|registration|requirement|qualification
+achievement|Building a successful technology startup from scratch is an incredible business ___ for a young ambitious entrepreneur.|responsibility|contract|deadline
+achievement|Designing a zero-emission electric engine is considered a remarkable technological ___ in the modern automotive industry.|employer|registration|requirement
+achievement|Decoding the complex human genetic sequence marked a major medical ___ in modern molecular biology research.|qualification|contractor|supervisor
+achievement|Graduating with first-class honors from medical school was her greatest personal ___ after years of sleepless nights studying.|permission|complaint|reputation
+achievement|Climbing to the summit of Mount Everest without supplemental oxygen is a monumental physical ___ for any mountaineer.|reminder|assignment|extension
+achievement|The artist considered winning the national painting prize to be her greatest professional ___ since starting her career.|scholarship|colleague|employer
+achievement|Saving the endangered wildlife habitat from industrial developers was hailed as a tremendous environmental ___ by local activists.|deadline|registration|requirement
+permission|Make sure you have the manager's written ___ before leaving the office early on a Friday afternoon to catch your flight.|responsibility|contract|deadline
+permission|You need your parents' written ___ to join the overnight school camping trip to the national park next weekend.|qualification|contractor|supervisor
+permission|The documentary film crew obtained official ___ to shoot inside the ancient royal palace after months of paperwork.|achievement|complaint|reputation
+permission|Parking in the reserved faculty zone without special university ___ will result in an expensive fine and a towed car.|reminder|assignment|extension
+permission|Journalists must get proper press ___ before entering restricted disaster zones to report on the rescue operations.|scholarship|colleague|employer
+permission|Entering the wildlife reserve after sunset is strictly prohibited unless you hold special government research ___ documents.|deadline|registration|requirement
+complaint|The angry customer submitted a formal ___, a written statement expressing deep dissatisfaction with the broken coffee machine.|responsibility|contract|deadline
+complaint|Medical researchers investigated a patient ___ about adverse side effects experienced after taking the newly approved vaccine.|employer|registration|requirement
+complaint|The downtown restaurant received a negative ___ after a customer found a piece of plastic hidden inside the salad bowl.|qualification|contractor|supervisor
+complaint|A hotel manager listened patiently to the guest's loud ___ regarding the noisy air conditioning unit in room four.|achievement|permission|reputation
+complaint|Customer service representatives must handle every consumer ___ with empathy and a calm professional attitude.|reminder|assignment|extension
+complaint|The airline desk staff dealt with a long queue of angry passengers filing a ___ about delayed luggage arrivals.|scholarship|colleague|employer
+complaint|The consumer protection agency investigated a public ___ about misleading advertising claims made by the cosmetic brand.|deadline|registration|requirement
+reputation|Spreading false rumors online can permanently damage a person's professional and personal ___ within the tech industry.|responsibility|contract|deadline
+reputation|The indie game studio earned a stellar international ___ for creating immersive storytelling experiences and beautiful graphics.|employer|registration|requirement
+reputation|Although the hotel serves cheap rooms, its terrible hygiene has severely damaged its ___ among international tourists.|qualification|contractor|supervisor
+reputation|A restaurant can easily lose its hard-earned ___ for cleanliness if health inspectors discover pests in the kitchen pantry.|achievement|permission|complaint
+reputation|The politician worked hard to rebuild her damaged ___ after the financial scandal exposed during the mayoral election.|reminder|assignment|extension
+reputation|Building a trustworthy brand ___ takes decades of honest business practices, but only a single mistake to destroy it.|scholarship|colleague|employer
+reputation|An unverified online review can unfairly harm a small local bakery's business ___ if it spreads widely across social media.|deadline|registration|requirement
+reminder|Unlike a detailed instruction manual, a simple calendar ___ only needs to help people remember an important task or meeting.|responsibility|contract|deadline
+reminder|The pop-up notification on her phone served as a useful ___, a message designed to help someone remember the dentist appointment.|employer|registration|requirement
+reminder|I put a sticky note on the refrigerator door as a visual ___ so I would not forget to buy milk and eggs.|qualification|contractor|supervisor
+reminder|The teacher sent an email to the class as a gentle ___ about the upcoming history quiz scheduled for next Monday morning.|achievement|permission|complaint
+reminder|Setting a daily alarm on your smartphone is an effective ___ to take your prescribed vitamins at the exact same time.|reputation|assignment|extension
+reminder|She tied a red ribbon around her finger as a quirky mental ___ to bring her passport to the airport tomorrow.|deadline|registration|requirement
+assignment|The journalist received a dangerous overseas ___ to report from the front lines of the civil war in Eastern Europe.|responsibility|contract|deadline
+assignment|The biology professor handed out a challenging research ___ on cellular respiration and energy transfer mechanisms.|employer|registration|requirement
+assignment|Completing this complex university group ___ requires strong cooperation and clear task division among all members.|qualification|contractor|supervisor
+assignment|The art teacher gave the class a creative ___ to paint a self-portrait using only bright primary colors.|achievement|permission|complaint
+assignment|Working on an overseas consulting ___ allowed the young financial analyst to travel across Asia and Europe.|reputation|reminder|extension
+assignment|The detective took on a difficult missing person ___ that required searching through abandoned warehouses downtown.|scholarship|colleague|employer
+extension|The city council approved the budget ___ necessary to complete the public transit railway project ahead of winter weather.|responsibility|contract|deadline
+extension|The landlord agreed to grant a short rent ___ when the tenant experienced sudden financial difficulties after losing his job.|employer|registration|requirement
+extension|The university library offers a digital book loan ___ service for students conducting postgraduate thesis research late at night.|qualification|contractor|supervisor
+extension|The construction company requested a two-week ___ on their building project deadline due to heavy continuous rainfall.|achievement|permission|complaint
+extension|Students struggling to finish their essays can request a formal deadline ___ by emailing the department head before Friday.|reputation|reminder|assignment
+extension|The telephone company announced an ___ of their fiber optic network service to cover rural villages in the northern mountains.|scholarship|colleague|employer
+scholarship|Many ambitious students rely on a government ___ to pay for their expensive university tuition fees and living expenses.|responsibility|contract|deadline
+scholarship|She applied for a prestigious science ___ to fund her doctoral research on renewable solar energy sources in Germany.|employer|registration|requirement
+scholarship|Winning a competitive sports ___ allowed the talented basketball player to attend college without worrying about tuition costs.|achievement|permission|complaint
+scholarship|The foundation awards an annual art ___ to talented high school graduates who want to study painting in Paris.|reputation|reminder|assignment
+scholarship|Getting a full academic ___ requires maintaining a near-perfect grade point average throughout your high school years.|extension|colleague|employer
+scholarship|The university established a new music ___ to help underprivileged students pursue their passion for classical violin performance.|deadline|registration|requirement
+colleague|An experienced office ___ showed me the best shortcuts to use in our complicated spreadsheet accounting software.|responsibility|contract|deadline
+colleague|My friendly office ___ and I have worked together in the same marketing department for five years.|employer|registration|requirement
+colleague|When facing a difficult coding problem, it is always a good idea to ask a knowledgeable ___ for advice.|achievement|permission|complaint
+colleague|The helpful IT ___ spent an hour troubleshooting my broken laptop printer connection before the morning meeting.|reputation|reminder|assignment
+colleague|Working closely with a creative design ___ helped her come up with an innovative advertising campaign concept.|extension|scholarship|employer
+colleague|An observant research ___ noticed an error in the laboratory data calculation just before publication of the paper.|deadline|registration|requirement
+enclosed|Please find the schedule for the upcoming semester ___ in this orientation email sent to your student portal.|accessible|extracurricular|available
+enclosed|During the museum visit, visitors noticed that the ancient artifact was ___ inside a temperature-controlled glass case for its protection.|accessible|available|historic
+enclosed|Students taking part in the university life panel discussion received an itinerary ___ with their welcome badges at the registration desk.|available|personal|accessible
+enclosed|The hospital billing department sent a breakdown of the room charges, with the itemized receipt ___ in the official mail.|personal|available|accessible
+enclosed|Fans attending the major sports championship found the venue map ___ inside the official event program handed out at the gate.|available|accessible|personal
+enclosed|The research team submitted their funding proposal with the budget spreadsheet ___ as a separate PDF file.|personal|available|accessible
+inquiry|The police launched an official ___ into the missing digital records found on the corporate server.|allowance|outbreak|requirement
+inquiry|Please direct any technical ___ regarding the mobile application to our support team.|expense|investment|priority
+inquiry|She made a quiet ___ at the front desk about whether the library offers weekend passes.|liability|allowance|contractor
+inquiry|An unexpected ___ from a curious investor delayed the final signing of the merger agreement.|outbreak|requirement|allowance
+inquiry|The committee opened an ___ to determine why the new public playground equipment rusted so quickly.|liability|contractor|expense
+inquiry|He submitted a quick ___ on the city council website to check if local parks are open on holidays.|expense|outbreak|requirement
+inquiry|Local journalists started an ___ after noticing unusual financial transactions on the town hall portal.|requirement|investment|allowance
+inquiry|The museum director welcomed every ___ from visitors who wanted to know more about the ancient pottery.|allowance|liability|expense
+subject|Please make sure your email ___ clearly states whether you are asking about shipping or refunds.|dietary supplement|contractor|requirement
+subject|Mathematics is a compulsory ___ for all high school students before they can enter university engineering programs.|investment|allowance|liability
+subject|The history teacher picked a fascinating ___ about ancient trade routes for our final group presentation.|expense|requirement|outbreak
+subject|Every message you send through the contact form needs a descriptive ___ so our staff can route it correctly.|outbreak|dietary supplement|investment
+subject|Students could pick any science ___ they liked, ranging from marine biology to atmospheric physics.|allowance|requirement|contractor
+subject|When writing professional emails, using a vague ___ like hello can cause your message to be ignored.|contractor|dietary supplement|expense
+subject|The online forum required users to select a specific ___ tag before posting their questions about video editing.|requirement|investment|liability
+subject|Physics used to be her favorite ___ in high school until she discovered the excitement of computer programming.|outbreak|allowance|dietary supplement
+internship|She secured a prestigious summer ___ at a leading tech startup to gain hands-on software engineering experience.|addiction|curriculum|contractor
+internship|Doing a marketing ___ during her junior year gave her the practical skills needed to find a job quickly.|deflation|allowance|dietary supplement
+internship|The university encourages engineering students to complete a local ___ before graduation to understand industry standards.|contractor|addiction|curriculum
+internship|After finishing her graphic design ___, she was immediately offered a full-time position by the creative agency.|dietary supplement|deflation|allowance
+internship|An unpaid ___ in a wildlife sanctuary helped him decide that conservation biology was his true calling.|curriculum|contractor|addiction
+internship|Finding a meaningful ___ in a competitive city can be difficult without a strong academic portfolio and good references.|addiction|curriculum|contractor
+internship|The museum offered a specialized curatorial ___ for undergraduate students interested in preserving historical artifacts.|deflation|allowance|dietary supplement
+applicant|Every scholarship ___ must provide letters of recommendation from at least two former high school teachers.|contractor|allowance|dietary supplement
+applicant|The human resources department interviewed every qualified ___ before making a final hiring decision for the marketing role.|addiction|curriculum|deflation
+applicant|An unsuccessful ___ can request feedback from the hiring manager to improve future job interview performance.|curriculum|contractor|allowance
+applicant|Each grant ___ was required to present their community project proposal directly to the city council committee.|deflation|dietary supplement|addiction
+applicant|The software automatically screened every job ___ based on keywords found in their uploaded resumes.|allowance|contractor|curriculum
+applicant|Only one lucky ___ out of hundreds of entries won the grand prize in the national design competition.|addiction|deflation|dietary supplement
+applicant|The university admissions office notified each prospective ___ about their scholarship status via email last Tuesday.|contractor|curriculum|allowance
+applicant|A successful fellowship ___ usually demonstrates both academic excellence and a strong commitment to volunteering.|dietary supplement|addiction|deflation
+semester|During the final weeks of the autumn ___, students often spend their weekends studying intensively in the library.|deflation|curriculum|dietary supplement
+semester|The professor announced a major change to the reading list at the very beginning of the spring ___.|addiction|contractor|allowance
+semester|She decided to take an extra elective class next ___ to finish her degree requirements a bit earlier.|contractor|deflation|curriculum
+semester|University tuition fees are typically paid twice a year, once before each academic ___ begins.|dietary supplement|addiction|allowance
+semester|Many exchange students arrive on campus just a few days before the orientation week for the fall ___ starts.|allowance|curriculum|contractor
+semester|His grades improved significantly over the course of the previous ___ thanks to regular attendance and tutoring.|deflation|dietary supplement|addiction
+semester|The campus bookstore becomes extremely crowded with students buying textbooks right before classes start each ___.|curriculum|contractor|allowance
+look forward to|Even though the final exams are stressful, students ___ the long summer vacation starting next month.|look after|look up to|break down
+look forward to|Family members who live abroad always ___ annual holiday gatherings when everyone travels home.|look into|call off|put up with
+look forward to|Rural villagers ___ the completion of the new agricultural road because it will help transport crops faster.|give away|go on|run out of
+look forward to|During the history lesson about space exploration, the teacher asked who would ___ joining future missions.|turn off|cut down on|look for
+look forward to|In a casual chat between friends, Maya mentioned that she did not ___ attending the dentist tomorrow.|call for|come across|get over
+look forward to|Commuters using public transport every morning rarely ___ the crowded rush hour on rainy days.|get along with|catch up with|come up with
+look forward to|Smartphone users usually ___ software updates that promise better battery life and cool new features.|go along with|look up to|look into
+look forward to|Farmers waiting for the monsoon season ___ the first heavy rain to soften the dry soil.|break down|call off|put up with
+get along with|In a casual conversation about roommates, Leo said it is sometimes hard to ___ someone who stays up all night.|go along with|turn off|run out of
+get along with|Passengers on crowded buses usually try to ___ each other to maintain a calm atmosphere.|cut down on|look for|call for
+get along with|Teachers often remind students that learning to ___ diverse classmates builds important social skills.|look forward to|catch up with|look after
+catch up with|After missing a week of school due to illness, Leo had to study hard to ___ his classmates.|call off|put up with|give away
+catch up with|Farmers rushing to harvest their crops before the storm tried to ___ the changing weather patterns.|go on|go along with|turn off
+catch up with|During a chat between friends at a cafe, Sarah promised to ___ her reading list over the weekend.|run out of|cut down on|look for
+catch up with|Electric vehicle manufacturers are racing to ___ surging consumer demand as global fuel prices rise.|call for|come across|come up with
+catch up with|Older relatives often use social media apps to ___ younger family members living in distant cities.|get over|look forward to|get along with
+catch up with|The historical documentary showed how developing nations tried to ___ wealthier economies through rapid industrialization.|look after|look up to|look into
+catch up with|Commuters delayed by signal failures on the subway had to rush to ___ their morning schedules.|break down|call off|put up with
+catch up with|Nutritionists warned that a poor diet today will eventually ___ people as they grow older.|put up with|give away|go on
+look after|Experienced farmers know how to ___ newborn calves during the coldest nights of the winter season.|go along with|turn off|run out of
+look after|In a busy household, older siblings often have to ___ younger children while parents work late in the fields.|cut down on|look for|call for
+look after|Veterinary clinics hire dedicated assistants to ___ recovering animals after they undergo major medical procedures.|come across|come up with|get over
+look after|During the historical evacuation, neighbors agreed to ___ the homes and pets left behind in the village.|look forward to|get along with|catch up with
+look after|Friends chatting at a bus stop discussed who would ___ the stray cat while someone went on holiday.|look up to|look into|break down
+look after|Public parks require groundskeeping teams to ___ the greenery and ensure safe walking paths for visitors.|call off|put up with|give away
+look up to|Young athletes in rural sports clubs often ___ national champions who started from small towns.|call for|come across|come up with
+look up to|History lessons often highlight how citizens ___ leaders who demonstrate remarkable courage during national crises.|get over|look forward to|get along with
+look up to|In a casual chat about role models, teenagers explained why they ___ musicians who support charity causes.|look into|break down|call off
+look up to|Family members who show great patience during hard times are usually the ones children ___ the most.|go along with|turn off|run out of
+look up to|Historians noted that many scholars ___ philosophers who questioned conventional wisdom in ancient times.|cut down on|look for|call for
+look up to|Technology enthusiasts ___ engineers who invent open-source software to help people worldwide.|come across|come up with|get over
+look into|Police officers gathered evidence at the farm to ___ reports of stolen agricultural equipment.|break down|call off|put up with
+look into|In a conversation between friends, Mark suggested they ___ the cost of renting a van for their road trip.|give away|go on|go along with
+look into|Public health officials decided to ___ the rising number of respiratory complaints in the industrial district.|turn off|run out of|cut down on
+look into|School administrators promised to ___ the Wi-Fi connectivity issues affecting student tablets in the library.|look for|call for|come across
+look into|Historians encouraged researchers to ___ newly discovered letters written during the early twentieth century.|come up with|get over|look forward to
+look into|Commuters asked transit authorities to ___ the repeated delays on the evening train line.|get along with|catch up with|look after
+break down|Historians studying old economic treaties often have to ___ complex legal language into plain summaries.|call off|put up with|give away
+break down|During an emotional conversation between friends, Mia began to ___ after talking about her stressful week.|go on|go along with|turn off
+break down|Chemistry teachers use whiteboard diagrams to ___ complicated molecular structures for high school students.|run out of|cut down on|look for
+break down|Public transport networks can ___ completely if a major power outage shuts down the central signaling computer.|call for|come across|come up with
+break down|Social media algorithms ___ large amounts of user data to recommend relevant news articles and videos.|get over|look forward to|get along with
+break down|Elderly villagers recalled how old wooden windmills would frequently ___ during fierce winter storms.|catch up with|look after|look up to
+call off|Organizers had to ___ the outdoor agricultural fair after a sudden thunderstorm flooded the entire village square.|cut down on|look for|call for
+call off|In a workplace email, the manager announced they had to ___ the afternoon meeting due to technical failures.|come across|come up with|get over
+call off|History buffs were disappointed when the museum had to ___ the guided tour of the ancient ruins.|look forward to|get along with|catch up with
+call off|Friends chatting at the bus stop wondered if the rain would force the sports committee to ___ the soccer match.|look after|look up to|look into
+call off|Farmers worried that a late frost would force them to ___ planting their spring vegetable seeds.|put up with|give away|go on
+put up with|Living in a bustling metropolis means you must ___ constant construction sounds and narrow crowded sidewalks.|cut down on|look for|call for
+put up with|Farmers in dry regions often have to ___ severe water shortages during prolonged summer heatwaves.|come across|come up with|get over
+put up with|In a conversation between friends, Liam complained that he could not ___ his roommate's noisy video games.|look forward to|get along with|catch up with
+put up with|Citizens shouldn't have to ___ outdated municipal water systems that fail safety standards during heavy rains.|look after|look up to|look into
+put up with|Social media users are forced to ___ annoying banner advertisements when browsing free news websites.|go along with|turn off|run out of
+give away|During the village festival, local farmers volunteered to ___ baskets of fresh fruit to visiting children.|look forward to|get along with|catch up with
+give away|In a technology blog post, the author explained why some software companies ___ basic versions of their apps.|look after|look up to|look into
+give away|Friends chatting at a cafe joked about who would ___ their old textbooks at the end of the semester.|break down|call off|put up with
+give away|Public libraries sometimes ___ old paperback novels to make room for newly published research books.|go along with|turn off|run out of
+give away|The community center decided to ___ unused winter blankets to families affected by the storm.|cut down on|look for|call for
+go on|In a casual chat between friends, Sam asked what was happening and why the music concert had to ___ so late.|break down|call off|put up with
+go on|Farmers worried that if the dry weather were to ___, their entire corn harvest would wither away.|go along with|turn off|run out of
+go on|Technology platforms allow users to ___ reading news articles across different devices without losing their place.|cut down on|look for|call for
+go on|Teachers encouraged students to ___ asking questions even if the science topic seemed difficult at first.|come across|come up with|get over
+go along with|In a casual chat, Sarah said she did not really like the restaurant choice but would ___ her friends.|break down|call off|put up with
+go along with|Technology committees rarely reject new proposals immediately; instead, they try to ___ innovative ideas.|cut down on|look for|call for
+go along with|Passengers on crowded buses usually ___ the driver's request to move toward the rear doors.|come across|come up with|get over
+go along with|Friends planning a road trip agreed to ___ whoever suggested the most interesting historical landmarks.|look forward to|get along with|catch up with
+turn off|Many modern smartphones allow users to ___ notification sounds while studying or attending university lectures.|look after|look up to|look into
+turn off|Drivers entering the historic town center were told to ___ their car engines while waiting at the checkpoint.|cut down on|look for|call for
+turn off|Public library visitors must ___ the ringers on their mobile phones before entering the reading room.|come across|come up with|get over
+turn off|Farmers using automated irrigation systems can program timers to ___ the water pumps at midnight.|look forward to|get along with|catch up with
+turn off|History documentaries sometimes use dramatic sound effects that can ___ viewers who prefer quiet narration.|look after|look up to|look into
+run out of|In a chat between friends, Anna realized she was about to ___ mobile data before reaching her destination.|cut down on|look for|call for
+run out of|History students researching in the archive worried they would ___ printer paper before finishing their notes.|come across|come up with|get over
+run out of|Public transit authorities warned that the city might ___ space for electric vehicle charging stations downtown.|look forward to|get along with|catch up with
+run out of|Households relying on firewood during winter often ___ fuel supplies before the snow melts in spring.|look after|look up to|look into
+run out of|Technology startups must secure funding before they ___ money during the early product development phase.|break down|call off|put up with
+cut down on|My dentist told me to ___ sugary drinks if I want to prevent cavities and maintain healthy teeth.|put up with|give away|go on
+cut down on|In a health class discussion, students learned why teenagers should ___ the time spent staring at glowing screens.|come across|come up with|get over
+cut down on|Farmers trying to manage rising fertilizer costs decided to ___ chemical usage and try organic methods.|look forward to|get along with|catch up with
+cut down on|Historians studying the industrial era noted how factories tried to ___ waste materials to save money.|look after|look up to|look into
+cut down on|Friends chatting about fitness goals agreed to ___ late-night snacking and go for evening walks instead.|put up with|give away|go on
+look for|Environmental researchers walk through the forest canopy to ___ rare nesting birds and monitor their populations.|go along with|turn off|run out of
+look for|In a casual chat between friends, Ben mentioned he was trying to ___ a second-hand bicycle for commuting.|look forward to|get along with|catch up with
+look for|History students visited the municipal library to ___ old newspaper clippings about the 1950 flood.|break down|call off|put up with
+look for|Commuters left their bags on the seat and started to ___ their misplaced train tickets in panic.|put up with|give away|go on
+look for|Social media users often ___ groups dedicated to gardening, cooking, or local history hobbies.|go along with|turn off|run out of
+call for|History textbooks show that great national crises often ___ extraordinary leadership and unity.|break down|call off|put up with
+call for|Friends chatting about the school festival agreed that organizing a music concert would ___ months of planning.|put up with|give away|go on
+call for|Public safety guidelines ___ all citizens to remain calm and follow instructions during emergency drills.|go along with|turn off|run out of
+come across|While cleaning out the dusty attic yesterday, I happened to ___ my grandmother's vintage leather photo album.|look forward to|get along with|catch up with
+come across|During a history walk through the old town, tourists can ___ statues commemorating nineteenth-century reformers.|look after|look up to|look into
+come across|In a casual conversation between friends, Maya mentioned she had ___ a great recipe for homemade bread.|break down|call off|put up with
+come across|Farmers clearing the old orchard path did not expect to ___ the ruins of a stone wall.|put up with|give away|go on
+come across|Technology bloggers frequently ___ hidden software features while testing new operating system updates.|go along with|turn off|run out of
+come across|Commuters rushing through the subway station might ___ flyers advertising the upcoming community festival.|cut down on|look for|call for
+come up with|In a brainstorming session for the history project, Leo managed to ___ a brilliant timeline presentation idea.|break down|call off|put up with
+come up with|Farmers in drought-prone regions had to ___ an efficient drip-irrigation method using recycled plastic bottles.|put up with|give away|go on
+come up with|Friends chatting at a cafe tried to ___ a fun weekend itinerary that fit everyone's tight budget.|go along with|turn off|run out of
+come up with|Technology engineers worked overnight to ___ a patch for the critical security flaw in the app.|cut down on|look for|call for
+come up with|Historians often wonder how ancient architects managed to ___ such advanced engineering designs without modern tools.|look forward to|get along with|catch up with
+get over|Even though losing the championship was painful, the young players managed to ___ their disappointment quickly.|look after|look up to|look into
+get over|In a casual chat between friends, Mia admitted she was still trying to ___ her fear of public speaking.|go along with|turn off|run out of
+get over|Farmers working hard during the harvest season soon ___ their physical exhaustion once the crops are safely stored.|cut down on|look for|call for
+get over|Commuters delayed by the sudden train breakdown struggled to ___ their annoyance during the journey home.|look forward to|get along with|catch up with
+get over|Family members comforting a sick relative were relieved when the child began to ___ the flu.|look after|look up to|look into
+break the ice|During the family dinner, my uncle told a funny childhood story just to ___ after an awkward silence.|red-handed|under the weather|be over the moon
+break the ice|To help the new exchange student feel welcome, the school club organized a quick group game to ___ right away.|in the same boat|a piece of cake|hit the books
+break the ice|When travelling abroad with strangers on a bus tour, sharing snacks is a great way to ___ quickly.|do someone a favor|cost an arm and a leg|give someone a lift
+break the ice|In farming communities, neighbours often chat about the weather over the fence to ___ before talking business.|once in a blue moon|a blessing in disguise|in the same boat
+break the ice|During our gaming group voice chat, someone always makes a silly joke to ___ before we start a difficult match.|red-handed|under the weather|be over the moon
+break the ice|At the beginning of the school club meeting, the president used an icebreaker activity to ___ among the shy members.|a piece of cake|cost an arm and a leg|hit the books
+break the ice|When meeting your partner's relatives for the first time, bringing a small gift helps ___ instantly.|do someone a favor|a blessing in disguise|give someone a lift
+break the ice|During the long train journey abroad, offering to share your guidebook is an easy way to ___ with fellow passengers.|once in a blue moon|under the weather|red-handed
+in the same boat|Since neither of us studied for the history pop quiz, we are both ___ and hoping for the best.|break the ice|a piece of cake|hit the books
+in the same boat|When the flight to our holiday destination got delayed for six hours, all the exhausted passengers were ___ in the terminal.|under the weather|red-handed|be over the moon
+in the same boat|Our family farm and the neighbouring orchards are ___ because the drought has ruined all our fruit crops this season.|cost an arm and a leg|do someone a favor|give someone a lift
+in the same boat|My best friend and I failed our driving tests on the same day, so we are ___ when it comes to retaking it next month.|a blessing in disguise|once in a blue moon|a piece of cake
+in the same boat|All the school club members missed the registration deadline due to a server crash, so everyone is ___ now.|break the ice|hit the books|red-handed
+in the same boat|Playing an online multiplayer game when your internet connection drops means you and your teammates are ___ during the boss fight.|under the weather|be over the moon|cost an arm and a leg
+in the same boat|When the local market flooded during the heavy storm, every vendor lost their goods and was ___ financially.|do someone a favor|give someone a lift|a blessing in disguise
+in the same boat|My brother and I are ___ because our parents grounded us both for missing our curfew last weekend.|once in a blue moon|a piece of cake|break the ice
+under the weather|My little sister felt too ___ to go to school today, so she stayed home in bed with a mild fever.|break the ice|in the same boat|hit the books
+under the weather|If you are feeling ___ during our family trip, you should rest in the hotel room instead of walking around the museum.|red-handed|be over the moon|cost an arm and a leg
+under the weather|The dairy farmer had to call a veterinarian because one of the prize cows looked ___ and refused to eat its feed.|do someone a favor|give someone a lift|a blessing in disguise
+under the weather|Grandma felt a bit ___ after working in the vegetable garden all afternoon, so she drank some warm herbal tea.|in the same boat|hit the books|red-handed
+under the weather|Even though I was feeling slightly ___ yesterday, I still managed to finish my school history homework on time.|be over the moon|cost an arm and a leg|do someone a favor
+under the weather|Travelers who feel ___ on a long flight should ask the cabin crew for some bottled water and medicine.|give someone a lift|a blessing in disguise|a piece of cake
+under the weather|My best friend looked quite ___ at the school club meeting, coughing and sneezing throughout the entire discussion.|once in a blue moon|break the ice|in the same boat
+red-handed|The teacher walked into the empty classroom and caught the prankster ___ writing silly jokes on the whiteboard.|break the ice|in the same boat|under the weather
+red-handed|Security guards at the museum caught the sneaky thief ___ trying to slip a small jade artifact into his coat pocket.|be over the moon|cost an arm and a leg|hit the books
+red-handed|When my little brother tried to steal a cookie from the jar before dinner, Mum caught him ___ behind the kitchen counter.|do someone a favor|give someone a lift|a blessing in disguise
+red-handed|The farmer caught the local raccoon ___ eating fresh corn straight from the stalks in the middle of the night.|a piece of cake|once in a blue moon|break the ice
+red-handed|During the school exam, the supervisor caught a student cheating ___ with notes hidden under their desk.|once in a blue moon|a piece of cake|break the ice
+cost an arm and a leg|Buying tickets to fly business class across the ocean for a family vacation will ___ if you do not book early.|break the ice|in the same boat|under the weather
+cost an arm and a leg|Imported gaming laptops with the newest graphics cards usually ___ at local electronics stores.|red-handed|be over the moon|hit the books
+cost an arm and a leg|Replacing the broken transmission on our old family tractor is going to ___ during this busy harvest season.|do someone a favor|give someone a lift|a blessing in disguise
+cost an arm and a leg|Staying at a luxury resort near the beach during peak holiday season can ___ for a student budget.|a piece of cake|once in a blue moon|break the ice
+cost an arm and a leg|Purchasing authentic vintage clothing at the weekend market might ___ because those rare items are in high demand.|be over the moon|red-handed|do someone a favor
+cost an arm and a leg|Renting a large apartment in the capital city centre will ___ unless you share it with a roommate.|give someone a lift|a blessing in disguise|a piece of cake
+cost an arm and a leg|Ordering room service every single night while travelling abroad will ___ by the end of your trip.|once in a blue moon|break the ice|in the same boat
+a blessing in disguise|Missing our morning flight to the island was actually ___ because the next flight gave us free first-class upgrades.|break the ice|in the same boat|under the weather
+a blessing in disguise|Failing that difficult chemistry test proved to be ___ when it forced me to attend extra tutoring sessions and truly understand the subject.|red-handed|be over the moon|hit the books
+a blessing in disguise|When our old family car broke down before the road trip, it turned out to be ___ because we discovered a cheap train route that was much more fun.|cost an arm and a leg|do someone a favor|give someone a lift
+a blessing in disguise|Getting injured and missing the school football match was ___ because it gave me time to focus on preparing for the science olympiad.|a piece of cake|once in a blue moon|break the ice
+a blessing in disguise|The sudden cancellation of the outdoor camp due to rain was ___ since the indoor team games brought everyone closer together.|in the same boat|under the weather|hit the books
+a blessing in disguise|Losing my part-time cafe job was ___ because it pushed me to find a better internship at a publishing company.|be over the moon|red-handed|cost an arm and a leg
+a blessing in disguise|Getting lost in the old town during our holiday abroad was ___ because we stumbled upon the most charming local bakery.|once in a blue moon|break the ice|in the same boat
+hit the books|Final exams are starting next week, so I need to stay home tonight and ___ instead of playing online games.|break the ice|in the same boat|under the weather
+hit the books|University students usually ___ in the library during the weeks leading up to their semester assessments.|red-handed|be over the moon|cost an arm and a leg
+hit the books|If you want to pass the entrance exam for medical school, you must ___ every single evening without fail.|do someone a favor|give someone a lift|a blessing in disguise
+hit the books|After wasting the whole weekend hanging out with friends, I had to ___ on Sunday night to finish my science project.|a piece of cake|once in a blue moon|break the ice
+hit the books|My older sister went straight to her room to ___ as soon as she returned from her university orientation week.|be over the moon|red-handed|cost an arm and a leg
+hit the books|Instead of watching television all afternoon, you should ___ if you want to improve your grades this term.|give someone a lift|a blessing in disguise|a piece of cake
+hit the books|The school library was packed with teenagers trying to ___ before the national scholarship competition.|once in a blue moon|break the ice|in the same boat
+a piece of cake|Baking a simple vanilla sponge cake proved to be ___ for the culinary student who had practised for months.|break the ice|in the same boat|under the weather
+a piece of cake|Once you learn how to thread the sewing machine properly, fixing torn trousers becomes ___ for anyone.|red-handed|be over the moon|hit the books
+a piece of cake|For an experienced computer programmer, setting up a basic personal website is ___ and takes only ten minutes.|cost an arm and a leg|do someone a favor|give someone a lift
+a piece of cake|Passing the learner driver theory test is ___ if you study the highway code booklet carefully beforehand.|in the same boat|under the weather|hit the books
+a piece of cake|Playing the beginner level songs on the piano turned out to be ___ after just a few weeks of practice.|be over the moon|red-handed|cost an arm and a leg
+a piece of cake|Assembling the wooden bookshelf from the flat-pack box was ___ because all the tools were included.|once in a blue moon|break the ice|in the same boat
+once in a blue moon|We live in a remote village, so we only get to visit our relatives in the capital city ___ during the annual holiday.|break the ice|in the same boat|under the weather
+once in a blue moon|Because my brother works on a cargo ship abroad, our family gets to see him ___ when his ship docks nearby.|red-handed|be over the moon|hit the books
+once in a blue moon|Although everyone loves dining at that famous seafood restaurant by the coast, we only go there ___ due to high prices.|cost an arm and a leg|do someone a favor|give someone a lift
+once in a blue moon|My grandfather is usually very quiet, but he tells funny stories about his youth ___ at family gatherings.|in the same boat|under the weather|hit the books
+once in a blue moon|Comet sightings visible to the naked eye without a telescope happen ___ over the course of a human lifetime.|be over the moon|red-handed|cost an arm and a leg
+once in a blue moon|Due to our busy work and school schedules, my best friend and I manage to catch up over coffee ___ these days.|give someone a lift|a blessing in disguise|a piece of cake
+underdog|Even though our team was the massive ___ in the championship game, we managed to score the winning goal in the final minute.|budget|curriculum|poverty
+underdog|Everyone in the stadium viewed the young challenger as an ___ until she landed a stunning knockout punch in the third round.|salary|benefit|merger
+underdog|In every single match of the tournament, the local club remained the ultimate ___ that nobody expected to reach the finals.|debt|poverty|retail
+underdog|Being the financial ___ in the tech market did not stop the small startup from outperforming the major corporations.|budget|curriculum|salary
+underdog|Sports fans across the country love cheering for an ___ whenever a small-town team plays against the reigning national champions.|benefit|debt|retail
+underdog|The political commentators were shocked when the long-standing ___ in the mayoral race suddenly surged ahead in the final polls.|merger|budget|poverty
+underdog|Although the historian described the ancient kingdom as an ___ in the regional conflict, it successfully defended its borders for decades.|curriculum|salary|debt
+underdog|No one gave the tiny independent bookstore a chance against the retail giant, but the fierce ___ somehow survived its first year.|retail|merger|benefit
+give up|When working on a complex group project, students should never ___ even if the deadline is approaching fast.|put on|turn up|set up
+give up|Although the baking recipe turned out terribly on the first try, nobody should ___ on making homemade bread.|turn up|set up|put on
+give up|After struggling to understand advanced calculus for weeks, Mark decided to ___ and change his major to history.|set up|put on|turn up
+give up|During a heated soccer match, the coach yelled that the team must not ___ until the final whistle blows.|put on|turn up|set up
+give up|Even when marathon runners feel completely exhausted at mile twenty, they refuse to ___ before crossing the finish line.|turn up|set up|put on
+give up|Learning a new foreign language is very difficult, but students should never ___ too early in the semester.|put on|turn up|set up
+give up|Even if the weather ruins our weekend picnic plans, we should not ___ on having fun indoors instead.|turn up|set up|put on
+put on|Before stepping out into the freezing winter morning, remember to ___ a warm woolen scarf and heavy boots.|turn up|set up|give up
+put on|The local drama club decided to ___ a hilarious musical comedy to raise money for the school library.|set up|give up|turn up
+put on|If your hands feel extremely cold while playing in the snow, you need to ___ thick mittens immediately.|turn up|set up|give up
+put on|During the fashion show rehearsal, the models had to ___ their designer outfits in less than two minutes.|give up|turn up|set up
+put on|Athletes usually ___ specialized running shoes with extra ankle support before competing in a long marathon.|turn up|set up|give up
+put on|To protect your skin from the harsh summer sunlight, make sure to ___ a generous layer of sunscreen.|set up|turn up|give up
+put on|Actors backstage had to ___ complex theatrical makeup before walking out onto the brightly lit stage.|set up|give up|turn up
+turn up|If you find that the background music in the restaurant is too quiet, politely ask the manager to ___ the volume.|give up|put on|set up
+turn up|Botanists were amazed when a rare wildflower that was thought to be extinct began to ___ in the valley.|put on|set up|give up
+turn up|Lost car keys often ___ in the most unexpected places, such as underneath the living room sofa cushions.|set up|give up|put on
+turn up|Although the missing hiking boots were nowhere to be found yesterday, they miraculously happened to ___ this morning.|give up|put on|set up
+turn up|When nobody answered our doorbell, we realized our friends forgot to ___ for the dinner party.|put on|set up|give up
+turn up|If the television broadcast is too faint to hear clearly during the news segment, please ___ the sound.|set up|give up|put on
+turn up|Local authorities searched everywhere for the runaway puppy, hoping it would ___ near the neighborhood park soon.|give up|put on|set up
+set up|Environmental activists decided to ___ a recycling station in the center of the town square to reduce plastic waste.|turn up|give up|put on
+set up|To improve internet access for remote villagers, the telecommunications company plans to ___ new fiber-optic cables.|give up|put on|turn up
+set up|After graduating from university, the ambitious entrepreneur managed to ___ a successful software consulting firm.|put on|turn up|give up
+set up|School teachers worked late on Friday evening to ___ the gymnasium for the annual graduation ceremony.|turn up|give up|put on
+set up|The charity organization aims to ___ an emergency shelter for homeless families before the winter storms arrive.|turn up|give up|put on
+set up|Security experts advised all employees to ___ a secure password and enable two-factor authentication on their accounts.|put on|turn up|give up
+set up|To make the science fair booth more interactive, students decided to ___ a working model of a volcano.|give up|put on|turn up
+round-trip|Because the airline was running a special promotion, buying a ___ ticket to Tokyo cost only slightly more than a one-way fare.|exquisite|accessible|scenic
+round-trip|Travelers using the regional train system can save money by purchasing a discounted ___ pass instead of separate tickets for each leg of the journey.|scenic|accessible|exquisite
+round-trip|Before setting off on the remote mountain trek, the park ranger asked us to confirm our ___ itinerary in case search and rescue operations became necessary.|exquisite|scenic|accessible
+round-trip|Commuters who purchase a monthly ___ train pass receive a significant discount compared to those who buy individual daily tickets.|scenic|breathtaking|accessible
+accessible|The university upgraded its older lecture halls by installing automatic doors and ramps to ensure they are fully ___ for students with physical disabilities.|scenic|exquisite|round-trip
+accessible|To make scientific research more widely understood by the public, the museum wrote the exhibition panels in plain language that is easily ___ to young children.|round-trip|breathtaking|scenic
+accessible|Thanks to the new community grant, local health clinics have become far more ___ for low-income families living in rural neighborhoods.|exquisite|round-trip|scenic
+accessible|The historic library digitized its entire collection of rare manuscripts, making them ___ to scholars and researchers anywhere in the world via the internet.|round-trip|scenic|exquisite
+accessible|Urban planners emphasized that a successful public transit system must remain affordable and physically ___ for elderly residents and commuters carrying heavy luggage.|exquisite|scenic|round-trip
+accessible|With the introduction of low-floor buses and audio announcements at every stop, the municipal transit network is now much more ___ for visually impaired passengers.|scenic|round-trip|exquisite
+accessible|The online tutorial was designed to be easily ___ from smartphones and tablets, allowing students to review lecture notes while riding the bus.|exquisite|round-trip|scenic
+accessible|Located just a short walk from the subway station, the new community health center is conveniently ___ for residents living throughout the metropolitan area.|round-trip|exquisite|scenic
+breathtaking|The passengers on the commuter train gasped when they suddenly looked out the window and saw a ___ view of the snow-capped mountain range glowing in the morning sun.|sustainable|accurate|sensible
+breathtaking|Historians examining the ancient manuscript were completely mesmerized by the ___ calligraphy that filled every page with golden illumination.|crucial|adequate|effective
+breathtaking|While talking about her upcoming trip to Europe, she mentioned that she had booked seats for an outdoor symphony orchestra performance featuring ___ classical arrangements in a historic castle courtyard.|temporary|nervous|relieved
+breathtaking|During a casual conversation at the local cafe, Mark told his friends about his hike through the misty valley, describing the waterfalls as a ___ spectacle that left him speechless.|insecure|adequate|sensible
+breathtaking|The cultural magazine published a special travel feature highlighting several ___ coastal towns where visitors can enjoy untouched beaches and dramatic ocean cliffs.|adequate|beneficial|effective
+exquisite|The museum exhibition displayed several items from the royal court, including an ___ gold necklace decorated with tiny rubies and intricate filigree work.|adequate|sensible|effective
+exquisite|While discussing the upcoming school history project, the teacher advised the students to research how traditional artisans created such ___ pottery during the Ayutthaya period.|chronic|cardiovascular|beneficial
+exquisite|A recent news report highlighted the traditional handicraft village where local women weave ___ silk scarves using ancient wooden looms and natural plant dyes.|temporary|insecure|sensible
+exquisite|At the outdoor summer music festival, the lead violinist performed an ___ solo that brought the entire audience to complete silence before the final applause.|crucial|effective|adequate
+exquisite|During a relaxed weekend chat over iced coffee, my friend recommended a quiet boutique hotel known for its ___ interior design and peaceful garden courtyards.|sustainable|chronic|cardiovascular
+exquisite|Emergency rescue teams arrived at the old temple after a minor earthquake, fortunately reporting only minor cracks in the walls while all ___ religious artifacts remained completely safe.|beneficial|temporary|insecure
+exquisite|The travel documentary showcased several remote villages in the northern highlands, focusing particularly on the ___ wooden carvings found on traditional houses.|effective|sensible|crucial
+scenic|Commuters taking the morning public bus through the mountain pass often enjoy a ___ view of the mist-covered pine forests and winding river below.|effective|sensible|crucial
+scenic|A nightly news broadcast featured a segment on the government's new railway initiative aimed at boosting domestic tourism by introducing slow-travel routes through ___ rural provinces.|beneficial|adequate|insecure
+scenic|While discussing favorite summer playlists, Sarah recommended a mellow indie album that always makes her feel like she is driving down a ___ coastal highway at sunset.|sustainable|effective|sensible
+scenic|During a lunch break conversation, my colleague suggested taking the winding coastal road instead of the highway because it offers a much more ___ drive on a sunny afternoon.|crucial|chronic|cardiovascular
+scenic|The travel magazine published a curated list of ten ___ hiking trails across the country that offer breathtaking panoramic views of waterfalls and deep river canyons.|sensible|effective|insecure
+reserve|The government decided to ___ the historic forest area as a protected national park for future generations.|worship|abolish|transplant
+reserve|Before boarding the plane, passengers must ___ their seats online to secure a comfortable spot for the long journey.|transplant|aggravate|contaminate
+reserve|Busy restaurants usually require customers to ___ a table several days in advance during the festive holiday season.|clarify|advertise|navigate
+reserve|To ensure a quiet place for group study, students can ___ the library conference room using the digital booking system.|expect|attend|obtain
+reserve|Ancient communities used to ___ certain natural springs for spiritual rituals, keeping the water clean and untouched.|restructure|reveal|foster
+reserve|The city council plans to ___ parking spaces exclusively for electric vehicles near charging stations downtown.|regulate|promote|jeopardize
+layover|During our trip to Europe, we had a three-hour ___ at the airport in Doha before catching the connecting flight to London.|itinerary|destination|fare
+layover|Because the airline offered a complimentary hotel room during our unexpected ___, we got to sleep comfortably before the next leg of our journey.|landmark|accommodation|surcharge
+layover|Travelers often prefer a short ___ rather than waiting twelve hours for their next flight in a crowded terminal.|fare|customs|souvenir
+layover|While booking a ticket to Tokyo, she checked whether the ___ in Seoul was long enough to grab a traditional Korean meal.|voucher|retailer|receipt
+layover|A sudden snowstorm in Amsterdam forced all incoming flights to extend their planned ___, leaving hundreds of passengers stuck in the terminal.|accommodation|fare|itinerary
+layover|Experienced backpackers know that an extended daytime ___ can turn a boring transit into a fun chance to explore a new city center.|landmark|customs|souvenir
+layover|Business travelers usually try to avoid any unnecessary ___ in order to arrive at their overseas meetings without feeling exhausted.|fare|retailer|voucher
+layover|Our flight schedule included a brief ___ in Singapore, but we did not even have to leave the secure transit lounge.|receipt|itinerary|surcharge
+landmark|The old stone clock tower in the town square serves as a famous ___ that helps visitors navigate the narrow medieval streets.|layover|destination|fare
+landmark|Environmental activists painted a glowing mural on the abandoned brick warehouse, turning an eyesore into a vibrant community ___ that everyone admired.|accommodation|souvenir|customs
+landmark|During the live broadcast of the concert, the camera panned across the city skyline to show the illuminated bridge standing as a modern ___ of the metropolis.|surcharge|itinerary|receipt
+landmark|Historians consider the signing of the peace treaty to be a crucial ___ in the political development of the nation.|retailer|voucher|layover
+landmark|Tourists often take photographs in front of the giant golden dragon statue, which acts as a cultural ___ for the downtown Chinatown district.|destination|fare|accommodation
+landmark|Although the wooden lighthouse was built over a century ago, it remains a beloved local ___ for hikers walking along the rocky coastline.|customs|souvenir|surcharge
+landmark|The Supreme Court building is an architectural ___ known for its massive white marble columns and neoclassical design.|itinerary|retailer|voucher
+landmark|City planners decided to preserve the ancient oak tree as a natural ___ rather than cutting it down for a new parking lot.|receipt|layover|destination
+accommodation|Because the music festival attracted thousands of fans from across the country, finding affordable ___ near the concert grounds was nearly impossible.|landmark|layover|fare
+accommodation|Unlike luxury hotels that offer five-star amenities, the rustic wooden cabins provided cozy ___ for the students attending the rural farming workshop.|souvenir|customs|surcharge
+accommodation|During the heated city council meeting, residents demanded that the local government build more low-cost public ___ for working families.|itinerary|retailer|receipt
+accommodation|When booking a family vacation during peak summer season, securing comfortable ___ well in advance prevents last-minute stress and high prices.|voucher|destination|layover
+accommodation|Eco-friendly travelers prefer staying in eco-lodges that offer sustainable ___ without damaging the surrounding forest ecosystem.|fare|landmark|souvenir
+accommodation|The university housing office assists international exchange students in finding safe off-campus ___ near the main lecture halls.|customs|surcharge|itinerary
+accommodation|After trekking through the mountains for six hours, the hikers were grateful to find warm indoor ___ at the mountain rescue station.|retailer|voucher|receipt
+accommodation|Luxury cruise ships provide floating ___ with private balconies, restaurants, and swimming pools for passengers traveling across the ocean.|destination|layover|fare
+souvenir|Before leaving the traditional craft market, she bought a small hand-woven basket as a meaningful ___ of her trip to northern Thailand.|accommodation|landmark|surcharge
+souvenir|To remember their unforgettable night at the indie rock concert, the fans purchased a limited-edition poster as a special ___ from the merch booth.|customs|itinerary|retailer
+souvenir|The school principal bought a miniature wooden tractor as a cute desktop ___ after visiting the regional agricultural exhibition.|voucher|receipt|layover
+souvenir|Instead of buying cheap plastic trinkets, mindful travelers prefer purchasing locally made pottery as an authentic ___ that supports rural artisans.|destination|fare|accommodation
+souvenir|While backpacking through the countryside, he collected colorful postcards from every village to keep in his scrapbook as a travel ___ of his journey.|itinerary|retailer|receipt
+souvenir|At the end of the gaming convention, every attendee received a branded lanyard and a custom pin as a free ___ for participating in the tournament.|voucher|layover|destination
+souvenir|The organic farm shop offered small jars of artisanal honey packaged with a wooden honey dipper as a sweet ___ for tourists.|fare|accommodation|customs
+itinerary|By sharing a detailed digital ___ with your bandmates, everyone will know the exact rehearsal times and venue locations for the upcoming tour.|landmark|layover|surcharge
+itinerary|Although we had planned a strict travel ___ for our vacation, we decided to skip the museum and spend the afternoon relaxing by the lake.|accommodation|customs|retailer
+itinerary|The tour guide handed out a printed daily ___ so the travelers could see which historical temples and monuments they would visit next.|souvenir|voucher|receipt
+itinerary|When planning a solo backpacking trip across Southeast Asia, having a flexible ___ allows you to stay longer in places you truly love.|landmark|surcharge|accommodation
+itinerary|The school principal reviewed the class trip ___ to ensure all educational museum visits and lunch breaks were properly scheduled.|customs|souvenir|retailer
+itinerary|Gamers attending the international esports convention often create a personal ___ to decide which tournament matches and developer panels to attend first.|voucher|receipt|layover
+itinerary|A well-organized conference ___ helps attendees manage their time effectively between keynote speeches and networking sessions.|destination|fare|accommodation
+fare|Commuters protested outside city hall after the municipal transit authority announced a sharp increase in the subway ___ for peak travel hours.|landmark|layover|souvenir
+fare|The budget airline announced a flash sale on air ___ to popular beach destinations, causing their website to crash from heavy traffic.|destination|surcharge|layover
+fare|Passengers boarding the ferry to the island must pay their boat ___ at the ticket counter before stepping onto the wooden deck.|landmark|accommodation|souvenir
+fare|Taxi drivers in the capital city are legally required to turn on their digital meter so passengers are charged a fair ___ based on distance traveled.|customs|itinerary|retailer
+fare|The train conductor walked down the narrow aisle of the carriage to check every passenger's ticket and collect the proper railway ___.|voucher|receipt|destination
+fare|Rising fuel prices have forced many bus companies to raise their passenger ___ in order to cover operational costs.|surcharge|layover|landmark
+customs|All international travelers arriving at the airport must pass through ___ so officers can inspect their bags for restricted items.|itinerary|retailer|voucher
+customs|Airport security and border ___ officials work around the clock to protect national safety from prohibited agricultural goods and smuggled contraband.|landmark|layover|destination
+customs|Filling out the travel ___ declaration form accurately before landing helps speed up the immigration process for everyone on the flight.|accommodation|souvenir|fare
+customs|When returning from a farming conference abroad, agricultural inspectors at ___ checked my wooden seed samples for invasive pests.|surcharge|receipt|itinerary
+customs|The sniffer dog at the airport ___ checkpoint alerted officers to a traveler's bag containing undeclared fresh fruit from overseas.|retailer|voucher|landmark
+customs|Travelers carrying large amounts of foreign currency must declare it to ___ officials upon entering the country.|layover|destination|accommodation
+customs|Clearing airport ___ can sometimes take over an hour during peak holiday travel seasons when dozens of international flights arrive simultaneously.|souvenir|fare|surcharge
+customs|The documentary showed how drug enforcement agents and ___ officers use advanced scanning technology to detect illegal shipments at cargo ports.|receipt|itinerary|retailer
+warranty|The newly installed solar panels on the community center roof include a twenty-year ___ against weather damage and mechanical failure.|landmark|layover|destination
+warranty|Although dropping your smartphone in water voids the standard manufacturer ___, accidental damage protection can be purchased separately at the store.|accommodation|souvenir|fare
+warranty|Musical instruments purchased from authorized music retailers typically include a comprehensive parts and labor ___ for repair services.|customs|itinerary|retailer
+warranty|Before purchasing the high-end gaming laptop, he checked the online product details to ensure it came with a two-year international ___.|surcharge|voucher|receipt
+warranty|If your electric kitchen blender stops working within the first year of purchase, you can return it under the store ___ for a free replacement.|landmark|destination|layover
+warranty|Always read the terms of the product ___ carefully to find out which specific mechanical defects are covered by the manufacturer.|accommodation|fare|souvenir
+warranty|The store clerk reminded the customer to keep the paper slip in a safe place because the ___ becomes invalid without proof of purchase.|customs|retailer|itinerary
+warranty|Investing in a television with an extended store ___ gives consumers peace of mind against unexpected electrical breakdowns.|voucher|receipt|surcharge
+surcharge|Although the base concert ticket price looked cheap online, a mandatory fuel ___ and service fee nearly doubled the final amount at checkout.|landmark|layover|destination
+surcharge|Historians analyzing old merchant records discovered that medieval port authorities charged a heavy cargo ___ on imported spices and silk.|accommodation|souvenir|fare
+surcharge|A late-night ___ is automatically added to taxi fares for rides taken between midnight and five o'clock in the morning.|voucher|receipt|warranty
+surcharge|Travelers booking flights during the busy winter holiday season often face an unexpected airline ___ due to high fuel demand.|landmark|layover|destination
+surcharge|The music streaming platform announced a monthly ___ for users who want to stream lossless high-definition audio tracks.|accommodation|fare|souvenir
+surcharge|City councils sometimes impose a tourist ___ on hotel rooms to help fund the maintenance of historical landmarks and public parks.|customs|itinerary|retailer
+surcharge|When ordering food delivery during heavy rainstorms, customers frequently pay a small delivery ___ to compensate drivers for difficult road conditions.|voucher|receipt|warranty
+retailer|Unlike online marketplaces that only connect third-party sellers with buyers, a traditional ___ buys products directly from factories and sells them to consumers.|accommodation|souvenir|fare
+retailer|Music fans queuing outside the downtown record ___ were thrilled when the famous indie rock band arrived unexpectedly to sign vinyl albums.|customs|itinerary|surcharge
+retailer|The local organic grocery ___ partnered with nearby farming cooperatives to sell fresh, pesticide-free vegetables directly to local families.|voucher|receipt|warranty
+retailer|An independent book ___ in the university district hosted a weekly poetry reading session to attract local students and literature fans.|destination|fare|souvenir
+retailer|The fashion boutique operates as both an online web shop and a physical downtown ___ where customers can try on clothes before buying.|voucher|receipt|warranty
+receipt|Environmental activists saved every grocery store ___ for an entire month to calculate how much single-use plastic packaging they brought home.|landmark|layover|destination
+receipt|The cashier handed over the cash and a printed store ___ after the customer paid for their fresh organic vegetables.|voucher|warranty|retailer
+receipt|Customers must present their original store ___ to the customer service desk if they wish to return an unopened item for a refund.|landmark|layover|accommodation
+receipt|Keep your digital email ___ saved on your phone as proof of purchase when picking up your online concert tickets at the box office.|destination|fare|souvenir
+receipt|The accountant checked every expense ___ submitted by the staff members to ensure all business travel claims were accurate.|customs|itinerary|surcharge
+receipt|After donating old books to the charity shop, she asked the volunteer for a formal donation ___ for her tax records.|voucher|warranty|retailer
+destination|The school choir chose Vienna as their dream performance ___ to showcase classical masterpieces in historic European concert halls.|accommodation|souvenir|customs
+destination|After a long overnight flight across the Pacific Ocean, our long-awaited travel ___ finally appeared on the horizon.|itinerary|retailer|surcharge
+destination|Choosing an eco-friendly holiday ___ helps support local conservation projects and protects vulnerable wildlife habitats from overtourism.|voucher|receipt|warranty
+destination|Backpackers often keep their travel journal filled with notes about every historical ___ they plan to visit during their gap year.|accommodation|fare|souvenir
+destination|The cargo ship sailed across the stormy sea for two weeks before finally reaching its commercial trading ___ in the southern hemisphere.|voucher|receipt|surcharge
+voucher|The university health center handed out a free fruit smoothie ___ to every student who completed the annual campus wellness survey.|landmark|layover|fare
+voucher|The local bakery rewarded regular coffee lovers with a complimentary pastry ___ after they brought their own reusable cups ten times.|accommodation|souvenir|customs
+voucher|She printed out the hotel accommodation ___ and handed it to the front desk clerk upon checking into her room.|landmark|layover|destination
+voucher|The airline compensated delayed passengers with a meal ___ that could be used at any restaurant inside the airport terminal.|customs|itinerary|retailer
+voucher|Winners of the school science trivia competition were awarded a bookstore gift ___ to spend on new reference books.|receipt|surcharge|warranty
+embark on|As a young graduate eager to explore the world, she decided to ___ a backpacking trip across Southeast Asia after finishing her degree.|turn off|take off|look up
+embark on|The team of marine biologists is ready to ___ a three-month research expedition to study coral reef bleaching in the Pacific Ocean.|turn up|come across|put off
+embark on|Many ambitious entrepreneurs fail because they ___ a risky business venture without conducting proper market research beforehand.|put on|go on|give up
+embark on|When the historical society chose to ___ a massive restoration of the Victorian mansion, many local volunteers offered their help.|set up|put aside|catch up with
+embark on|Before you ___ such a demanding career in medicine, you should consider the long hours and high levels of stress involved.|look for|look after|give up
+embark on|It takes immense courage to ___ a journey of self-discovery when everything you have ever known suddenly changes.|look for|look after|give up
+be delayed|Passengers on the international flight were informed that departure would ___ due to heavy fog rolling over the runway.|make a reservation|split the bill|make an appointment
+be delayed|The software update for the smartphone operating system had to ___ while engineers fixed a critical security bug.|out of stock|impact on|be allergic to
+be delayed|Historians noted how official documents during the Victorian era could sometimes ___ by weeks due to bureaucratic paperwork.|for instance|as a result|It's up to you.
+be delayed|Because of the sudden flash flood on the mountain pass, the rescue mission was forced to ___ until weather conditions improved.|on the other hand|make a reservation|split the bill
+be delayed|During the live cooking broadcast, the host apologized that the final course would ___ because the oven temperature dropped unexpectedly.|make an appointment|out of stock|impact on
+be delayed|Space agency directors confirmed that the rocket launch might ___ if solar radiation levels remain dangerously high today.|be allergic to|for instance|as a result
+be delayed|In a breaking news report this morning, reporters stated that all commuter trains would ___ following an unexpected signal failure.|It's up to you.|on the other hand|make a reservation
+be delayed|Technology analysts predicted that the release of the new virtual reality headset could ___ until suppliers resolve the microchip shortage.|split the bill|make an appointment|out of stock
+make a reservation|Before visiting the popular downtown restaurant with your friends, you should always ___ to guarantee an outdoor table.|be delayed|out of stock|impact on
+make a reservation|While organizing the company anniversary dinner, the secretary forgot to ___ at the banquet hall, causing a huge seating problem.|be allergic to|for instance|as a result
+make a reservation|During the culinary masterclass, participants learned why it is crucial to ___ well in advance when planning a private dining event.|It's up to you.|on the other hand|be delayed
+make a reservation|Travelers using the new mobile application can easily ___ for luxury hotels across Europe without speaking to a receptionist.|split the bill|make an appointment|out of stock
+make a reservation|In a news segment about rising tourism costs, experts advised holidaymakers to ___ months ahead to secure cheaper rates.|impact on|be allergic to|for instance
+make a reservation|When planning a birthday party at the beach resort, you must ___ online before the weekend spots fill up completely.|as a result|It's up to you.|on the other hand
+make a reservation|Historical records show that travelers in the nineteenth century had to ___ at coaching inns days before their carriage arrived.|be delayed|split the bill|make an appointment
+make a reservation|During the science seminar dinner, the professor asked the event coordinator to ___ for twenty visiting researchers from Japan.|out of stock|impact on|be allergic to
+for instance|My father enjoys fixing vintage electronics in his garage; a broken radio from the 1980s, ___, is his favorite weekend restoration project.|however|otherwise|meanwhile
+for instance|Modern smartphones include many advanced features to help users manage their daily habits; screen-time tracking tools, ___, notify you when you exceed your self-imposed limits.|however|otherwise|meanwhile
+for instance|Good science fiction movies often explore the dangerous consequences of artificial intelligence; the film where robots take over the world, ___, is a classic example of this theme.|however|otherwise|meanwhile
+for instance|My mother loves trying traditional recipes from different cultures; making spicy green curry with homemade coconut milk, ___, is her latest culinary experiment.|however|otherwise|meanwhile
+for instance|Certain computer accessories can significantly improve your daily gaming experience; an ergonomic mechanical keyboard, ___, reduces finger fatigue during long matches.|however|otherwise|meanwhile
+for instance|Strong family traditions help create lasting memories during the holidays; baking gingerbread cookies together on Christmas Eve, ___, is something my siblings and I look forward to every year.|however|otherwise|meanwhile
+for instance|Traveling to foreign countries gives you a chance to experience unique customs; visiting local street markets in Bangkok, ___, allows you to taste authentic Thai cuisine.|however|otherwise|meanwhile
+as a result|The gaming tournament suffered from a sudden power outage right during the final match; ___, the referees had to postpone the championship until the following morning.|however|otherwise|meanwhile
+as a result|My younger sister forgot to feed our family dog before going to school; ___, the hungry pet chewed up one of her favorite leather shoes near the front door.|however|otherwise|meanwhile
+as a result|A global semiconductor shortage delayed the manufacturing of new graphics cards; ___, computer hardware prices increased drastically across retail stores worldwide.|however|otherwise|meanwhile
+as a result|Heavy traffic congestion delayed our airport taxi by more than two hours; ___, we missed our international flight and had to book tickets for the next day.|however|otherwise|meanwhile
+as a result|The main actor forgot his crucial lines during the school drama performance; ___, the director had to prompt him quietly from behind the heavy velvet curtain.|however|otherwise|meanwhile
+as a result|My best friend and I stayed up until three in the morning talking about our favorite books; ___, we both felt extremely tired during our morning history lecture.|however|otherwise|meanwhile
+as a result|A severe thunderstorm knocked down several power lines across our neighborhood last night; ___, all the streetlights went out and our internet connection stopped working.|however|otherwise|meanwhile
+as a result|The local community center offered a free introductory workshop on mobile photography; ___, many teenagers signed up to learn how to edit pictures like professionals.|however|otherwise|meanwhile
+for instance|Urban agriculture initiatives are becoming more popular in many modern cities; rooftop community gardens, ___, help reduce carbon emissions and provide fresh produce.|however|meanwhile|besides
+for instance|Riding public transport during rush hour can be an unpredictable experience; getting stuck behind a broken-down tram, ___, can make you late for an important meeting.|however|nevertheless|furthermore
+for instance|Engaging fantasy novels often feature complex magical systems and rich world-building; the bestselling series about wizardry school, ___, captivated millions of teenagers worldwide.|however|meanwhile|besides
+for instance|Experimenting with traditional local recipes can make home cooking much more exciting; adding a pinch of roasted cumin to tomato soup, ___, instantly elevates the flavor profile.|however|furthermore|moreover
+for instance|High-intensity interval training is fantastic for improving cardiovascular endurance; sprinting up a steep hill for thirty seconds, ___, is a great way to boost your heart rate quickly.|however|nevertheless|otherwise
+for instance|Astronomers use advanced space telescopes to study distant galaxies millions of light-years away; the famous orbiting observatory, ___, captured stunning high-resolution images of newborn stars.|however|meanwhile|besides
+for instance|Public transport networks require careful scheduling to keep millions of commuters moving smoothly; the underground subway system in the capital, ___, runs a train every two minutes during peak hours.|however|moreover|furthermore
+as a result|Heavy rainfall flooded the rural farming valleys just before the harvest season; ___, many small agricultural families lost their entire crop yield and needed financial aid.|however|meanwhile|otherwise
+as a result|The chef forgot to turn down the oven temperature while baking the sourdough bread; ___, the crust turned completely black and the inside remained partially raw.|however|otherwise|besides
+as a result|The star striker pulled a hamstring muscle during the final training session before the championship match; ___, the coach had to substitute a rookie player for the starting lineup.|however|nevertheless|meanwhile
+as a result|Astronomers discovered a massive cloud of space debris blocking the trajectory of the satellite; ___, mission control had to adjust the orbital path to avoid a costly collision.|however|furthermore|moreover
+as a result|A severe drought dried up the irrigation canals that fed the local farming community; ___, farmers had to install expensive deep-well pumps to save their dying fruit trees.|however|otherwise|meanwhile
+as a result|The city council introduced a fleet of electric buses to replace the old diesel engines; ___, air pollution levels around the main transit hubs dropped noticeably within a month.|however|nevertheless|besides
+whereas|The senior surgeons worked diligently in the main operating room ___ the junior residents observed quietly from the glass gallery.|unless|so that|provided that
+whereas|Modern smartphones feature high-resolution OLED screens ___ budget models typically rely on cheaper LCD panels to lower manufacturing costs.|as long as|unless|so that
+whereas|Urban residential areas experienced heavy power outages during the storm ___ the downtown commercial district remained fully illuminated.|unless|provided that|so that
+although|The medical team tried every advanced resuscitation technique available in the emergency room, ___ the elderly patient unfortunately did not survive the cardiac arrest.|unless|provided that|so that
+whether|The triage nurse had to determine ___ the injured cyclist required immediate emergency surgery or could wait safely in the observation ward.|unless|so that|provided that
+whether|Emergency services broadcast continuous radio updates warning citizens ___ they should evacuate immediately or shelter in place during the hurricane.|unless|provided that|so that
+whether|Commuters checking the digital timetable boards at the central station could not tell ___ their delayed express train would arrive before midnight.|so that|unless|provided that
+whether|Film critics argued fiercely about ___ the ambiguous ending of the psychological thriller was a brilliant artistic masterpiece or a lazy cop-out.|unless|provided that|as long as
+whether|Agricultural researchers conducted numerous field tests to find out ___ drought-resistant crop varieties could survive prolonged exposure to extreme heatwaves.|unless|so that|provided that
+whether|Hospital administrators debated heatedly during the board meeting ___ they should invest the annual budget upgrade into new MRI machines or hire additional nursing staff.|provided that|as long as|unless
+whether|Rural villagers gathered at the community center to discuss ___ the local government would approve funding to pave their muddy dirt roads before the rainy season.|unless|so that|provided that
+however|The local basketball team had a poor defensive record this season; ___, their star point guard managed to break the league scoring record.|moreover|furthermore|besides
+however|The historic theater required millions of dollars in urgent roof repairs; ___, the city council voted against allocating funds for the project.|besides|furthermore|moreover
+however|She practiced the piano sonata for hours every single night; ___, her performance at the regional competition was marred by nervous memory lapses.|moreover|furthermore|besides
+therefore|The historic town center experienced a sudden surge in tourist numbers during summer; ___, local authorities restricted vehicle access in the main square.|however|moreover|besides
+therefore|Fresh yeast loses its biological potency when exposed to boiling water; ___, bakers must always check that the mixing liquid is only lukewarm.|however|furthermore|nevertheless
+therefore|The suspension bridge suffered severe structural damage during the fierce storm; ___, local transport officials closed it to all traffic immediately.|however|moreover|besides
+therefore|Our company noticed a sharp decline in customer satisfaction scores last quarter; ___, the management team introduced new customer service training workshops.|however|furthermore|nevertheless
+therefore|The university science lab ran out of essential chemical reagents; ___, the afternoon chemistry experiment had to be postponed until next week.|however|moreover|besides
+therefore|Heavy snowfall blocked the mountain highway leading to the ski resort; ___, all morning shuttle buses were canceled until plow crews cleared the road.|however|furthermore|nevertheless
+therefore|The plant seedlings received inadequate sunlight and poor soil nutrients; ___, most of them failed to grow beyond a few inches in height.|however|furthermore|nevertheless
+moreover|The smartphone camera boasts a powerful sensor and advanced low-light capability; ___, its battery life easily lasts for two full days of heavy use.|however|meanwhile|otherwise
+moreover|Joining the robotics club helps students develop practical coding skills and teamwork; ___, members get to compete in exciting national tournaments every single year.|however|meanwhile|otherwise
+moreover|The fantasy novel offers richly detailed world-building and unforgettable character arcs; ___, the plot moves at such a breathless pace that readers will finish it in one sitting.|however|meanwhile|otherwise
+moreover|The online boutique offers free shipping on all orders over fifty dollars; ___, they include a complimentary sample of handmade soap with every purchase.|however|meanwhile|otherwise
+moreover|Adding fresh garlic and a splash of lemon juice elevates the flavor profile of the soup; ___, using high-quality olive oil makes the dish taste authentically Mediterranean.|however|meanwhile|otherwise
+moreover|The city council proposed building a new public park downtown to increase green spaces; ___, the plan includes funding for a community garden and a modern playground.|however|meanwhile|otherwise
+moreover|The new fitness app tracks your daily step count and monitors your sleeping patterns; ___, it provides personalized workout plans based on your individual health goals.|however|meanwhile|otherwise
+moreover|Participating in the school debate club improves public speaking and critical thinking skills; ___, it looks fantastic on university applications when applying for competitive scholarships.|however|meanwhile|otherwise
+furthermore|The new messaging app uses end-to-end encryption to protect user privacy from hackers; ___, it allows users to send disappearing messages that vanish after ten seconds.|however|meanwhile|otherwise
+furthermore|The high school drama club decided to stage a modern adaptation of Shakespeare; ___, they managed to secure funding from local businesses to cover the expensive costume budget.|however|meanwhile|otherwise
+furthermore|The sci-fi thriller features mind-bending plot twists that will leave audiences guessing until the final scene; ___, the haunting musical score creates an atmosphere of relentless suspense.|however|meanwhile|otherwise
+furthermore|The online bookstore offers a generous loyalty program where frequent buyers earn points for discounts; ___, customers can read free sample chapters before purchasing any digital book.|however|meanwhile|otherwise
+furthermore|Marinating the chicken overnight ensures the meat absorbs all the aromatic spices and stays juicy; ___, baking it at high temperature gives the skin a wonderfully crisp texture.|however|meanwhile|otherwise
+furthermore|The mayor announced plans to expand the public bicycle sharing network across the entire downtown area; ___, construction on protected bike lanes will begin early next month.|however|meanwhile|otherwise
+furthermore|The productivity software organizes your daily tasks and syncs seamlessly across all your devices; ___, it generates weekly reports highlighting your most efficient working hours.|however|meanwhile|otherwise
+furthermore|The environmental science club successfully planted fifty native trees around the school campus; ___, they organized a recycling workshop to educate younger students about plastic waste.|however|meanwhile|otherwise
+besides|The social media platform has become saturated with annoying advertisements and clickbait videos; ___, the constant notifications are becoming a major distraction from my studies.|however|meanwhile|otherwise
+besides|I decided not to join the photography club because the monthly membership fee is too high; ___, I do not even own a digital camera suitable for outdoor shoots.|however|meanwhile|otherwise
+besides|The historical fiction film suffers from slow pacing and a completely predictable script; ___, the lead actors exhibit zero chemistry on screen, making the romance hard to believe.|however|meanwhile|otherwise
+besides|I canceled my order with that online clothing store because their customer service ignored my emails; ___, I found the exact same winter coat cheaper on another website.|however|meanwhile|otherwise
+besides|I do not feel like baking a complicated three-layer chocolate cake for the party tonight; ___, we already have plenty of cookies and fruit tarts in the kitchen.|however|meanwhile|otherwise
+besides|The residents argued that the proposed shopping mall would create unbearable traffic congestion in the neighborhood; ___, the construction project would destroy the only remaining wetland area.|however|meanwhile|otherwise
+besides|I am not going to upgrade my smartphone this year because the current model still works perfectly fine; ___, the new features are simply not worth spending hundreds of dollars on.|however|meanwhile|otherwise
+besides|Joining the school track team requires waking up at dawn for grueling morning practices; ___, my schedule is already completely overwhelmed with advanced placement classes.|however|meanwhile|otherwise
+despite|The local historical society preserved the medieval castle walls ___ centuries of severe weather and neglect.|because of|instead of|in addition to
+despite|The ancient manuscripts remained remarkably intact ___ being stored in a damp underground vault for decades.|because of|instead of|beside
+despite|He managed to finish the marathon run ___ experiencing a sharp pain in his knee halfway through.|due to|instead of|except
+despite|They finalized the lucrative business contract ___ losing their primary investor just days before the deadline.|due to|instead of|beside
+despite|Our team won the regional debate championship ___ having very little time for collaborative preparation.|due to|instead of|except
+in spite of|The young entrepreneur launched her tech startup ___ facing skepticism from experienced venture capitalists.|instead of|because of|in addition to
+in spite of|The international flight arrived at the destination airport on time ___ a minor delay during takeoff.|instead of|due to|except
+in spite of|Local wildlife populations started to recover in the valley ___ increased human activity in surrounding forests.|instead of|because of|beside
+in spite of|Several historical monuments underwent extensive structural repairs ___ lacking government funding for cultural preservation.|instead of|because of|except
+in spite of|The dedicated teacher organized an outdoor science experiment ___ the chilly morning breeze outside.|instead of|due to|beside
+in spite of|Our neighborhood community center hosted the annual festival ___ unexpected power outages in the district.|instead of|because of|in addition to
+in spite of|The veteran mountaineer reached the snowy peak ___ battling strong winds and freezing temperatures.|instead of|due to|except
+because of|The historical society postponed the outdoor exhibition ___ heavy rainfall forecast for the weekend afternoon.|instead of|in addition to|beside
+because of|Many online shoppers returned their electronic gadgets ___ unexpected software bugs in the user interface.|instead of|except|in addition to
+because of|Ancient pottery fragments were carefully cataloged by archaeologists ___ their immense value in tracing prehistoric trade routes.|instead of|in addition to|except
+because of|Our museum trip was canceled at the last minute ___ sudden maintenance work on the main exhibition gallery.|instead of|in addition to|except
+because of|The historical documentary gained massive popularity on social media ___ its rare archival footage from World War II.|instead of|in addition to|except
+instead of|The online shopper decided to buy a digital e-book ___ ordering the heavy hardcover edition from overseas.|because of|due to|in addition to
+instead of|We chose to study the medieval history textbook at the library ___ playing multiplayer video games all afternoon.|because of|in spite of|except
+instead of|The small business owner invested in eco-friendly packaging ___ using cheap plastic bags for customer orders.|because of|due to|beside
+instead of|During the museum guided tour, the students sketched the ancient artifacts ___ just taking quick smartphone photographs.|because of|in spite of|in addition to
+instead of|The professional chef used fresh aromatic herbs ___ adding artificial flavor enhancers to the signature soup.|because of|due to|except
+instead of|The avid gamer spent the weekend building a custom desktop PC ___ buying a pre-assembled system.|because of|in spite of|beside
+instead of|Historians rely on verified primary source documents ___ depending entirely on secondary interpretations and rumors.|because of|due to|in addition to
+instead of|The local cafe offered organic herbal tea ___ serving sugary carbonated beverages to its regular patrons.|because of|in spite of|except
+although|The new RPG video game received overwhelmingly positive reviews from critics ___ the notoriously difficult matchmaking system frustrated many casual players.|as long as|whether|provided that
+although|Online streaming platforms continue to grow rapidly in popularity ___ traditional cable television still holds a loyal audience among older generations.|unless|so that|whether
+whereas|Competitive esports athletes often train for ten hours a day to maintain peak hand-eye coordination, ___ casual gamers play primarily for relaxation on weekends without worrying about rankings.|as long as|whether|provided that
+whereas|Modern smartphones feature high-resolution OLED displays that consume very little power, ___ older mobile devices drain their batteries within a few hours of continuous web browsing.|unless|so that|as long as
+whereas|Tropical storms typically form over warm ocean waters where heat and moisture are abundant, ___ blizzards develop in freezing continental air masses carrying heavy ice crystals.|provided that|as long as|whether
+whereas|Clinical trials showed that the experimental drug successfully lowered blood pressure in elderly patients, ___ younger participants experienced mild side effects such as drowsiness and dizziness.|whether|provided that|unless
+whereas|The high school debate team spent weeks researching economic policy for the upcoming tournament, ___ the science club focused entirely on designing a solar-powered vehicle for the regional competition.|as long as|unless|so that
+dwindle|With students graduating and fewer freshmen joining, the active membership of the astronomy club is expected to ___ before the spring semester ends.|clarify|reschedule|stimulate
+dwindle|Because of the prolonged economic recession, consumer savings in local banks started to ___ over the past three quarters.|resolve|optimize|advertise
+dwindle|Unless the company invests in fresh marketing campaigns, its user base on the mobile app will ___ continuously.|overcome|transplant|detect
+dwindle|Unlike the thriving city center where new shops open daily, retail activity in the old market district continues to ___ every year.|navigate|supervise|resolve
+dwindle|During the harsh winter months, the natural food sources available for forest birds tend to ___ rapidly.|contain|assume|accomplish
+dwindle|As more people switched to streaming services, the daily sales numbers at the neighborhood DVD rental store began to ___ significantly.|identify|retain|cease
+dwindle|Without constant rainfall and proper soil management, the water reserves in the agricultural valley will ___ within a few weeks.|abandon|contain|optimize
+dwindle|The manager noticed that customer interest in the outdated smartphone model started to ___ right after the new version was announced.|retain|cease|overcome
+contaminate|Health inspectors warned that untreated wastewater from nearby factories could easily ___ the municipal water supply if left unchecked.|cure|abandon|resolve
+contaminate|The laboratory assistant accidentally spilled a chemical reagent, which threatened to ___ the entire batch of soil samples.|resolve|assume|accomplish
+contaminate|Strict hygiene protocols in the hospital kitchen ensure that raw meat juices do not ___ any of the ready-to-eat vegetables.|cease|retain|navigate
+contaminate|During the excavation, archaeologists wore gloves and masks so their breath or touch would not ___ the ancient pottery shards.|overcome|transplant|contain
+contaminate|An unexpected oil spill off the coastline threatened to ___ the local marine ecosystem and harm vulnerable sea turtles.|detect|optimize|abandon
+contaminate|The factory owner was heavily fined because toxic waste leaked from the storage tanks and began to ___ the underground water table.|cease|contain|resolve
+contaminate|The veterinary surgeon explained that bacteria from a dirty cage could easily ___ the surgical instruments used during the animal treatment.|abandon|cease|optimize
+reduce|To ease morning traffic congestion, the city council decided to ___ the ticket prices for all commuter train lines.|rise|reschedule|borrow
+reduce|The fitness coach advised the athletes to ___ their intake of sugary snacks during the final weeks of rigorous training.|emerge|affect|promote
+reduce|By installing energy-saving LED bulbs throughout the campus, the university aims to ___ its monthly electricity expenses.|contemplate|supervise|convince
+reduce|Although the recipe called for butter, the baker decided to ___ the amount of fat by substituting it with unsweetened applesauce.|advise|lie|alleviate
+reduce|In an effort to meet strict environmental regulations, the manufacturing plant plans to ___ its greenhouse gas emissions by half next year.|unveil|cure|exasperate
+reduce|The library staff launched a digital archiving project to ___ the physical storage space needed for old newspapers.|prevent|symbolize|infuriate
+reduce|During the economic downturn, many households had to ___ their spending on non-essential entertainment and dining out.|resolve|stimulate|worship
+reduce|The university department introduced a new online submission portal to ___ the amount of paper used for assignments.|require|transplant|raise
+evacuate|When the campus security alarm sounded due to a chemical spill in the laboratory, students were told to ___ the science building immediately.|clarify|rise|borrow
+evacuate|Emergency services ordered residents living near the riverbank to ___ their homes before the severe tropical storm made landfall.|reschedule|borrow|emerge
+evacuate|The airline staff instructed all passengers to ___ the aircraft quickly and safely using the emergency inflatable slides.|affect|promote|contemplate
+evacuate|During the sudden wildfire warning, park rangers made sure to ___ every camper from the valley before the flames spread.|supervise|convince|advise
+evacuate|School administrators conducted a fire drill that required every teacher and student to ___ the classrooms in under three minutes.|lie|alleviate|unveil
+evacuate|Because an unexploded historical bomb was discovered near the construction site, police officers forced workers to ___ the immediate vicinity.|cure|exasperate|prevent
+evacuate|The stadium announcer calmly told the sports fans to ___ the stands through the nearest exit gates following the minor structural tremor.|symbolize|infuriate|resolve
+evacuate|Hospital staff had to ___ patients from the ground floor after a major water pipe burst and flooded the emergency ward.|stimulate|worship|require
+plunge|During the unexpected snowstorm, temperatures in the mountain region began to ___ below freezing by late afternoon.|clarify|rise|reschedule
+plunge|As the rollercoaster reached the highest point of the track, the riders screamed right before the cars started to ___ down the steep slope.|borrow|emerge|affect
+plunge|Following the announcement of disappointing quarterly earnings, the company stock price began to ___ on the trading market.|promote|contemplate|supervise
+plunge|The experienced skydiver waited until the altimeter read ten thousand feet before he decided to ___ from the aircraft.|convince|advise|lie
+plunge|After heavy rains loosened the hillside soil, a massive section of the road gave way and caused a truck to ___ into the canyon.|alleviate|unveil|cure
+plunge|The economy suffered a major shock, causing consumer spending to ___ sharply within the first quarter of the year.|infuriate|resolve|stimulate
+plunge|While hiking near the waterfall, the tourist lost his footing on the slippery rock and began to ___ into the river below.|worship|require|transplant
+expansion|The successful fashion brand announced the ___ of its clothing line into accessories and shoes.|survey|drought|wildfire
+expansion|Unlike small local shops, international franchises rely on rapid geographic ___ to increase profits.|habitat|generation|drought
+expansion|Urban planners analyzed how the ___ of city borders affected local traffic congestion last year.|urbanization|pollutant|drought
+expansion|The tech startup experienced massive financial growth following the global ___ of its cloud services.|addiction|benefit|wildfire
+expansion|Agricultural experts noted that farm ___ is needed to support the growing food demand worldwide.|population|pollutant|heatwave
+expansion|The university library underwent a major physical ___ to add a quiet study lounge and cafe.|drought|crisis|innovation
+survey|Before opening a new cafe, the owners conducted a customer ___ to see what drinks people preferred.|expansion|innovation|drought
+survey|Passengers on the international flight completed a satisfaction ___ regarding cabin service and meals.|crisis|emission|pollutant
+survey|The local government launched a detailed housing ___ to find out how many families need financial assistance.|biodiversity|generation|habitat
+survey|Researchers mailed a health ___ to thousands of households to gather data on sleeping habits.|drought|wildfire|population
+survey|During the job interview, the manager showed me the results of a recent employee engagement ___ .|emission|habitat|crisis
+survey|Online shopping websites often pop up a quick feedback ___ asking about your checkout experience.|generation|conservation|habitat
+survey|Students completed an online music ___ to help the festival organizers choose bands for next year.|wildfire|urbanization|biodiversity
+wildfire|Dry weather and strong winds created the perfect conditions for a sudden ___ in the national park.|survey|drought|emission
+wildfire|Campers were fined heavily after leaving an unattended campfire that quickly grew into a massive ___ .|innovation|pollutant|habitat
+wildfire|Firefighters worked through the night to prevent the spreading ___ from reaching nearby residential neighborhoods.|crisis|generation|expansion
+wildfire|Satellites orbiting the earth helped forestry officials detect a remote ___ before it destroyed rare trees.|benefit|conservation|drought
+wildfire|Volunteers joined the local rangers to clear dry brush and reduce the risk of a seasonal ___ .|urbanization|biodiversity|pollutant
+wildfire|The sudden summer ___ destroyed thousands of acres of forest land and forced families to evacuate.|addiction|population|expansion
+wildfire|Heavy smoke from the distant ___ made it difficult for runners to complete the outdoor marathon.|crisis|innovation|pollutant
+wildfire|Ecologists studied how the recent forest ___ affected the nesting areas of endangered ground birds.|habitat|generation|drought
+deforestation|To stop rapid ___, the government introduced heavy fines for companies cutting down mature trees.|pollutant|emission|generation
+deforestation|Local farmers complained that upstream ___ had caused heavy soil erosion during the monsoon season.|crisis|benefit|habitat
+deforestation|Researchers warned that continued ___ in the Amazon basin will release massive amounts of carbon.|urbanization|biodiversity|addiction
+deforestation|Unlike sustainable logging, uncontrolled ___ leaves the landscape permanently scarred and barren.|population|heatwave|expansion
+deforestation|Volunteers planted thousands of native saplings in areas damaged by previous illegal ___ .|drought|wildfire|innovation
+deforestation|The geography textbook explained how agricultural expansion is the primary driver of modern ___ .|crisis|emission|pollutant
+habitat|Creating wildlife corridors allows animals to move safely between fragments of their natural ___ .|expansion|survey|drought
+habitat|Deforestation threatens the delicate ___ of many rare bird species living in the mountain forests.|emission|pollutant|generation
+habitat|Marine biologists work hard to protect the coral reef ___ from damage caused by heavy boat traffic.|innovation|wildfire|crisis
+habitat|When visiting the national park, tourists must stay on designated paths to avoid disturbing animal ___ .|biodiversity|conservation|urbanization
+habitat|The zoo designed its enclosures to mimic the natural ___ of the animals as closely as possible.|benefit|population|addiction
+habitat|Climate change is altering the Arctic ___, making it harder for polar bears to hunt for food.|heatwave|expansion|pollutant
+habitat|Volunteers cleaned up the riverbank to restore a safe wetland ___ for migrating water birds.|wildfire|deforestation|drought
+habitat|Urban expansion often destroys the fragile ___ where local butterflies breed during the spring.|crisis|emission|innovation
+innovation|The tech company won an award for its latest software ___ that helps blind users read screens.|survey|drought|wildfire
+innovation|In the fast-paced world of online shopping, continuous product ___ is essential to stay ahead of rivals.|expansion|habitat|generation
+innovation|Engineers gathered at the university to discuss a new technological ___ in renewable energy storage.|emission|pollutant|crisis
+innovation|The music industry saw a major digital ___ when streaming services replaced physical CDs entirely.|benefit|urbanization|addiction
+innovation|During the job interview, the candidate explained how her marketing ___ increased sales by fifty percent.|biodiversity|conservation|population
+innovation|Agricultural scientists hope their biological ___ will protect crops without relying on harsh chemicals.|heatwave|expansion|wildfire
+innovation|Good teachers encourage classroom ___ by letting students design their own science experiments.|survey|drought|deforestation
+generation|The younger ___ has grown up using smartphones and social media as part of everyday life.|survey|drought|wildfire
+generation|Transitioning from fossil fuels to clean energy is a vital duty for our current ___ of citizens.|expansion|habitat|pollutant
+generation|During family dinner, each ___ shared stories about what life was like when they were teenagers.|emission|crisis|innovation
+generation|The music festival featured classic rock bands that appealed to an older ___ of fans.|benefit|urbanization|addiction
+generation|Volunteers from every ___ came together to help clean up the community park on Saturday.|biodiversity|conservation|population
+generation|Sociologists study how different values develop across each new ___ in modern society.|heatwave|deforestation|expansion
+generation|The new electric car model represents a major technological leap for our ___ of engineers.|survey|wildfire|drought
+emission|Scientists warn that rising methane ___ from livestock farming accelerate global temperature increases.|survey|drought|wildfire
+emission|Electric vehicles produce zero tailpipe ___, which helps reduce smog in crowded city centers.|expansion|habitat|innovation
+emission|Governments agreed on stricter carbon ___ limits for factories to combat global climate issues.|generation|crisis|benefit
+emission|Unlike coal power plants, solar panels do not release any harmful gas ___ into the atmosphere.|urbanization|biodiversity|addiction
+emission|Volunteers planted trees along the highway to help offset the heavy ___ from passing trucks.|conservation|population|heatwave
+emission|During the job interview, the manager asked about ways to reduce carbon ___ in corporate travel.|pollutant|deforestation|expansion
+emission|A faulty exhaust pipe can cause a car to release a dangerous level of toxic ___ .|survey|drought|wildfire
+emission|International agreements require participating countries to report their annual industrial ___ accurately.|habitat|innovation|crisis
+drought|Months of below-average rainfall caused a severe ___ that dried up the village water wells.|survey|wildfire|emission
+drought|Farmers struggled to feed their livestock as the prolonged ___ scorched the grazing pastures.|expansion|habitat|pollutant
+drought|The government declared a state of emergency because the summer ___ ruined the rice harvest.|innovation|generation|crisis
+drought|Advanced irrigation systems help protect agricultural fields from the devastating effects of a ___ .|benefit|urbanization|addiction
+drought|Climate scientists predict that rising temperatures will increase the frequency of extreme ___ in this region.|biodiversity|conservation|population
+drought|The river level dropped so low during the ___ that large rocks appeared above the water surface.|survey|wildfire|pollutant
+drought|Travelers visiting the region noted how dry the landscape looked after three years of continuous ___ .|habitat|emission|innovation
+pollutant|Researchers discovered that microplastics have become a widespread aquatic ___ in ocean trenches.|survey|drought|wildfire
+pollutant|Volcanic eruptions release ash and a sulfur-based ___ into the upper atmosphere temporarily.|expansion|habitat|generation
+pollutant|Unlike clean water, water containing a harmful ___ can cause severe stomach illness if swallowed.|emission|innovation|crisis
+pollutant|Factories must filter their wastewater to remove any toxic ___ before releasing it into rivers.|benefit|urbanization|addiction
+pollutant|Environmental inspectors tested the factory smoke to measure the exact level of each air ___ .|biodiversity|conservation|population
+pollutant|Heavy traffic in the city center creates a persistent ___ that hangs over the streets on calm days.|heatwave|deforestation|expansion
+pollutant|The chemical spill added a dangerous heavy metal ___ to the local drinking water supply.|survey|wildfire|drought
+pollutant|Students in the science club tested local river samples to identify any hidden industrial ___ .|habitat|emission|innovation
+climate change|Learning about ___ in school helps teenagers understand why governments push for green energy.|survey|wildfire|drought
+climate change|Public transport planners design railway tracks to withstand extreme heat caused by ___ .|expansion|habitat|emission
+climate change|Unusual weather patterns, such as severe floods after long droughts, are signs of global ___ .|innovation|generation|pollutant
+climate change|Agricultural researchers are developing drought-resistant crop varieties to survive modern ___ .|crisis|benefit|urbanization
+climate change|Volunteers planted mangroves along the coastline to protect local villages from sea-level rise due to ___ .|population|heatwave|deforestation
+climate change|International summits are held annually to negotiate stronger agreements on tackling ___ .|survey|wildfire|drought
+climate change|The geography documentary explored how rising global temperatures caused by ___ affect polar bears.|habitat|emission|pollutant
+biodiversity|Planting only one crop across a large farm reduces the natural ___ of insects and birds.|survey|wildfire|drought
+biodiversity|The variety of plants and animals in a specific rainforest region is known as its ___ .|innovation|generation|pollutant
+biodiversity|Protecting wetlands is essential for maintaining local water quality and supporting wildlife ___ .|crisis|benefit|urbanization
+biodiversity|Scientists surveyed the coral reef to measure how ocean warming has affected marine ___ .|heatwave|deforestation|expansion
+biodiversity|National parks play a vital role in preserving the unique ___ of endangered mountain species.|survey|wildfire|drought
+biodiversity|During the biology lecture, the professor explained why high ___ makes ecosystems more resilient.|habitat|emission|innovation
+conservation|Soil ___ techniques, such as crop rotation, help farmers keep their fields fertile for years.|survey|wildfire|drought
+conservation|Museums host exhibitions about wildlife ___ to teach children why saving rare animals matters.|expansion|habitat|emission
+conservation|Energy ___ in large office buildings can be achieved by installing smart LED lighting systems.|innovation|generation|pollutant
+conservation|Volunteers spent their weekend helping with beach ___ to protect marine turtles from plastic waste.|crisis|benefit|urbanization
+conservation|The government announced a new funding package for the ___ of historic buildings downtown.|addiction|biodiversity|population
+conservation|Water ___ efforts during the summer months successfully lowered the city's daily consumption rate.|heatwave|deforestation|expansion
+conservation|Students in the environmental club organized a tree-planting event to promote forest ___ .|survey|wildfire|drought
+conservation|The wildlife park focuses on the breeding and ___ of endangered rhinoceros populations.|habitat|emission|pollutant
+benefit|Students can enjoy the ___ of studying abroad, such as improving their foreign language skills.|survey|wildfire|drought
+benefit|Scholarships are designed to ___ talented students who might otherwise struggle to pay tuition.|expansion|habitat|emission
+benefit|Regular exercise offers a major health ___ by lowering stress and improving heart function.|crisis|urbanization|addiction
+benefit|During the job interview, the hiring manager explained the health insurance ___ included in the salary package.|biodiversity|conservation|population
+benefit|Volunteering at the community center provides a wonderful ___ for personal growth and networking.|heatwave|deforestation|expansion
+benefit|Online shopping offers the great ___ of home delivery without needing to visit a physical store.|survey|wildfire|drought
+benefit|Music streaming services provide the ___ of offline listening for users who travel frequently.|habitat|emission|innovation
+heatwave|Electricity companies struggled to meet the massive surge in air conditioning demand during the ___ .|survey|wildfire|drought
+heatwave|The prolonged summer ___ dried out farm soils and caused severe agricultural losses nationwide.|expansion|habitat|emission
+heatwave|During the severe ___, local authorities opened air-conditioned community centers for vulnerable residents.|innovation|generation|pollutant
+heatwave|Meteorologists issued health warnings as the afternoon ___ pushed temperatures above forty degrees.|crisis|benefit|urbanization
+heatwave|Plants in the botanical garden required extra watering to survive the unexpected spring ___ .|addiction|biodiversity|conservation
+heatwave|Travelers visiting the city found it difficult to sightsee comfortably during the intense afternoon ___ .|population|deforestation|expansion
+heatwave|The sudden ___ caused a spike in ice cream sales across every convenience store in town.|survey|wildfire|drought
+heatwave|Farmers worried that the scorching ___ would ruin their outdoor vegetable crops before harvest time.|habitat|emission|innovation
+urbanization|City planners struggle to build enough affordable housing to keep pace with rapid modern ___ .|survey|wildfire|drought
+urbanization|Unlike rural farming villages, areas undergoing rapid ___ feature more apartments and offices.|innovation|generation|pollutant
+urbanization|The rapid pace of ___ has turned many quiet farming towns into busy commercial hubs.|crisis|benefit|addiction
+urbanization|Volunteers planted roadside trees to bring some green space back into areas affected by ___ .|survey|wildfire|drought
+discrimination|Refusing to hire someone because of their skin color or ethnic background is illegal ___ .|survey|wildfire|drought
+discrimination|The human rights commission investigated the restaurant for unfair customer service ___ .|expansion|habitat|emission
+discrimination|Companies face heavy legal penalties if they are found guilty of workplace hiring ___ .|innovation|generation|pollutant
+discrimination|Activists marched downtown to demand stronger laws against gender and racial ___ .|crisis|benefit|urbanization
+discrimination|During the job interview workshop, students learned how to report unfair interview ___ .|addiction|biodiversity|conservation
+discrimination|The school introduced anti-bullying policies to prevent any form of student ___ on campus.|population|heatwave|deforestation
+discrimination|Online shopping platforms should ensure fair access for all users without digital ___ .|survey|wildfire|drought
+discrimination|The documentary highlighted the ongoing struggle against social ___ in housing and employment.|habitat|emission|innovation
+crisis|Emergency responders were deployed quickly to manage the sudden refugee ___ at the border.|survey|wildfire|drought
+crisis|The stock market crash plunged the country into a severe financial ___ that lasted years.|expansion|habitat|emission
+crisis|The sudden resignation of the chief executive officer plunged the tech company into a leadership ___ .|innovation|generation|pollutant
+crisis|Governments worked together to coordinate aid shipments during the international humanitarian ___ .|benefit|urbanization|addiction
+crisis|During the job interview, the candidate was asked how she handles stress during a project ___ .|biodiversity|conservation|population
+crisis|Volunteers distributed clean drinking water to families affected by the recent earthquake ___ .|heatwave|deforestation|expansion
+crisis|The hospital prepared an emergency plan to handle the sudden public health ___ efficiently.|survey|wildfire|drought
+crisis|Travelers stranded by the sudden airline strike faced a frustrating transportation ___ at the airport.|habitat|emission|innovation
+addiction|Unlike occasional gaming, gaming ___ can interfere with a person's daily work and relationships.|survey|wildfire|drought
+addiction|Parents should monitor their children's screen time to prevent digital ___ from developing early.|expansion|habitat|emission
+addiction|Health experts warned young adults about the hidden dangers of social media ___ on mental health.|innovation|generation|pollutant
+addiction|Support groups offer a safe space for people recovering from drug or alcohol ___ .|crisis|benefit|urbanization
+addiction|During the school assembly, a counselor gave a talk on how to avoid smartphone ___ .|biodiversity|conservation|population
+addiction|Volunteers at the community center organized art workshops as a healthy alternative to screen ___ .|heatwave|deforestation|expansion
+addiction|Online shopping websites use clever reward points systems that can sometimes trigger shopping ___ .|survey|wildfire|drought
+addiction|The documentary explored the rising rates of internet ___ among teenagers in major cities.|habitat|emission|innovation
+population|Marine biologists estimated the wild fish ___ dropped by half due to overfishing and pollution.|survey|wildfire|drought
+population|Local authorities conducted a census to count the exact human ___ of the island village.|innovation|generation|pollutant
+population|Protecting endangered species is essential to prevent a small animal ___ from dying out entirely.|crisis|benefit|urbanization
+population|Volunteers organized a neighborhood clean-up to improve living conditions for the local ___ .|heatwave|deforestation|expansion
+population|Online shopping retailers study customer ___ data to target specific age groups with ads.|survey|wildfire|drought
+population|The university welcomed a diverse student ___ from over fifty different countries this semester.|habitat|emission|innovation
+impact on|During the job interview, the hiring manager asked how my previous experience would ___ the team's workflow.|make a reservation|be delayed|split the bill
+impact on|A sudden heavy storm had a severe ___ flights departing from the main international airport this morning.|be allergic to|make an appointment|out of stock
+impact on|The customer service representative checked the inventory system to see why the new shipping policy had such a negative ___ order fulfillment.|as a result|for instance|on the other hand
+impact on|According to the evening news report, the recent flooding in the northern region will likely have a long-term ___ local agricultural production.|It's up to you.|make a reservation|be delayed
+impact on|While waiting in the hospital lobby, the doctor explained how lifestyle choices can have a major ___ overall physical health.|split the bill|be allergic to|make an appointment
+impact on|During our casual conversation between friends at the café, we debated whether social media has a good or bad ___ youth communication.|out of stock|as a result|for instance
+impact on|The new cybersecurity guidelines were introduced to prevent online shopping scams from having a disastrous ___ consumer trust.|on the other hand|It's up to you.|make a reservation
+sustainable|Many eco-friendly brands claim their packaging is ___ and will not harm the oceans.|economic|temporary|vulnerable
+sustainable|Local communities rely on ___ fishing methods to ensure fish populations never decline over time.|abundant|chronic|vulnerable
+sustainable|The architecture firm won an award for designing houses with ___ materials like bamboo and recycled steel.|economic|abundant|temporary
+sustainable|Environmental experts agree that switching to clean energy is the only ___ way to power our growing cities.|temporary|economic|chronic
+sustainable|During the geography lesson, Mr. Davis explained that ___ agriculture helps keep soil healthy for decades.|chronic|abundant|vulnerable
+sustainable|Our school club decided to adopt ___ practices by banning single-use plastics at the annual sports day.|vulnerable|temporary|economic
+sustainable|Government subsidies have helped rural farmers transition toward more ___ crop management techniques this year.|economic|chronic|abundant
+sustainable|To reduce our carbon footprint, the board approved a ___ transport policy relying entirely on electric buses.|temporary|vulnerable|economic
+renewable|Engineers designed the coastal wind turbines to generate ___ energy for the entire coastal region.|temporary|abundant|chronic
+renewable|Solar power is a ___ resource that helps reduce our dependence on finite fossil fuels.|vulnerable|economic|temporary
+renewable|While studying clean energy sources, the class discussed how hydropower remains a major ___ option.|chronic|abundant|vulnerable
+renewable|The city council invested heavily in ___ technologies to cut municipal carbon emissions by half.|economic|temporary|chronic
+renewable|Geothermal heat provides a reliable and ___ source of power for remote towns in the mountains.|vulnerable|abundant|temporary
+renewable|By tapping into ___ sources like solar and wind, the factory managed to lower its overhead costs.|chronic|vulnerable|economic
+renewable|Researchers are testing whether wave power can serve as a steady, ___ electricity supply for islands.|abundant|temporary|chronic
+renewable|Our physics teacher reminded us that sunlight and wind are classic examples of ___ energy.|vulnerable|economic|temporary
+endangered|Poaching and habitat loss have driven several majestic feline species to become critically ___ today.|vulnerable|chronic|abundant
+endangered|Conservationists set up a breeding program to save the ___ rhino from disappearing entirely.|abundant|temporary|economic
+endangered|Zoos around the world work together to protect ___ wildlife through education and captive breeding programs.|economic|abundant|chronic
+endangered|Local laws were tightened to punish anyone caught trading products made from ___ plant species.|temporary|vulnerable|economic
+endangered|Marine biologists are patrolling the coral reefs to safeguard several ___ fish species from illegal fishing.|abundant|chronic|vulnerable
+endangered|Forest rangers reported a slight population rebound for one of the most ___ birds in the region.|vulnerable|temporary|economic
+endangered|An international treaty was signed yesterday to ban the commercial export of any ___ animal products.|economic|abundant|chronic
+dispose of|Local health inspectors warned residents that leaving food waste uncovered outdoors will attract pests and make it difficult to ___ safely.|take off|put on|check out
+dispose of|The chemistry department issued strict guidelines detailing how students must ___ hazardous chemical solutions after completing their experiments.|hand in|set up|bring up
+dispose of|Astronauts aboard the space station must carefully pack and ___ any organic waste before the cargo capsule detaches for re-entry.|turn off|put on|check out
+dispose of|During the interview with the tech blogger, the founder explained the eco-friendly methods they use to ___ obsolete electronic devices responsibly.|bring up|set up|hand in
+dispose of|When the local hospital upgraded its laboratory equipment, it hired a specialized contractor to ___ biohazardous materials according to safety laws.|check out|bring up|set up
+dispose of|While cleaning out the dusty attic after moving into their new house, the teenagers wondered how best to ___ the stacks of broken furniture.|set up|hand in|bring up
+dispose of|The evening news broadcast covered a massive operation by municipal workers trying to ___ tons of plastic debris washed ashore by the storm.|hand in|check out|bring up
+dispose of|During their casual chat about weekend chores, Mark told Sarah that he needed to visit the recycling center to ___ old paint cans.|bring up|set up|hand in
+legend|Many historians believe that the famous tale of the Trojan Horse is more of a poetic ___ than a factual event.|ancestor|monarch|deity
+legend|Ancient Greek literature is full of stories about gods and heroes, such as the famous ___ of Hercules and his twelve labors.|deity|servant|ancestor
+legend|The local tourist guide shared an entertaining ___ about a mysterious golden bell hidden deep within the mountain cave.|heritage|curse|monarch
+legend|That famous medieval battle story has survived for hundreds of years simply because it is an engaging ___ passed down orally.|ritual|rivalry|feud
+religion|The government promotes peace and harmony among citizens who practice more than one major ___ in the country.|ritual|deity|monarch
+ritual|Lighting incense and bowing before the ancestral altar is a daily ___ practiced in many households.|belief|spirit|curse
+ritual|Before the football players step onto the pitch, they perform a synchronized team ___ to boost morale and focus.|rivalry|feud|harvest
+ritual|Anthropologists observed a sacred harvest ___ where villagers dance around a bonfire to thank nature for the abundant crops.|harvest|deity|heritage
+ritual|The coronation of the new king involves a complex royal ___ that has remained unchanged for over four centuries.|monarch|heritage|ancestor
+ritual|In many traditional cultures, passing from childhood into adulthood requires a rigorous coming-of-age ___ in the wilderness.|heritage|curse|spirit
+ritual|The morning meditation session acts as a calming ___ that helps office workers reduce stress before checking emails.|belief|spirit|harvest
+ritual|During the wedding ceremony, exchanging gold rings is an ancient ___ symbolizing eternal love and commitment.|eternity|prosperity|immortality
+ritual|Archeologists discovered pottery fragments that suggest ancient tribes performed a rain ___ during periods of severe drought.|harvest|deity|folktale
+harvest|Farmers celebrated a successful autumn ___ by organizing a massive village feast featuring traditional music and dancing.|prosperity|rivalry|feud
+harvest|Unseasonal drought conditions severely damaged this year's wheat ___, causing grain prices to rise sharply nationwide.|prosperity|rivalry|feud
+harvest|Local communities gather every November to thank nature for a bountiful ___ with colorful parades and markets.|prosperity|rivalry|feud
+harvest|The sudden frost ruined the apple ___ just days before workers were scheduled to pick the ripe fruit.|prosperity|rivalry|feud
+spirit|The holiday season is a wonderful time to embrace a generous ___ by donating warm clothes to homeless shelters.|belief|curse|heritage
+spirit|Many villagers gather during the annual ghost festival to honor the departed ___ of their beloved ancestors.|deity|ancestor|monarch
+spirit|Despite facing consecutive defeats on the pitch, the underdog team maintained a fighting ___ that led to victory.|belief|heritage|curse
+spirit|Volunteers approached the community cleanup project with an enthusiastic ___ that inspired everyone nearby.|belief|heritage|curse
+deity|Museum curators cataloged ancient bronze artifacts depicting every protective ___ worshipped by sailors before sea voyages.|monarch|ancestor|servant
+deity|The textbook explained how polytheistic societies worshipped more than one major ___ for different aspects of life.|monarch|ancestor|servant
+deity|Historians found ancient inscriptions thanking a celestial ___ for bringing rain during a terrible summer drought.|monarch|ancestor|servant
+servant|Although he was born into poverty as a household ___, he taught himself to read using books from the library.|deity|monarch|ancestor
+servant|In the nineteenth-century manor, a loyal ___ woke up before dawn every day to light the fireplaces and prepare tea.|deity|ancestor|monarch
+servant|During the medieval banquet, every royal ___ hurried across the stone hall to serve wine to the noble guests.|deity|ancestor|monarch
+servant|The kind princess treated every palace ___ with genuine respect and gratitude for their daily hard work.|deity|monarch|ancestor
+servant|An old diary found in the attic detailed the daily chores performed by a faithful kitchen ___ in 1890.|deity|ancestor|monarch
+servant|Wealthy merchants in ancient Rome often relied on a trusted literate ___ to manage their financial accounts.|deity|monarch|ancestor
+servant|The loyal palace ___ worked tirelessly behind the scenes to ensure the grand royal banquet ran smoothly.|deity|ancestor|monarch
+belief|Many Thai people hold the traditional ___ that respecting elders brings good fortune and lifelong happiness.|spirit|heritage|curse
+belief|Philosophers argue that a person's fundamental moral ___ guides how they treat strangers and colleagues daily.|spirit|curse|heritage
+belief|The scientist maintained a firm ___ that empirical evidence is necessary before accepting any medical claim.|spirit|curse|heritage
+belief|Holding a deep ___ in the power of teamwork helped the students finish their graduation project on time.|spirit|heritage|curse
+belief|Superstitions are often defined as an irrational ___ in luck or magic without any scientific basis.|spirit|curse|heritage
+belief|Education plays a vital role in challenging prejudice and fostering a ___ in human equality worldwide.|spirit|heritage|curse
+heritage|Preserving historic wooden temples helps protect the nation's architectural ___ for future generations to study.|belief|spirit|curse
+heritage|Protecting indigenous languages is vital because a tongue lost is a massive chunk of human linguistic ___ gone.|belief|curse|spirit
+heritage|Immigrant communities often preserve their cultural ___ by organizing annual folk festivals and language classes.|belief|spirit|curse
+heritage|The museum exhibition showcased indigenous artwork to celebrate the rich cultural ___ of the local tribes.|belief|curse|spirit
+heritage|UNESCO declares important natural and historical sites as world ___ to protect them from commercial damage.|belief|curse|spirit
+curse|Folktales from that region often feature a greedy merchant who suffers a permanent ___ for cheating farmers.|spirit|belief|heritage
+curse|In the fantasy novel, the wicked witch placed a sleeping ___ on the newborn princess during the christening.|spirit|heritage|belief
+curse|The village elders blamed the sudden winter frost on an ancient ___ cast by witches living on the mountain.|spirit|belief|heritage
+curse|According to the adventure movie, disturbing the pharaoh's tomb will unleash a terrible ___ upon the explorers.|spirit|heritage|belief
+curse|In many classic fairy tales, a wicked spell or ___ can only be broken by true love's kiss.|spirit|belief|heritage
+curse|The old sailor muttered a bitter ___ against the stormy sea that had destroyed his wooden fishing boat.|spirit|heritage|belief
+curse|Gypsy folklore often warns greedy travelers about a magical ___ that follows anyone who steals gold from camp.|spirit|belief|heritage
+monarch|Museum curators displayed the golden crown worn by the last ruling ___ before the country became a republic.|deity|servant|ancestor
+monarch|Political scientists study how effective leadership by an enlightened ___ can sometimes bring rapid modernization.|deity|ancestor|servant
+monarch|During the constitutional reform, the powers of the traditional ___ were formally limited by parliament.|deity|servant|ancestor
+monarch|Historians examined letters written by the medieval ___ to understand the political pressures of the royal court.|deity|ancestor|servant
+monarch|The portrait of the famous nineteenth-century ___ hung proudly above the fireplace in the town hall.|deity|servant|ancestor
+monarch|Absolute power allowed the ancient ___ to decree new laws without consulting the council of nobles.|deity|ancestor|servant
+ancestor|Genealogy websites help people trace their family tree back to an immigrant ___ who arrived centuries ago.|deity|servant|monarch
+ancestor|A direct biological ___, such as a great-grandmother, passes down genetic traits visible in descendants.|deity|monarch|servant
+ancestor|The family proudly displayed an oil painting of their military ___ who served as a general in the royal army.|deity|monarch|servant
+ancestor|Learning about your family history lets you discover the hardships and triumphs experienced by every ___ before you.|deity|monarch|servant
+symbolize|Astronomers named the newly discovered constellation after a mythical beast to ___ the strength and endurance of the human spirit.|abolish|retain|flourish
+symbolize|During the charity concert, the organizers released a flock of white doves to ___ peace and unity among nations.|flourish|revere|retain
+symbolize|Ancient Egyptian hieroglyphics often use the image of a rising sun to ___ new beginnings and hope for the future.|retain|abolish|flourish
+symbolize|The local football team wore black armbands during the match to ___ grief over the sudden passing of their beloved coach.|flourish|revere|abolish
+symbolize|In poetry, a stormy sea is frequently used to ___ inner turmoil and emotional conflict within a character.|abolish|revere|retain
+symbolize|The monument in the city square was built to ___ the bravery of soldiers who fought in the historic conflict.|flourish|retain|revere
+symbolize|Environmental activists planted a green flag in the barren park to ___ their ongoing commitment to urban conservation.|revere|abolish|flourish
+symbolize|In traditional literature, a broken mirror is often deployed as a device to ___ bad luck or impending disaster.|retain|revere|abolish
+revere|Dedicated fans all over the world continue to ___ the legendary rock guitarist for his groundbreaking musical contributions.|symbolize|abolish|retain
+revere|Many aspiring musicians deeply ___ classical composers who transformed orchestral music centuries ago.|retain|flourish|abolish
+revere|Throughout the academic year, students learn to ___ historical figures who championed human rights and equality.|flourish|symbolize|retain
+revere|Within the scientific community, researchers tend to ___ mentors who spend decades mentoring the next generation.|abolish|flourish|symbolize
+revere|In many indigenous cultures, communities ___ nature because they believe every river and mountain possesses a sacred spirit.|retain|abolish|symbolize
+revere|Young athletes often ___ veteran players who demonstrate exceptional sportsmanship both on and off the field.|flourish|symbolize|retain
+revere|Art historians greatly ___ Renaissance painters who mastered the difficult techniques of perspective and lighting.|abolish|retain|flourish
+revere|Medical students often ___ pioneering surgeons who successfully performed the first complicated organ transplants.|symbolize|flourish|abolish
+flourish|Marine biology researchers noticed that coral reefs begin to ___ once commercial fishing is strictly prohibited in the bay.|revere|abolish|symbolize
+flourish|With the arrival of spring rains and warm sunshine, wildflowers quickly ___ across the once dry mountain meadows.|symbolize|retain|revere
+flourish|Independent bookstores can ___ in modern neighborhoods if residents actively support small local shops instead of giant chains.|revere|abolish|retain
+flourish|Tropical plants tend to ___ inside the greenhouse because the humidity and temperature are kept at optimal levels daily.|abolish|symbolize|revere
+flourish|Classical music programs in public schools help young creative minds ___ by teaching them instrument performance and composition.|retain|revere|abolish
+flourish|Technology startups usually ___ in collaborative workspaces where software developers can easily share ideas and resources.|symbolize|abolish|retain
+flourish|Local artisan markets allow traditional handicraft makers to ___ by connecting them directly with international tourists.|revere|retain|symbolize
+flourish|Ecosystems in national parks usually ___ when human interference is minimized and natural habitats are restored.|abolish|symbolize|retain
+foreshadow|In the opening scene of the mystery film, a sudden power outage seems to ___ the terrifying events that happen later.|revere|flourish|retain
+foreshadow|Unusually calm ocean conditions before a storm can sometimes ___ the sudden arrival of powerful tidal waves.|retain|symbolize|abolish
+foreshadow|A sharp drop in consumer spending on luxury items often tends to ___ an upcoming economic recession.|flourish|revere|retain
+foreshadow|The dark clouds gathering over the stadium at kickoff might ___ a rain-soaked football match for the players.|abolish|symbolize|revere
+foreshadow|Medical researchers noticed that mild fatigue in older adults can sometimes ___ the onset of chronic health conditions.|retain|flourish|abolish
+foreshadow|A sudden decrease in wildlife sightings near the river may ___ environmental changes caused by upstream industrial pollution.|symbolize|revere|abolish
+foreshadow|In literature classes, teachers often explain how a character's dialogue can ___ major plot twists near the end.|flourish|abolish|retain
+foreshadow|Economic analysts warned that the sudden spike in fuel prices could ___ a broader increase in grocery costs.|revere|symbolize|retain
+unveil|During the science festival, the research team plans to ___ their prototype of a solar-powered electric vehicle.|revere|abolish|retain
+unveil|The museum director will ___ the newly restored ancient painting during a special evening gala for donors.|symbolize|flourish|retain
+unveil|Local authorities intend to ___ the updated urban development plan at the community center meeting tonight.|flourish|revere|abolish
+unveil|Tech companies often use massive product launch events to ___ their latest smartphones and wearable devices to the world.|retain|abolish|symbolize
+unveil|The fashion designer decided to ___ her autumn collection on a runway decorated with falling autumn leaves.|abolish|revere|flourish
+unveil|University officials will ___ the blueprint for the new campus library during the student council assembly.|symbolize|retain|flourish
+unveil|Automotive engineers are ready to ___ the sleek new racing car design at the annual international motor show.|revere|abolish|retain
+unveil|The city council plans to ___ a bronze statue honoring the community's founding members next month.|flourish|symbolize|retain
+abolish|Citizens signed a massive petition demanding that city councilors ___ the unpopular downtown parking fee system.|revere|retain|flourish
+abolish|During the constitutional convention, delegates voted overwhelmingly to ___ the outdated colonial laws on trade.|flourish|symbolize|retain
+abolish|The school board decided to ___ the strict uniform policy after students suggested more comfortable casual clothes.|symbolize|flourish|retain
+abolish|Environmental groups urged the government to ___ subsidies for fossil fuel companies and invest in green energy instead.|revere|retain|flourish
+abolish|In 1865, the United States passed a constitutional amendment to formally ___ slavery across the entire nation.|flourish|symbolize|retain
+abolish|Several countries agreed to sign a global treaty to ___ nuclear weapons testing in the atmosphere and oceans.|symbolize|flourish|retain
+retain|Despite moving abroad twenty years ago, my grandmother managed to ___ her fluency in her native regional dialect.|abolish|revere|flourish
+retain|Endurance athletes must drink plenty of electrolyte-rich sports drinks during marathons to ___ body hydration levels.|revere|abolish|flourish
+retain|Historic buildings in the old district ___ their architectural charm because strict zoning laws prevent modern alterations.|symbolize|revere|abolish
+retain|Even after resigning from office, the former politician managed to ___ a great deal of influence over policy decisions.|revere|symbolize|flourish
+retain|Deep-sea divers wear insulated wetsuits to ___ body heat when exploring cold underwater shipwrecks.|abolish|flourish|revere
+retain|Well-managed companies usually ___ top talent by offering competitive salaries and flexible working arrangements.|symbolize|revere|abolish
+sacred|Many locals believe the ancient mountain is ___ because their ancestors performed spiritual rituals there for centuries.|diligent|humble|cardiovascular
+sacred|During our vacation in Bali, our tour guide reminded us that touching certain religious statues inside the courtyard is prohibited because they are considered ___ objects.|cardiovascular|honest|diligent
+sacred|My grandmother keeps a small altar in her living room where she burns incense every morning to honor her ___ family traditions.|adequate|cardiovascular|efficient
+sacred|When preparing the traditional Thai curry from scratch, the chef explained that pounding the fresh lemongrass and chilies in a heavy stone mortar is an almost ___ ritual in his kitchen.|loose|cardiovascular|adequate
+rivalry|The intense market ___ between the two local farm equipment suppliers drove down prices for everyone in the rural district.|prosperity|myth|feud
+rivalry|The friendly agricultural ___ at the county fair encourages young growers to produce the finest vegetables possible.|myth|ceremony|prosperity
+rivalry|Online gaming enthusiasts often let a harmless match ___ turn into a toxic online argument during late-night tournament streams.|custom|superstition|feud
+folktale|Grandparents in the farming village shared a spooky ___ about a glowing tractor that haunted the old cornfields at midnight.|rivalry|prosperity|feud
+folktale|The indie game designer based his entire fantasy RPG world on an obscure regional ___ about a magical forest spirit.|feud|eternity|ceremony
+folktale|Fans at the folk music festival listened intently as the elderly singer recited an old ___ about a traveler and a hidden river.|custom|rivalry|feud
+folktale|During the noisy city council meeting, one passionate resident used a local ___ to illustrate why saving the historic park mattered.|eternity|rivalry|feud
+folktale|While building the online indie game, developers included a hidden easter egg inspired by a childhood ___ told by their grandmother.|feud|ceremony|prosperity
+folktale|Volunteers working at the rural library cataloged dozens of illustrated books featuring every regional ___ passed down through generations.|enemy|rivalry|feud
+eternity|The lonely night watchman at the grain silo felt like ___ was passing as he waited through the endless dark hours.|rivalry|feud|ceremony
+eternity|Waiting for the server patch to download during the online gaming tournament felt like an absolute ___ to the impatient players.|feud|custom|ceremony
+enemy|The small business owner viewed the aggressive retail chain moving into town as a dangerous ___ threatening her livelihood.|feud|prosperity|ceremony
+enemy|During the heated city council debate, the mayor treated the budget proposal critic as his main political ___ in the room.|folktale|feud|ceremony
+prosperity|Agricultural exports soared this year, bringing unprecedented economic ___ to the families living in the rural farming valley.|rivalry|feud|folktale
+prosperity|The small coffee shop enjoyed remarkable financial ___ after being featured on a popular food blog by local volunteers.|feud|myth|ceremony
+prosperity|Concert organizers hoped the massive summer music festival would bring lasting commercial ___ to downtown hotels and restaurants.|rivalry|eternity|feud
+prosperity|During the city council meeting, the treasurer presented a glowing report on the municipality's recent financial growth and ___|feud|myth|ceremony
+prosperity|The indie game studio achieved unexpected commercial ___ when their retro platformer went viral on social media platforms overnight.|rivalry|feud|folktale
+prosperity|Agricultural scientists predicted that the new drought-resistant wheat strain would bring long-term ___ to grain producers worldwide.|myth|rivalry|feud
+prosperity|Community leaders emphasized that true civic ___ requires supporting local small businesses rather than buying from mega-corporations.|feud|ceremony|rivalry
+prosperity|Volunteers helping to rebuild the flood-damaged village dreamed of a future filled with peace, stability, and agricultural ___|rivalry|myth|feud
+immortality|Ancient emperors often sent explorers on dangerous quests across the sea to find magical herbs granting physical ___|rivalry|prosperity|feud
+immortality|In fantasy roleplaying games, high-level wizards often research dark spells to achieve magical ___ and conquer death.|feud|myth|ceremony
+immortality|The eccentric billionaire funded advanced cryonics research in the vain hope of purchasing biological ___ after he died.|rivalry|prosperity|feud
+immortality|Some Greek mythological heroes earned eternal fame and virtual ___ through their brave deeds recorded in epic poems.|feud|folktale|ceremony
+immortality|Rock stars who die tragically young often achieve a strange kind of pop-culture ___ in the hearts of their loyal fans.|rivalry|feud|prosperity
+immortality|During the philosophy seminar, students debated whether achieving digital ___ by uploading human minds to a computer is possible.|prosperity|myth|feud
+immortality|The village elder laughed when a young volunteer asked if eating organic superfoods could truly grant human ___|rivalry|feud|ceremony
+immortality|In the science fiction novel read by the book club, an alien civilization possessed genetic ___ that prevented any cell aging.|prosperity|myth|feud
+myth|Biology teachers always take time to debunk the common ___ that bats are blind during their ecology lectures.|rivalry|feud|ceremony
+myth|The indie puzzle game explored an ancient ___ about a floating island where the sun never set on golden cornfields.|prosperity|rivalry|feud
+myth|Volunteers at the archaeological dig laughed when locals repeated a spooky ___ about ghosts guarding the buried bronze artifacts.|feud|ceremony|prosperity
+myth|During the city council meeting, the historian proved that the town's founding date was just a romantic ___ with no paperwork.|feud|prosperity|ceremony
+myth|The agricultural documentary exposed the marketing ___ that organic food contains zero natural trace chemicals of any kind.|prosperity|feud|ceremony
+myth|Anthropologists studying the remote farming tribe recorded how every tribal ritual was deeply tied to an ancient creation ___|rivalry|feud|prosperity
+opponent|In the cooperative survival game, players must work together to defeat a powerful computer-controlled boss ___|prosperity|feud|ceremony
+opponent|Volunteers participating in the charity debate tournament spent hours researching arguments to counter their clever ___|feud|prosperity|ceremony
+opponent|The lead singer good-naturedly challenged a rival band's vocalist as his musical ___ during the charity concert finale.|prosperity|feud|ceremony
+opponent|Martial arts students bow respectfully to their sparring ___ on the mat before beginning any practice match in the dojo.|prosperity|feud|ceremony
+superstition|Some fearful farmers still follow an old ___ about never plowing their fields during a lunar eclipse for fear of bad luck.|rivalry|feud|prosperity
+superstition|The baseball pitcher had a harmless ___ of wearing his lucky socks to every game during the winning streak.|myth|feud|ceremony
+superstition|Volunteers working at the spooky heritage site laughed off the local ___ about a phantom piano playing at midnight.|rivalry|prosperity|feud
+superstition|Music fans sometimes cling to a strange ___ that playing a certain vinyl record backwards reveals hidden messages.|feud|myth|ceremony
+superstition|During the rural development meeting, the village elder warned against dismissing indigenous farming lore as mere ___|rivalry|feud|ceremony
+superstition|Gamers often develop a quirky ___ about pressing buttons in a specific sequence to help rare items drop during raids.|prosperity|feud|folktale
+superstition|The anthropologist wrote a fascinating chapter about how early agricultural societies used ritual and ___ to cope with weather uncertainty.|rivalry|feud|myth
+superstition|Ignoring every silly ___ about Friday the thirteenth, the adventurous baker opened her new storefront without hesitation.|prosperity|feud|ceremony
+legend|Tourists visiting the Scottish highlands love hearing the local ___ about a mysterious monster swimming in the deep dark loch.|rivalry|feud|prosperity
+legend|Volunteers restoring the ruined castle library found a medieval manuscript detailing the founding ___ of the noble kingdom.|prosperity|feud|ceremony
+legend|Gamers playing the fantasy roleplaying game unlock hidden lore pages that reveal the ancient ___ of the fallen dragon king.|feud|prosperity|ceremony
+ceremony|Families dressed in traditional silk garments attended the auspicious wedding ___ held at the rural village temple.|rivalry|feud|prosperity
+ceremony|Volunteers gathered at the community center for a special ribbon-cutting ___ to celebrate the opening of the new greenhouse.|rivalry|prosperity|feud
+ceremony|City officials hosted a formal groundbreaking ___ to mark the start of construction on the new downtown public library.|rivalry|feud|folktale
+ceremony|Agricultural students participated in a traditional tree-planting ___ to honor the founding professors of their faculty.|rivalry|myth|feud
+custom|It is a longstanding farming ___ in this rural region to share the first harvested pumpkins with your immediate neighbors.|rivalry|feud|prosperity
+custom|The indie game studio added a thoughtful localization feature as a polite ___ to welcome players from different cultures.|myth|feud|ceremony
+custom|Volunteers at the community center learned that bringing a small gift of fruit is a polite social ___ when visiting elders.|rivalry|feud|folktale
+custom|Following an old musical ___, the orchestra members stood up to applaud the guest conductor after the symphony concluded.|prosperity|feud|ceremony
+custom|During the city council meeting, residents debated whether updating zoning laws would violate local architectural preservation ___|rivalry|myth|feud
+custom|Gamers often follow an unwritten online ___ of thanking teammates in the chat box after winning a difficult cooperative raid.|feud|prosperity|ceremony
+custom|Agricultural workers maintained the seasonal ___ of lighting bonfires in the fields to celebrate the end of the harvest.|rivalry|feud|myth
+custom|The village elder explained that every wedding ritual follows a sacred ancestral ___ passed down through unwritten history.|prosperity|feud|ceremony
+exasperate|The unexpected delay in ticket refunds began to ___ passengers waiting at the gate.|accede|tolerate|assume
+exasperate|Trying to navigate the confusing software update during a presentation will ___ even the calmest project manager.|assess|contemplate|resolve
+exasperate|When the local bus service keeps changing schedules without notice, it tends to ___ daily commuters relying on it.|acquire|retain|detect
+exasperate|Listening to the same buzzing noise from the old air conditioner all afternoon can really ___ anyone trying to study.|cure|raise|foster
+exasperate|Dealing with slow internet connection while trying to submit an assignment before midnight is enough to ___ any university student.|cure|detect|retain
+exasperate|Having to repeat your order three times because the kitchen keeps getting it wrong will eventually ___ a hungry customer.|assess|contemplate|resolve
+exasperate|Listening to conflicting advice from different supervisors on how to handle the client complaint will only ___ the exhausted staff.|accede|tolerate|assume
+exasperate|Constant interruptions from unexpected software notifications can easily ___ developers who are trying to focus on complex coding tasks.|acquire|retain|detect
+encourage|During our family dinner, my parents always try to ___ me to try new vegetables and healthy foods.|identify|assume|cease
+encourage|The popular cooking channel aims to ___ amateur home chefs to bake their own artisan bread from scratch.|emphasize|abandon|estimate
+encourage|While chatting about gaming, my brother tried to ___ me to join his esports team for the upcoming tournament.|clarify|maintain|resolve
+encourage|Even though learning an instrument is hard, patient music teachers ___ their students to practice daily.|cease|enhance|identify
+encourage|The uplifting book review urged readers to support independent bookstores and ___ local writers.|improve|abandon|spot
+encourage|During the intense concert rehearsal, the lead singer used kind words to ___ the nervous backup guitarist.|analyze|foster|cease
+encourage|A workplace email from the manager sought to ___ employees to share innovative ideas during the brainstorming session.|indicate|accede|clarify
+advocate|Many environmental groups ___ the complete ban of single-use plastics to protect marine life.|assume|cease|spot
+advocate|During a lively book club discussion, one reader began to ___ traditional paperback books over digital e-readers.|identify|estimate|abandon
+advocate|The famous chef is known to ___ sustainable farming practices and organic ingredients in all his restaurant menus.|cease|enhance|clarify
+advocate|Health experts in the documentary ___ a plant-based diet for preventing heart disease.|abandon|spot|estimate
+advocate|In a family meeting about household chores, my older sister tried to ___ sharing cooking and cleaning duties equally.|cease|identify|enhance
+advocate|During the gaming convention panel, the lead developer stepped up to ___ fair monetization models in video games.|abandon|estimate|spot
+improve|To ___ your cooking skills, you should practice knife techniques and follow trusted recipes every day.|assume|cease|identify
+improve|The glowing restaurant review noted how the new head chef managed to ___ the overall dining experience.|abandon|estimate|spot
+improve|A music magazine article explained how daily vocal warm-ups can significantly ___ a singer's pitch accuracy.|estimate|advocate|assume
+improve|During a cozy family discussion about screen time, we agreed to ___ our evening habits by reading before bed.|cease|identify|maintain
+improve|The game developer released a massive patch designed to ___ frame rates and fix annoying audio bugs.|abandon|spot|accede
+enhance|The music producer used digital filters to ___ the vocal harmony in the chorus of the new pop song.|cease|identify|assume
+enhance|Adding fresh herbs and spices can drastically ___ the flavor of a simple home-cooked soup.|abandon|estimate|spot
+enhance|A recent book review praised the illustrator for using vibrant colors to ___ the emotional impact of the story.|identify|cease|accede
+enhance|The gaming website recommended upgrading your graphics card to ___ the visual quality of open-world role-playing games.|cease|clarify|identify
+enhance|A cooking show host demonstrated how a drizzle of truffle oil can ___ the taste of a basic risotto dish.|indicate|assume|analyze
+spot|While reading through the new fantasy novel, eagle-eyed fans managed to ___ several Easter eggs hidden by the author.|abandon|estimate|accede
+spot|The concert photographer waited patiently by the stage to ___ famous musicians as they walked into the spotlight.|cease|enhance|clarify
+spot|During a casual family board game night, it is always fun to ___ who is making a secret winning strategy.|estimate|advocate|maintain
+spot|The gaming livestreamer asked his chat to help ___ the hidden treasure chest in the spooky haunted castle level.|indicate|assume|cease
+estimate|During the cooking workshop, the instructor asked students to ___ how much flour was needed without using a scale.|cease|identify|assume
+estimate|A book review in the literary magazine tried to ___ the total number of copies sold during the author's book tour.|abandon|spot|enhance
+estimate|While chatting about upcoming concerts, my friends and I tried to ___ the ticket prices for the stadium tour.|identify|cease|clarify
+estimate|The gaming article used player data to ___ how many hours people spend completing the main story quest.|abandon|accede|spot
+estimate|A movie reviewer tried to ___ the box office earnings of the summer blockbuster based on opening weekend ticket sales.|indicate|assume|cease
+estimate|While prepping ingredients in the kitchen, the chef could accurately ___ the weight of the meat just by holding it.|enhance|identify|clarify
+accede|Unlike stubborn record labels, the indie music group was willing to ___ to fans' requests for a vinyl release.|assume|cease|identify
+accede|During the family negotiation over vacation destinations, my parents finally agreed to ___ to our choice of a beach resort.|abandon|estimate|spot
+accede|The stubborn game publisher refused to ___ to fan demands until a massive online petition went viral.|cease|enhance|clarify
+accede|After reading the negative book review, the stubborn publisher decided to ___ to the author's request for a rewrite.|estimate|advocate|foster
+accede|Movie studio executives were pressured to ___ to the director's creative vision for the final cut of the film.|indicate|assume|cease
+accede|The committee on school policies eventually chose to ___ to the student council's petition for improved cafeteria food.|enhance|spot|abandon
+abandon|Running a family bakery is tough, but owners must never ___ their traditional recipes during hard times.|assume|cease|identify
+abandon|The book review warned readers not to ___ the slow-starting novel before reaching the thrilling twist in chapter four.|cease|enhance|clarify
+abandon|Gamers often ___ strategy games if the learning curve is too steep and the community is unfriendly.|estimate|advocate|maintain
+abandon|In a cooking competition, contestants cannot afford to ___ a dish halfway through just because it looks messy.|cease|identify|foster
+abandon|The movie plot centered around a treasure hunter forced to ___ his ship after striking a dangerous coral reef.|indicate|assume|cease
+cease|The local live music venue was forced to ___ operations after failing to renew its entertainment license.|assume|identify|foster
+cease|When the kitchen smoke alarm went off, the cook had to ___ frying the bacon immediately.|abandon|estimate|spot
+cease|A book review mentioned that the author's publishing contract would ___ at the end of the year.|estimate|advocate|maintain
+cease|A movie critic noted that the action scenes seemed to never ___, leaving the audience exhausted by the end.|indicate|assume|foster
+cease|The recipe blog promised that once you try their secret sauce, you will never ___ using it in your meals.|enhance|spot|abandon
+identify|A good book review should help readers ___ the core themes of the story without spoiling the ending.|abandon|estimate|spot
+identify|During the cooking class, the instructor used flashcards to help students ___ different exotic spices by smell.|cease|enhance|clarify
+identify|The family played a trivia game where they had to ___ famous movie quotes from the 1990s.|estimate|advocate|maintain
+identify|The movie review praised the lead actor for being able to ___ deeply with a troubled and complex character.|indicate|assume|cease
+identify|While organizing the pantry, I used labels on every jar to ___ the different types of flour and sugar.|enhance|spot|abandon
+analyze|A detailed book review in the literary journal began to ___ the psychological motivations of the main villain.|abandon|estimate|spot
+analyze|In a school club science project, students used software to ___ audio frequencies from various musical instruments.|cease|enhance|clarify
+analyze|Movie critics often ___ the symbolism behind costume choices in award-winning historical dramas.|estimate|advocate|maintain
+analyze|The family sat together in the living room to ___ their monthly household expenses and find ways to save money.|cease|identify|foster
+analyze|While reviewing the recipe feedback, the baker tried to ___ why the cake failed to rise properly.|indicate|assume|cease
+analyze|The music teacher encouraged students to ___ chord progressions in order to write better original songs.|enhance|spot|abandon
+indicate|A flashing green light on the mixing console will ___ when the audio recording is successfully saved.|assume|cease|identify
+indicate|The recipe instructions clearly ___ that the cake batter should not be overmixed.|abandon|estimate|spot
+indicate|A positive book review can strongly ___ to potential readers that the novel is worth purchasing.|cease|enhance|clarify
+indicate|During a family discussion about weekend plans, a nod from my mother will ___ her approval.|estimate|advocate|maintain
+indicate|In many role-playing games, a glowing quest marker will ___ the exact location of your next objective.|abandon|accede|analyze
+indicate|A sudden drop in water pressure in the kitchen sink might ___ a clogged pipe underneath.|enhance|spot|abandon
+maintain|To ___ a healthy sourdough starter, bakers must feed it with fresh flour and water every single day.|assume|cease|identify
+maintain|The famous concert hall works hard to ___ pristine acoustics through regular architectural inspections.|abandon|estimate|spot
+maintain|During a busy family dinner service, the restaurant kitchen struggled to ___ high standards of food quality.|cease|enhance|clarify
+maintain|The school club needed funds to ___ their shared gaming equipment and keep the computers running smoothly.|cease|identify|foster
+maintain|Gamers often need to update their drivers regularly to ___ optimal performance in modern games.|abandon|accede|analyze
+maintain|Movie stunt coordinators must ___ strict safety protocols to prevent injuries on the set.|indicate|assume|cease
+resolve|The family held a meeting to ___ the ongoing dispute over who gets to choose the weekend movie.|assume|cease|identify
+resolve|In the climax of the thriller movie, the detective finally manages to ___ the mystery of the missing painting.|abandon|estimate|spot
+resolve|The school club officers worked together to ___ the budgeting conflict before the upcoming festival.|cease|enhance|clarify
+resolve|A cooking enthusiast tried to ___ the issue of bland soup by adding garlic, salt, and fresh herbs.|estimate|advocate|maintain
+resolve|Gamers often visit online forums to find troubleshooting steps that ___ connection errors during multiplayer matches.|cease|identify|foster
+resolve|The music academy committee met behind closed doors to ___ the scheduling clash between choir and orchestra.|abandon|accede|analyze
+resolve|A thoughtful book review noted how the protagonist struggles to ___ personal grief before finding peace.|indicate|assume|cease
+resolve|During the kitchen safety seminar, the instructor helped ___ confusion regarding proper fire extinguisher use.|enhance|spot|abandon
+persuade|The baking show host tried to ___ viewers that making puff pastry from scratch is easier than it looks.|assume|cease|identify
+persuade|During a family debate about pets, my sister tried to ___ our parents to adopt a stray kitten.|abandon|estimate|spot
+persuade|A glowing movie review can often ___ ticket buyers to see a film they otherwise would have ignored.|cease|enhance|clarify
+persuade|The school club president used strong arguments to ___ the principal to approve funding for the art trip.|estimate|advocate|maintain
+persuade|Advertisers use catchy jingles in music commercials to ___ consumers into buying sugary breakfast cereals.|cease|identify|foster
+persuade|In the video game's dialogue tree, players must choose options that ___ the king to spare the village.|abandon|accede|analyze
+persuade|The cookbook author wrote an inspiring introduction to ___ readers to cook more meals at home.|indicate|assume|cease
+persuade|While discussing vacation plans, my brother tried to ___ everyone that we should visit a mountain resort instead of the beach.|enhance|spot|abandon
+convince|The stunning cinematography in the sci-fi movie managed to ___ viewers that the futuristic world was real.|assume|cease|identify
+convince|Despite the negative book review, the author's passionate interview helped to ___ readers to buy the novel.|abandon|estimate|spot
+convince|During the family meeting, my sister tried to ___ our parents that she was responsible enough to adopt a puppy.|cease|enhance|clarify
+convince|The cooking show contestant failed to ___ the judges that her undercooked risotto was edible.|estimate|advocate|maintain
+convince|In the game's story, the hero must ___ the dragon to give up its treasure without a fight.|cease|identify|foster
+convince|The school club leader used impressive statistics to ___ members to volunteer for the charity marathon.|abandon|accede|analyze
+convince|A music critic wrote a glowing review to ___ readers that the underground band was the next big thing.|indicate|assume|cease
+convince|While planning a surprise party, I had to ___ my cousin to stay out of the kitchen all afternoon.|enhance|spot|abandon
+clarify|The cooking instructor stopped to ___ the measurement differences between fluid ounces and dry cups.|assume|cease|identify
+clarify|After reading the confusing book review, the author posted a tweet to ___ the intended meaning of the ending.|abandon|estimate|spot
+clarify|During the family discussion, my mother asked me to ___ why I stayed out so late after the concert.|estimate|advocate|maintain
+clarify|The game developer published patch notes to ___ how the new experience points system actually works.|cease|identify|foster
+clarify|In the movie review, the writer failed to ___ whether the sequel was a prequel or a continuation.|abandon|accede|analyze
+assume|A movie review in the newspaper warned audiences not to ___ the plot will follow the original book closely.|abandon|estimate|spot
+assume|During the school club planning session, members shouldn't ___ everyone knows how to operate the sound system.|cease|enhance|clarify
+assume|In family arguments, it is dangerous to ___ the other person's intentions without asking them directly first.|estimate|advocate|maintain
+assume|Gamers often ___ that high graphics settings will work smoothly without checking their PC's cooling system.|cease|identify|foster
+assume|While preparing for the cooking contest, contestants should never ___ that ingredients will be provided at the station.|abandon|accede|analyze
+assume|A book review noted that readers might wrongly ___ the story is a comedy based on its bright cover design.|enhance|spot|abandon
+foster|By organizing weekly jam sessions, the music teacher hoped to ___ a sense of community among students.|assume|cease|identify
+foster|Unlike strict school rules, a supportive club environment helps ___ creativity and teamwork among members.|abandon|estimate|spot
+foster|Cooking classes for kids are a great way to ___ healthy eating habits from an early age.|cease|enhance|clarify
+foster|A good book review discusses how the author uses characters to ___ empathy for marginalized groups.|estimate|advocate|maintain
+foster|Game developers often create official forums to ___ positive communication between players and the studio.|abandon|accede|analyze
+foster|The school arts program was designed to ___ an appreciation for local theater and classical music.|indicate|assume|cease
+foster|While managing a busy restaurant kitchen, the head chef tried to ___ mutual respect among the cooking staff.|enhance|spot|abandon
+emphasize|When teaching knife safety in cooking school, instructors ___ the importance of keeping fingers curled inward.|assume|cease|identify
+emphasize|During the band rehearsal, the lead guitarist used hand signals to ___ the downbeat of the chorus.|abandon|estimate|spot
+emphasize|The movie director used dramatic close-up shots to ___ the villain's menacing facial expressions.|cease|enhance|clarify
+emphasize|A thoughtful book review will always ___ the central message rather than just retelling the plot.|estimate|advocate|maintain
+emphasize|In family financial discussions, parents often ___ the necessity of saving money for future education.|cease|identify|foster
+emphasize|Game tutorials usually highlight blinking UI elements to ___ which buttons the player needs to press.|abandon|accede|analyze
+emphasize|While discussing the recipe on her blog, the baker liked to ___ the benefits of using fresh farm eggs.|enhance|spot|abandon
+devastating|The severe drought had a ___ impact on local farms, causing crop failure and heavy financial losses.|temporary|obvious|instant
+devastating|A sudden wildfire swept through the wildlife reserve, creating a ___ loss of natural habitats and animal species.|abundant|permanent|obvious
+devastating|The hurricane brought ___ winds that ripped roofs off houses and knocked down power lines across the coastal town.|relevant|harmful|tangible
+devastating|Economists warned that a sudden trade embargo could have a ___ effect on small businesses trying to export goods.|efficient|apparent|crucial
+devastating|After the team lost the championship match by one point, the defeat felt ___ to the senior players who had trained for years.|prolonged|disruptive|unpredictable
+devastating|The software bug caused a ___ crash that deleted months of research data from the laboratory computers.|ethical|proactive|temporary
+devastating|The oil spill along the shoreline proved ___ for the local fishing industry and marine life.|essential|relevant|permanent
+obvious|It should be ___ to everyone that throwing plastic bottles into the ocean damages marine ecosystems.|tangible|proactive|temporary
+obvious|Her talent for painting was ___ from a young age because she spent hours drawing portraits of her family.|abundant|instant|ethical
+obvious|The reason for the train delay was ___ when passengers saw smoke coming from the engine room.|prolonged|disruptive|efficient
+obvious|Avoiding junk food to maintain good health is an ___ choice that most dietitians recommend.|permanent|unpredictable|crucial
+obvious|That the team needed a new strategy became ___ after they lost three games in a row.|severe|significant|abundant
+obvious|His excitement about the upcoming school trip was ___ because he kept talking about it all morning.|temporary|relevant|tangible
+obvious|The spelling mistake in the title of the presentation was so ___ that everyone in the conference room noticed it.|harmful|proactive|ethical
+apparent|Although the negotiations seemed deadlocked, there was an ___ willingness on both sides to reach a compromise.|permanent|disruptive|efficient
+apparent|The benefits of learning a second language may not be ___ immediately, but they help career prospects later in life.|abundant|instant|proactive
+apparent|With the dark clouds clearing up, it soon became ___ that the afternoon picnic could go ahead as planned.|severe|harmful|ethical
+apparent|The true scale of the ancient ruins only became ___ after archaeologists removed layers of thick jungle vines.|prolonged|disruptive|permanent
+apparent|Even though the symptoms were mild at first, the viral infection soon became ___ to the school nurse.|efficient|proactive|instant
+temporary|The city council provided ___ housing for families whose homes were damaged by the sudden flash flood.|permanent|obvious|tangible
+temporary|Because the main library is undergoing renovations, students must use a ___ study hall in the student center.|abundant|proactive|ethical
+temporary|The pain in his ankle was only ___ after the trainer applied an ice pack and a tight bandage.|prolonged|disruptive|efficient
+temporary|She used a ___ email address to sign up for the online newsletter so her main inbox would not get spam.|severe|significant|harmful
+temporary|Workers installed a ___ traffic light while the permanent electronic signal at the busy intersection was being repaired.|instant|crucial|apparent
+temporary|The museum exhibition featuring rare dinosaur fossils is only ___ and will move to another city next month.|unpredictable|permanent|relevant
+temporary|He bought a ___ phone to use while his smartphone was being repaired at the service center.|abundant|proactive|ethical
+temporary|A ___ tattoo washes off with soap and water after a few days, making it popular at summer music festivals.|permanent|obvious|tangible
+relevant|When writing an essay about renewable energy, students should make sure all their sources are strictly ___ to the topic.|obvious|temporary|tangible
+relevant|The teacher asked the student to stay on subject and only mention details that were ___ to the history assignment.|abundant|proactive|ethical
+relevant|During the interview, the candidate shared past work experiences that were directly ___ to the marketing manager position.|prolonged|disruptive|efficient
+relevant|Please check your notes to ensure the data you include in the final presentation is ___ and up to date.|severe|significant|harmful
+relevant|The witness gave testimony that was not ___ to the theft case, so the judge asked him to focus on the night of the crime.|instant|crucial|apparent
+relevant|Online research tools help students find academic articles that are ___ to their science project questions.|unpredictable|permanent|obvious
+relevant|The coach ignored comments from the crowd that were not ___ to the team's performance on the football pitch.|abundant|proactive|ethical
+relevant|Make sure the examples you use in your debate speech are ___ and support your main argument effectively.|temporary|tangible|severe
+tangible|Winning the regional debate competition gave the students a ___ reward for months of hard research and practice.|obvious|temporary|relevant
+tangible|Unlike vague promises of reform, the new community center provides ___ proof of the mayor's hard work.|abundant|proactive|ethical
+tangible|Scientists looked for ___ evidence of water on Mars by analyzing soil samples collected by the space rover.|prolonged|disruptive|efficient
+tangible|The charity campaign produced ___ results, such as clean drinking water wells built in three remote mountain villages.|severe|significant|harmful
+tangible|Good management leads to ___ improvements in employee productivity and overall workplace happiness.|unpredictable|permanent|obvious
+tangible|The museum exhibition allowed visitors to experience ___ artifacts from ancient Egypt rather than just looking at photographs.|abundant|proactive|ethical
+tangible|Volunteers could see the ___ impact of their cleanup efforts when the polluted riverbank became clean and green.|temporary|relevant|severe
+prolonged|The hikers had to survive a ___ snowstorm inside a mountain cave before the rescue team finally reached them.|obvious|temporary|relevant
+prolonged|Doctors warned that ___ exposure to loud music through headphones can cause permanent hearing damage in teenagers.|abundant|proactive|ethical
+prolonged|The astronaut spent a ___ period of training underwater to prepare for spacewalks during the upcoming mission.|disruptive|efficient|tangible
+prolonged|The courtroom trial was ___ due to endless legal arguments and the introduction of new forensic evidence.|instant|crucial|apparent
+prolonged|Plants left without water for a ___ time will eventually wither and die despite being placed in the sunlight.|unpredictable|permanent|obvious
+prolonged|Athletes need a proper recovery period after a ___ running session to prevent muscle strains and fatigue.|abundant|proactive|ethical
+prolonged|The economic crisis caused ___ unemployment across the country, forcing many families to change their spending habits.|temporary|relevant|tangible
+severe|Mountain climbers faced ___ weather conditions near the summit, including freezing winds and blinding snowstorms.|obvious|temporary|relevant
+severe|The patient was admitted to the emergency room with a ___ allergic reaction after eating peanuts at the restaurant.|abundant|proactive|ethical
+severe|The football player suffered a ___ knee injury during the match and had to undergo surgery the following week.|prolonged|disruptive|efficient
+severe|Drivers were warned to stay off the roads due to ___ thunderstorms bringing heavy rain and flash floods.|significant|harmful|tangible
+severe|The company faced ___ financial penalties after inspectors found multiple safety violations in the factory.|instant|crucial|apparent
+severe|Air pollution in the industrial zone reached ___ levels, prompting local schools to keep children indoors during recess.|unpredictable|permanent|obvious
+severe|The teacher gave a ___ warning to students who were caught cheating on the chemistry midterm examination.|abundant|proactive|ethical
+severe|Historians noted that the medieval kingdom suffered a ___ famine that wiped out half of its rural population.|temporary|relevant|tangible
+crucial|Choosing the right ingredients is ___ when baking a complex pastry that needs to rise evenly in the oven.|obvious|temporary|relevant
+crucial|Drinking enough clean water during a long summer hike is ___ to prevent heat exhaustion and dehydration.|abundant|proactive|ethical
+crucial|Good communication skills are ___ for anyone working in customer service or international project management.|prolonged|disruptive|efficient
+crucial|Checking the passport expiration date before booking an international flight is a ___ step for travelers.|instant|apparent|severe
+crucial|Teamwork is ___ if the robotics club wants to finish building their competition machine before the deadline.|unpredictable|permanent|obvious
+crucial|Proper warm-up exercises are ___ to prevent muscle pulls before running a track race.|abundant|proactive|ethical
+significant|There was a ___ delay on the subway line this morning because a train broke down near the central station.|abundant|proactive|ethical
+significant|Passing the language proficiency test was a ___ milestone for her career as a flight attendant.|unpredictable|permanent|obvious
+significant|Scientists observed a ___ change in bird migration patterns due to rising global temperatures.|abundant|proactive|ethical
+essential|Wearing a helmet while riding a bicycle is ___ to protect your head from serious injury during accidents.|obvious|temporary|relevant
+essential|Carrying a map and a compass is ___ when hiking through thick forests with no mobile phone signal.|abundant|proactive|ethical
+essential|Clean drinking water and proper sanitation are ___ human needs that every community must provide.|prolonged|disruptive|efficient
+essential|Getting enough sleep before an important examination is ___ for maintaining sharp memory and focus.|unpredictable|permanent|obvious
+essential|Vitamins and minerals found in fresh fruits and vegetables are ___ for maintaining a healthy immune system.|abundant|proactive|ethical
+disruptive|The loud construction noise outside the classroom was ___ to students trying to concentrate on their literature test.|abundant|proactive|ethical
+disruptive|Many office workers dislike open-plan seating because loud phone conversations can be very ___ to deep focus.|prolonged|efficient|tangible
+disruptive|A student's constant talking during the lecture proved ___ to the rest of the class who wanted to hear the guest speaker.|significant|harmful|severe
+disruptive|The heavy snowfall had a ___ effect on public transport, halting buses and trains across the metropolitan area.|instant|crucial|apparent
+disruptive|A barking dog outside the recording studio created a ___ background noise that ruined the singer's vocal track.|abundant|proactive|ethical
+disruptive|Protesters blocking the main street caused traffic jams that were ___ to thousands of commuters heading downtown.|temporary|relevant|severe
+abundant|During the spring bloom, wildflowers are ___ across the mountain hillsides, creating a colorful landscape for hikers.|obvious|temporary|relevant
+abundant|With plenty of sunshine during summer, solar panels can generate an ___ amount of electricity for the whole house.|proactive|ethical|crucial
+abundant|During the monsoon season, mosquitoes become ___ near ponds and stagnant water pools in the neighborhood.|prolonged|disruptive|efficient
+abundant|Coastal regions often have an ___ supply of seafood, which forms the basis of many traditional local dishes.|significant|harmful|tangible
+abundant|The library provides an ___ collection of reference books and digital journals for student research projects.|instant|crucial|apparent
+abundant|Fresh vegetables are ___ at the local farmers market during the harvest season, and prices are very reasonable.|unpredictable|permanent|obvious
+abundant|In the tropical rainforest, wildlife is ___ because the warm climate and heavy rainfall support rich ecosystems.|proactive|ethical|severe
+abundant|Thanks to the generous donations, the community food bank had ___ supplies to feed families during the holidays.|temporary|relevant|tangible
+permanent|The university offered her a ___ teaching position, allowing her to work on campus for the rest of her career.|obvious|temporary|relevant
+permanent|The company decided that remote work was not just a temporary fix but a ___ change to its daily operations.|abundant|proactive|ethical
+permanent|Archaeologists discovered ancient symbols carved into the stone wall to serve as a ___ record of their history.|prolonged|disruptive|efficient
+permanent|Getting a tattoo is a major decision because the ink creates a ___ mark on your skin that is hard to remove.|significant|harmful|tangible
+permanent|The heavy rain left a ___ stain on the wooden dining table that could not be wiped away with soap.|instant|crucial|apparent
+permanent|After winning the championship trophy, the team's victory became a ___ part of the school's sports history.|unpredictable|obvious|relevant
+permanent|Exposure to certain toxic chemicals can cause ___ damage to human eyesight and internal organs.|abundant|proactive|ethical
+efficient|To be more ___ at studying, Lisa turned off her phone notifications and worked in a quiet corner of the library.|abundant|proactive|ethical
+efficient|Logistics companies strive to create the most ___ delivery routes to save fuel, reduce costs, and speed up transport.|prolonged|disruptive|tangible
+efficient|Modern kitchen appliances are designed to be energy ___ so households can lower their monthly electricity bills.|significant|harmful|severe
+efficient|The new automated sorting system made the warehouse much more ___ at handling thousands of packages daily.|instant|crucial|apparent
+efficient|Using keyboard shortcuts makes writing computer code a much more ___ process for software developers.|unpredictable|permanent|obvious
+efficient|Public transport networks must be fast and ___ to encourage commuters to leave their private cars at home.|abundant|proactive|ethical
+efficient|A well-organized office manager creates an ___ filing system that helps everyone find important documents quickly.|temporary|relevant|severe
+harmful|Smoking tobacco is ___ to the human body because it greatly increases the risk of lung cancer and heart disease.|obvious|temporary|relevant
+harmful|Unlike healthy eating habits, consuming excessive amounts of artificial sweeteners can be ___ to long-term health.|prolonged|disruptive|efficient
+harmful|Farmers try to avoid using chemical pesticides that might prove ___ to beneficial insects like honeybees and butterflies.|significant|tangible|severe
+harmful|Ultraviolet rays from the sun can be ___ to unprotected skin, leading to sunburns and skin aging if ignored.|instant|crucial|apparent
+harmful|Throwing plastic waste into the ocean has ___ effects on marine animals that mistake debris for food.|unpredictable|permanent|obvious
+harmful|Exposure to loud industrial noise without ear protection is ___ to the delicate nerves inside the human ear.|abundant|proactive|ethical
+harmful|Certain household cleaning products contain chemicals that can be ___ if accidentally swallowed by pets or children.|temporary|relevant|severe
+proactive|Being ___ with your personal finances allows you to save money for emergencies instead of borrowing later.|obvious|temporary|relevant
+proactive|Fire departments encourage homeowners to be ___ by testing smoke detectors and clearing dry brush around houses.|abundant|ethical|crucial
+proactive|Instead of waiting for customer complaints, the tech company took a ___ approach by upgrading its software early.|prolonged|disruptive|efficient
+proactive|Good managers take a ___ stance on workplace safety by organizing monthly training sessions for all employees.|significant|harmful|tangible
+proactive|The city government was ___ in repairing potholes before the heavy winter storms arrived in the region.|unpredictable|permanent|obvious
+proactive|Taking health precautions before traveling abroad is a ___ step to avoid falling sick during vacation.|abundant|ethical|severe
+proactive|A ___ employee anticipates problems before they occur and suggests helpful solutions to the team leader.|temporary|relevant|tangible
+unpredictable|Mountain weather is notoriously ___, so hikers must always pack waterproof clothing and warm layers.|obvious|temporary|relevant
+unpredictable|The outcome of the championship match remained ___ until the final seconds of the game.|significant|harmful|tangible
+unpredictable|Dealing with an ___ toddler requires patience because their moods can change instantly without warning.|instant|crucial|apparent
+unpredictable|Rainfall in the desert region is extremely ___, sometimes resulting in long droughts followed by sudden floods.|permanent|obvious|relevant
+unpredictable|Flight schedules during the winter storm season can be quite ___ due to sudden heavy snowfall.|abundant|proactive|ethical
+unpredictable|The behavior of wild animals is often ___ even when they are observed in a controlled sanctuary environment.|temporary|relevant|severe
+ethical|A responsible corporate leader always makes ___ decisions that benefit society rather than just personal profits.|abundant|proactive|crucial
+ethical|The journalist refused to publish the private photographs because doing so would not be ___ or respectful to the family.|prolonged|disruptive|efficient
+ethical|Medical students take an oath promising to uphold high ___ standards when treating patients throughout their careers.|significant|harmful|tangible
+ethical|Companies must ensure their supply chains are ___ and do not rely on child labor in developing countries.|instant|crucial|apparent
+ethical|The committee reviewed the research proposal to confirm it followed strict ___ guidelines regarding human subjects.|unpredictable|permanent|obvious
+ethical|Fair trade certification guarantees that coffee farmers receive a fair wage and work in ___ conditions.|abundant|proactive|severe
+ethical|Shoppers are increasingly choosing brands that demonstrate ___ behavior by using recycled packaging materials.|temporary|relevant|tangible
+instant|Unlike traditional mail, email allows for ___ communication with colleagues on the other side of the planet.|obvious|temporary|relevant
+instant|Online banking allows customers to receive ___ text message notifications for every card transaction made.|abundant|proactive|ethical
+instant|Taking a digital photograph gives photographers ___ feedback on lighting and composition through the camera screen.|significant|harmful|tangible
+instant|The mobile app allowed users to get an ___ translation of foreign street signs using their phone cameras.|crucial|apparent|severe
+instant|Ordering groceries online for home delivery does not always guarantee ___ service during peak weekend hours.|unpredictable|permanent|obvious
+instant|A good bowl of hot noodle soup provides ___ comfort on a cold and rainy winter evening.|abundant|proactive|ethical
+instant|The police officer verified the driver's license details using an ___ database check linked to headquarters.|temporary|relevant|tangible
+debris|The laboratory explosion left broken glass and burnt ___ scattered across the expensive wooden floor.|priority|tendency|discretion
+debris|Heavy winds blew tree branches and rooftop ___ all over the highway during the unexpected afternoon storm.|amendment|channel|approach
+debris|Workers used heavy machinery to clear away the metal ___ after the old warehouse collapsed.|alternative|consequence|substitute
+debris|Ocean currents often push plastic waste and floating ___ onto previously pristine tropical beaches.|amendment|priority|tendency
+debris|Archaeologists carefully sifted through the ancient brick ___ to find fragments of decorated pottery.|discretion|approach|channel
+debris|After the kitchen fire was extinguished, blackened food and charcoal ___ covered the counters.|consequence|alternative|substitute
+debris|Street sweepers collected leaves, dust, and other street ___ before the morning commuters arrived.|tendency|amendment|priority
+debris|The spacecraft broke apart upon re-entry, sending burning metal ___ safely into the deep ocean.|approach|channel|discretion
+alternative|When the main highway was blocked by a landslide, drivers had to find a different ___ to reach the city.|amendment|debris|priority
+alternative|Switching to public transport is a smart ___ for people who want to reduce their daily carbon footprint.|discretion|channel|tendency
+alternative|Plant-based milk provides a healthy dairy ___ for individuals who suffer from lactose intolerance.|channel|debris|amendment
+alternative|If you cannot attend the live concert, streaming the virtual event online is a great ___ for music fans.|tendency|priority|discretion
+alternative|Many travelers look for a cheap ___ to expensive hotels by booking cozy rooms through local homestay apps.|approach|channel|amendment
+alternative|Instead of buying a brand new laptop, repairing your old machine is a sustainable ___ that saves money.|debris|tendency|priority
+channel|The television network launched a new entertainment ___ dedicated entirely to classic science fiction movies.|amendment|debris|approach
+channel|Local authorities used every available communication ___ to warn residents about the approaching flash flood.|priority|substitute|tendency
+channel|Engineers dug a deep drainage ___ to direct rainwater away from the vulnerable residential homes.|discretion|alternative|consequence
+channel|Viewers can subscribe to the cooking video ___ to learn easy recipes from professional international chefs.|debris|amendment|approach
+channel|The company opened a new digital support ___ so customers could report technical bugs faster.|tendency|priority|substitute
+channel|Scuba divers swam through a narrow underwater ___ to reach the hidden coral reef on the other side.|consequence|discretion|alternative
+channel|Scientists used a secure communication ___ to transmit confidential data between the research stations.|alternative|approach|debris
+channel|The radio station switched to a different frequency ___ to improve signal clarity for rural listeners.|amendment|tendency|priority
+consequence|Cutting down ancient rainforests carries the dangerous ___ of destroying rare animal and plant habitats.|approach|channel|discretion
+consequence|Failing to water indoor houseplants for weeks will have the predictable ___ of leaving them completely withered.|amendment|substitute|alternative
+consequence|The sudden factory closure had a severe economic ___ on all the small local businesses nearby.|channel|approach|amendment
+consequence|Breaking the school rules on academic honesty often brings a heavy disciplinary ___ for students.|substitute|discretion|alternative
+consequence|Ignoring regular car maintenance checks can result in the costly ___ of a sudden engine breakdown.|debris|tendency|priority
+consequence|Air pollution in large metropolitan cities is a serious ___ of rapid industrialization and heavy traffic.|approach|channel|amendment
+consequence|Not wearing sunscreen during a long summer hike has the painful ___ of severe sunburn.|priority|substitute|discretion
+approach|When solving complex math problems, breaking the question into smaller steps is often the most effective ___ for students.|amendment|debris|channel
+approach|During the job interview, the manager asked the candidate to describe her practical ___ to resolving team conflicts.|tendency|priority|discretion
+approach|Wildlife photographers must use a quiet ___ when trying to capture images of shy animals in the forest.|channel|amendment|debris
+approach|Doctors adopted a holistic medical ___ to treat patients by combining traditional medicine with healthy lifestyle changes.|discretion|priority|tendency
+approach|Finding a creative ___ to reducing plastic waste requires cooperation between local governments and business owners.|alternative|substitute|consequence
+approach|The teacher praised the student for taking a unique creative ___ in her final art project.|debris|channel|amendment
+approach|Engineers tested a new structural ___ to ensure the skyscraper could withstand powerful earthquakes.|priority|tendency|discretion
+substitute|If a recipe calls for fresh buttermilk, plain milk mixed with lemon juice makes a reliable ___ in cooking.|amendment|debris|channel
+substitute|The school cafeteria used natural honey as a healthy ___ for refined white sugar in all baked desserts.|priority|tendency|discretion
+substitute|Soy milk serves as an excellent dairy ___ for people who want to avoid animal products in their daily diet.|channel|amendment|debris
+substitute|The carpenter found a durable wooden ___ that matched the texture and color of the damaged table leg.|discretion|priority|tendency
+substitute|Online translation tools are helpful, but they should never be used as a complete ___ for learning a real language.|debris|channel|amendment
+substitute|The coach put a fresh player in as a tactical ___ during the final minutes of the football match.|tendency|priority|discretion
+priority|For the festival organizers, crowd safety was the highest ___ during the crowded evening rock concert in the park.|amendment|debris|channel
+priority|Protecting student data privacy is the university's absolute ___ when developing new online learning applications.|tendency|discretion|approach
+priority|The travel agency made customer satisfaction its top ___ after several clients complained about delayed flights.|substitute|alternative|consequence
+priority|Finishing the urgent client report should be your main ___ before you start working on tomorrow's tasks.|channel|amendment|debris
+priority|During a medical emergency, treating injured patients quickly is always the hospital staff's number one ___ on duty.|alternative|substitute|consequence
+priority|Investing in public education should be a national ___ for any government aiming to build a stronger economy.|debris|channel|amendment
+priority|Checking passport validity should be your first ___ before booking an international vacation trip online.|approach|tendency|discretion
+perspective|The travel documentary offered a fascinating cultural ___ on daily life in remote mountain villages.|substitute|alternative|consequence
+perspective|Reading books written by international authors gives students a broader global ___ on modern social issues.|channel|amendment|debris
+perspective|Changing your personal ___ on failure can help you see mistakes as valuable learning experiences rather than setbacks.|priority|tendency|discretion
+perspective|The financial analyst explained market trends from the unique ___ of a small business owner.|alternative|substitute|consequence
+perspective|Historical fiction allows readers to experience past events from the emotional ___ of ordinary citizens.|approach|tendency|discretion
+tendency|He has an annoying ___ to interrupt people when they are trying to explain their ideas in meetings.|amendment|debris|channel
+tendency|There is a growing ___ among young consumers to purchase secondhand clothing to support environmental sustainability.|channel|amendment|debris
+tendency|The sudden weather changes show a clear ___ toward unseasonal rainfall during the dry winter months.|alternative|substitute|consequence
+tendency|People living in busy cities often develop a ___ to walk much faster than those living in rural villages.|debris|channel|amendment
+phenomenon|Bioluminescence in deep-sea jellyfish is a fascinating biological ___ that helps marine creatures attract food.|amendment|debris|channel
+phenomenon|Scientists study the glowing sea wave ___ that lights up the tropical coastline during warm summer nights.|tendency|discretion|approach
+phenomenon|Monsoon rains are a predictable seasonal ___ that farmers in Southeast Asia rely on to water their rice fields.|substitute|alternative|consequence
+phenomenon|The rapid growth of social media influencers is a modern cultural ___ that affects how brands advertise products.|channel|amendment|debris
+phenomenon|Northern lights are a breathtaking natural ___ caused by solar particles colliding with the Earth's upper atmosphere.|priority|tendency|discretion
+phenomenon|Economic inflation is a complex financial ___ that worries central bankers and everyday consumers alike.|alternative|substitute|consequence
+phenomenon|Laughter is a contagious social ___ that naturally spreads quickly among people sitting together in a room.|debris|channel|amendment
+phenomenon|Total solar eclipses are a rare astronomical ___ that draws millions of stargazers into the path of totality.|approach|tendency|discretion
+amendment|Although the original rental agreement was signed last year, a recent ___ changed the pet policy conditions.|tendency|discretion|approach
+amendment|Lawmakers introduced an important ___ to the railway safety act to protect passengers traveling during storms.|substitute|alternative|consequence
+amendment|Making an official ___ to your passport application requires submitting a new form along with updated photos.|priority|tendency|discretion
+amendment|The architect submitted a minor blueprint ___ to the city council before construction on the new library could begin.|approach|tendency|discretion
+discretion|Tourists are advised to use personal ___ when exploring unfamiliar neighborhoods late at night alone.|amendment|debris|channel
+discretion|Although company policy provides general guidelines, supervisors have some ___ when handling unusual workplace situations.|substitute|alternative|consequence
+discretion|The museum director used professional ___ to decide which rare historical artifacts should be displayed first.|channel|amendment|debris
+discretion|Parents must use their own parental ___ when allowing young children to watch violent movies online.|alternative|substitute|consequence
+discretion|Teachers are given academic ___ to choose supplementary reading materials that fit their students' interests.|debris|channel|amendment
+ultimately|The harsh winter storms caused heavy losses for local farmers, but the soil was ___ enriched by the decomposing organic matter.|however|meanwhile|similarly
+ultimately|After discussing the family vacation plans for several hours, they ___ decided to rent a cabin near the mountains.|otherwise|besides|however
+ultimately|The small independent bookstore tried to stay open for three years, but ___ it had to close due to high rent costs.|moreover|meanwhile|otherwise
+ultimately|The new coffee shop struggled with low foot traffic at first, but ___ it became the most popular hangout spot in the neighborhood.|however|besides|meanwhile
+ultimately|The acoustic band played three encores, and ___ the crowd left the venue smiling and humming the final tune.|otherwise|similarly|moreover
+ultimately|We spent months trying to repair the old tractor engine, but ___ we had to buy a brand new one for the farm.|however|meanwhile|otherwise
+ultimately|The regional government debated the new zoning laws for months before they ___ passed the environmental protection bill.|moreover|similarly|however
+ultimately|Even though the drought damaged many crops during the spring, the harvest was ___ saved by the heavy autumn rains.|otherwise|meanwhile|besides
+gradually|The family farm shifted from traditional planting methods to modern organic techniques, and yields improved ___ over the decade.|however|besides|therefore
+gradually|As the forest canopy grew denser over the years, sunlight filtered through the leaves ___ and nourished the smaller plants below.|moreover|otherwise|meanwhile
+gradually|During the dinner party, the noisy background music faded into the distance as people connected and shared personal stories ___ over dessert.|however|similarly|besides
+gradually|The small bakery built up a loyal group of regular customers by improving its sourdough recipe ___ with feedback from neighbors.|otherwise|moreover|meanwhile
+gradually|The chill in the evening air increased ___ as the sun set behind the mountains, making everyone gather closer to the bonfire.|therefore|however|besides
+gradually|Learning how to play the acoustic guitar can be frustrating at first, but your finger strength will improve ___ with daily practice.|meanwhile|otherwise|moreover
+gradually|The small town transformed into a bustling tourist destination ___ as word spread about its beautiful hiking trails and local honey.|however|similarly|besides
+gradually|The stray dog gained the shy child's trust ___ by sitting quietly nearby every afternoon and offering gentle tail wags.|otherwise|moreover|meanwhile
+eventually|The ancient forest survived many harsh winters, but ___ it suffered severe damage from the recent expansion of the nearby highway.|however|otherwise|moreover
+eventually|After searching through every room in the farmhouse for the missing car keys, she ___ found them hidden underneath the sofa cushions.|meanwhile|besides|similarly
+eventually|The young singer practiced her vocals every single night in her bedroom, hoping that ___ she would get a record deal.|otherwise|moreover|however
+eventually|The family business struggled through several bad economic years, but ___ it became one of the most trusted suppliers in the region.|meanwhile|similarly|besides
+eventually|Although the soil was very dry after months without rain, the withered plants ___ sprouted new green leaves after the monsoon arrived.|however|otherwise|moreover
+eventually|The two friends argued about which album was better, but ___ they agreed to disagree and put on a classic jazz record.|meanwhile|besides|similarly
+eventually|The greenhouse plants grew slowly during the chilly spring, but ___ they blossomed into colorful flowers under the warm summer sun.|otherwise|moreover|however
+eventually|He tried to fix the leaky kitchen sink by himself, but ___ he had to call a professional plumber to stop the water damage.|meanwhile|similarly|besides
+contribute|Musicians often write lyrics that ___ to social movements, reflecting the feelings of an entire generation.|advertise|assess|establish
+contribute|A successful band must ensure that all members ___ equally to the songwriting process.|prevent|require|obtain
+contribute|Solo artists sometimes hire session players who ___ greatly to the instrumental depth of a track.|reveal|decline|overcome
+contribute|Music critics discussed how streaming platforms ___ to the sudden revival of vinyl records.|establish|obtain|assess
+contribute|Live music venues in the city center ___ significantly to the local nightlife economy.|deserve|involve|optimize
+contribute|Fans hoping to ___ to the charity concert can purchase tickets online starting this Friday.|acknowledge|prevent|require
+contribute|Songwriters often allow personal heartbreak to ___ to the emotional depth of their sad ballads.|overcome|decline|reveal
+contribute|Orchestra conductors rely on every section to ___ to the overall harmony of the symphony.|optimize|involve|deserve
+require|Learning to play the classical guitar will ___ consistent daily practice and a lot of patience.|decline|assess|reveal
+involve|Attending a live music concert can ___ standing in long lines and dealing with dense crowds.|decline|assess|obtain
+assess|Music teachers need to ___ each student's progress during weekly piano lessons to guide their practice.|decline|obtain|reveal
+attempt|The ambitious rock band made a bold ___ to play a concert in three different countries within twenty-four hours.|decline|reveal|obtain
+obtain|Aspiring musicians must ___ a valid performance license before busking in the city's central subway stations.|decline|reveal|attempt
+acknowledge|Music award winners took a moment to ___ the hard work of their background singers and sound engineers.|decline|reveal|attempt
+optimize|Sound engineers working in the new studio need to ___ acoustic insulation to prevent echoing during recording.|decline|reveal|attempt
+prevent|Soundproofing materials installed in the rehearsal room help ___ loud guitar noises from disturbing nearby neighbors.|decline|reveal|attempt
+overcome|The young jazz pianist had to ___ severe stage fright by practicing in front of small crowds first.|decline|reveal|attempt
+deserve|Musicians who spend years mastering difficult instruments definitely ___ high praise and successful concert tours.|decline|reveal|attempt
+reveal|When making vegetable soup, a pinch of salt can ___ the natural sweetness of the carrots and onions.|decline|assess|attempt
+reveal|Astronomers hope the new space telescope will ___ the mysteries of distant planetary systems.|require|obtain|involve
+reveal|A secret government document leaked online managed to ___ hidden financial transactions of several officials.|acknowledge|optimize|decline
+reveal|Good mystery novels slowly ___ clues chapter by chapter until the final twist at the end.|assess|attempt|obtain
+reveal|A thorough medical examination will ___ whether the rescue dog has any hidden joint problems.|require|involve|optimize
+reveal|Excavation work at the historic site might ___ ancient ruins buried deep beneath the modern city streets.|decline|acknowledge|attempt
+reveal|Weather satellites orbiting high above the atmosphere ___ changing storm patterns across the continent.|optimize|require|acknowledge
+decline|Temperatures in the mountain region usually ___ rapidly as soon as the sun goes down behind the peaks.|reveal|require|involve
+decline|Membership in the school chess club began to ___ after the president graduated last semester.|assess|attempt|obtain
+decline|Sales of traditional paper maps continue to ___ because most drivers rely on smartphones now.|acknowledge|optimize|reveal
+decline|Water levels in the local reservoir will ___ during months of unusually low rainfall and high heat.|require|involve|assess
+decline|Support for the outdoor music festival started to ___ when dark storm clouds gathered overhead.|attempt|obtain|acknowledge
+decline|Attendance at the campus poetry reading seemed to ___ because students were busy studying for finals.|optimize|reveal|require
+decline|The population of stray cats in the neighborhood might ___ if local volunteers organize a spay program.|involve|assess|attempt
+decline|Values of vintage comic books can fluctuate wildly and sometimes ___ if market demand suddenly shifts.|obtain|acknowledge|optimize
+require|Joining the university debate team will ___ students to attend weekly practice sessions and public speaking workshops.|reveal|decline|assess
+require|Passing the advanced cooking certification test will ___ candidates to prepare three complex French sauces.|decline|assess|attempt
+require|Submitting an application for the international study program does ___ students to provide proof of language proficiency.|obtain|acknowledge|optimize
+require|Modern graphic design software can ___ a powerful computer with a dedicated graphics card to run smoothly.|acknowledge|optimize|reveal
+involve|A career in veterinary medicine can ___ treating sick animals, performing surgery, and advising pet owners.|attempt|obtain|acknowledge
+involve|Planning a school science exhibition will ___ coordinating schedules, booking rooms, and gathering equipment.|optimize|reveal|decline
+involve|Setting up a homemade weather station can ___ installing rain gauges, thermometers, and wind sensors outdoors.|obtain|acknowledge|optimize
+involve|Cooking a traditional holiday feast for the family can ___ roasting a turkey, baking pies, and making gravy.|assess|attempt|obtain
+involve|Training a rescue dog for tracking missions will ___ teaching obedience commands and scent recognition exercises.|acknowledge|optimize|reveal
+assess|The campus safety committee plans to ___ the lighting around the dormitories to prevent accidents at night.|decline|require|involve
+assess|Meteorologists use radar technology to ___ the severity of incoming thunderstorms heading toward the city.|attempt|obtain|acknowledge
+assess|Teachers at the cooking school will ___ each student's knife skills during the final practical examination.|optimize|reveal|decline
+assess|Before adopting a stray dog from the shelter, staff members will ___ the owner's living space for safety.|attempt|obtain|acknowledge
+assess|The school counselor met with transfer students to ___ their academic background and course placement needs.|decline|require|involve
+assess|Space agency officials had to ___ the risks of solar radiation before launching the crewed capsule.|involve|attempt|obtain
+attempt|The ambitious young chef will ___ to reinvent classic lasagna by replacing pasta with thin zucchini slices.|reveal|decline|require
+attempt|During the severe storm, rescue teams made a daring ___ to reach the hikers stranded on the mountain ridge.|involve|assess|obtain
+attempt|Space scientists launched a new rocket in their latest ___ to place a communications satellite into orbit.|acknowledge|optimize|reveal
+attempt|The cooking club president made a funny ___ at baking a three-tier wedding cake without a proper mixer.|decline|require|involve
+attempt|Students in the university laboratory will ___ to synthesize a new chemical compound during today's class.|acknowledge|optimize|reveal
+attempt|Meteorologists recorded an early ___ at forecasting the hurricane's exact landfall using advanced supercomputers.|require|involve|decline
+attempt|The enthusiastic baker planned an ambitious ___ to decorate gingerbread houses representing famous campus buildings.|assess|obtain|acknowledge
+obtain|Historians visit university archives to ___ rare manuscripts written centuries ago by famous explorers.|reveal|decline|require
+obtain|Students in the agricultural club hope to ___ fresh organic vegetables from the campus greenhouse.|involve|assess|attempt
+obtain|Space researchers need specialized permits to ___ rock samples collected from meteorite impact sites.|acknowledge|optimize|reveal
+obtain|Bakers must source high-quality vanilla beans from specialized suppliers to ___ the best flavor in pastries.|decline|require|involve
+obtain|Applicants for the competitive culinary scholarship must ___ three letters of recommendation from professional chefs.|optimize|reveal|decline
+obtain|Meteorology students can ___ live weather radar data through the university's dedicated satellite receiver station.|decline|require|involve
+obtain|Participants in the school science fair worked hard to ___ all the necessary equipment for their project.|involve|assess|attempt
+acknowledge|Members of the cooking club were quick to ___ the burnt crust on their first attempt at baking bread.|involve|assess|attempt
+acknowledge|Students studying animal behavior must ___ that dogs communicate largely through body language and vocalizations.|decline|require|involve
+acknowledge|The local government official refused to ___ the severity of the drought affecting farmers in the region.|assess|attempt|obtain
+acknowledge|Professors at the university seminar encouraged students to ___ different viewpoints on modern space exploration.|optimize|reveal|decline
+acknowledge|Pet owners should ___ the importance of regular veterinary checkups for keeping their animals healthy.|decline|require|involve
+optimize|Chefs in commercial kitchens use specially designed software to ___ ingredient orders and minimize food waste.|reveal|decline|require
+optimize|Engineers working on the Mars rover project needed to ___ solar panel angles to capture maximum sunlight.|involve|assess|attempt
+optimize|Baking enthusiasts shared tips online on how to ___ oven temperatures for baking sourdough bread at high altitudes.|decline|require|involve
+optimize|Animal shelter managers rearranged kennel layouts to ___ space and reduce stress among rescued dogs.|assess|attempt|obtain
+optimize|Students in the robotics club programmed their autonomous vehicle to ___ its battery usage during the race.|decline|require|involve
+optimize|The school cafeteria staff restructured serving lines to ___ lunchtime queues and feed students faster.|involve|assess|attempt
+financial|After losing her main source of income, she struggled to manage her daily ___ obligations such as rent and utility bills.|accessible|temporary|instant
+financial|The local government announced a new rescue package to ease the ___ burden on small business owners during the pandemic.|abundant|permanent|accessible
+financial|During the meeting with the bank manager, they discussed several viable ___ strategies to help fund the upcoming community project.|sensible|efficient|temporary
+financial|Gamers often spend a lot of real money on virtual items in online shopping platforms, which can sometimes lead to serious ___ problems.|filthy|bored|narrow-minded
+financial|Heavy rainfall and severe flooding caused massive property damage, resulting in immense ___ losses for farmers across the region.|permanent|accessible|instant
+financial|According to the evening news report, the company suffered a major ___ collapse following the sudden resignation of its chief executive officer.|efficient|sensible|temporary
+financial|Many amateur athletes struggle to compete at the international level without consistent ___ support from corporate sponsors or sports associations.|temporary|abundant|accessible
+financial|While touring the science museum, students viewed ancient coins and learned about the ___ systems used by merchants in ancient civilizations.|instant|filthy|accessible
+allowance|In the workplace email about intern compensation, the manager stated that lunch and travel ___ would be provided daily.|profit|supplier|loan
+allowance|During the public transport committee meeting, the director proposed a monthly travel ___ for low-income commuters.|revenue|income|salary
+allowance|In our everyday conversation about household budgeting, my sister mentioned that her weekly ___ barely covers her train fare.|savings|capital|loan
+allowance|While reviewing the school grant policy, the principal explained that students from rural areas receive a special book ___ every semester.|profit|revenue|supplier
+allowance|In the history essay about colonial administration, the author described how military officers received a generous housing ___.|income|salary|capital
+allowance|During the job interview, the human resources director clarified that the company does not offer a separate parking ___ for employees.|loan|savings|profit
+allowance|In the news report on government spending, journalists noted that parliament members voted to increase their own annual travel ___ by ten percent.|revenue|supplier|income
+profit|During the museum visit, the guide explained how the gift shop generates a steady ___ to help fund artifact restoration.|allowance|supplier|loan
+profit|While playing a restaurant management simulation game, I realized that lowering ingredient costs is the fastest way to increase each dish's ___ margin.|savings|capital|loan
+profit|The news report on the tech sector highlighted how one innovative app achieved a massive ___ within six months of its public launch.|income|salary|capital
+profit|In our everyday conversation about local businesses, we wondered how the small bakery managed to turn such a high ___ during a slow economic month.|revenue|supplier|income
+profit|While studying the corporate annual report, the business student analyzed why the fashion retailer reported a decline in operating ___ despite higher sales volume.|salary|capital|loan
+supplier|In the workplace email to the purchasing department, the operations director asked for a list of our top three office furniture ___ options.|allowance|profit|loan
+supplier|During the job interview, the logistics manager explained how building strong relationships with our main raw material ___ prevents production delays.|revenue|income|salary
+supplier|While playing an empire-building video game, my main priority is securing a reliable grain ___ before winter arrives in the simulation.|savings|capital|loan
+supplier|In our everyday conversation about shopping locally, my friend recommended a grocery ___ that buys directly from organic farmers in Chiang Mai.|loan|savings|profit
+supplier|In the corporate finance lecture, the professor showed how choosing the cheapest manufacturing ___ can sometimes lead to poor product quality.|salary|capital|loan
+revenue|In the workplace email about the upcoming fiscal year, the finance team projected a twenty percent increase in digital advertising ___ from our mobile app.|allowance|profit|loan
+revenue|While playing a city-building simulation game, I realized that upgrading the central train station is essential to boosting passenger ticket ___.|salary|capital|loan
+revenue|While visiting the national museum exhibition on maritime history, we learned how ancient port cities collected tax ___ from visiting merchant ships.|loan|savings|profit
+income|During the job interview, the applicant asked if the position's annual ___ includes performance-based bonuses or fixed monthly payments.|allowance|profit|loan
+income|In our everyday conversation about freelance writing, my friend mentioned that her unpredictable monthly ___ makes budgeting for rent a constant challenge.|capital|savings|loan
+income|In the corporate finance seminar, the professor explained the difference between passive investment returns and active earned ___ from a primary job.|salary|capital|loan
+loan|During the job interview for the bank teller position, the manager asked if I knew the difference between a personal mortgage ___ and a commercial credit line.|revenue|income|salary
+competitor|In the workplace email about our new software launch, the marketing head warned the team to monitor what our main industry ___ is charging for similar tools.|allowance|profit|loan
+competitor|During the job interview, the hiring manager asked how I handled a situation where a major business ___ undercut our pricing strategy.|revenue|income|salary
+competitor|While playing an online business strategy game, I had to lower my prices to steal market share from my fiercest virtual ___ downtown.|savings|capital|loan
+competitor|In the news report on the telecommunications market, journalists analyzed how the merger of two telecom giants created a fearsome new ___ for smaller mobile carriers.|profit|revenue|supplier
+competitor|During our public transport advocacy meeting, bus operators complained about unfair competition from unregulated ride-hailing apps acting as a commercial ___ in the city center.|income|salary|capital
+competitor|In our everyday conversation about local coffee shops, my friend pointed out that our favorite cafe introduced morning pastry combos to fend off a new downtown ___ opening next door.|loan|savings|profit
+competitor|While touring the design history museum, we saw how rival automobile manufacturers copied each other's dashboard layouts to stay ahead of every market ___ in the 1950s.|revenue|supplier|income
+competitor|In the corporate strategy seminar, the lecturer stressed that understanding your primary ___ strengths and weaknesses is essential before launching a new product line.|salary|capital|loan
+salary|In the news report on public sector strikes, reporters explained that teachers and nurses are demanding a higher monthly ___ to cope with soaring inflation.|profit|revenue|supplier
+salary|In our everyday conversation about career choices, my older sister advised me to look for companies that offer stability rather than just a high starting ___ right out of university.|loan|savings|profit
+savings|In the workplace email about retirement planning, human resources encouraged staff to set aside a portion of each paycheck into their long-term ___ accounts.|allowance|profit|loan
+savings|During the job interview, the candidate mentioned that she spent a year living abroad funded entirely by her personal travel ___ built up through part-time tutoring.|revenue|income|salary
+savings|In the news report on personal finance, financial advisors warned that keeping all your emergency ___ in a low-interest checking account will cause you to lose money to inflation.|profit|revenue|supplier
+savings|While exploring the banking history exhibit at the museum, I saw vintage piggy banks used by children in the 19th century to build their very first coin ___.|revenue|supplier|income
+capital|In the workplace email about expansion plans, the chief financial officer stated that we need venture ___ to fund our new overseas research and development offices.|allowance|profit|loan
+capital|During the job interview for the startup position, the founder asked if I understood how early-stage seed ___ helps a tech company hire software engineers.|revenue|income|salary
+capital|In the news report on tech entrepreneurship, journalists highlighted how young founders in Bangkok are attracting foreign venture ___ to scale their delivery apps.|profit|revenue|supplier
+capital|In our everyday conversation about opening a cafe, my partner calculated that we need at least one million baht in starting ___ to cover equipment and lease deposits.|loan|savings|profit
+capital|While visiting the economic history museum, we learned how maritime merchant fleets raised trade ___ through early joint-stock companies in the 17th century.|revenue|supplier|income
+deflation|In the workplace email to the pricing committee, the sales director warned that ongoing market ___ might force us to cut our product prices next quarter.|allowance|profit|loan
+deflation|During the job interview for the economic analyst role, the hiring manager asked how monetary policy can be used to combat severe price ___ in retail markets.|revenue|income|salary
+deflation|While playing an economic simulation strategy game, my nation suffered from prolonged price ___ which caused consumers to stop spending and factories to shut down.|savings|capital|loan
+deflation|In the news report on global markets, financial journalists explained how technological advancements and lower manufacturing costs can sometimes trigger widespread market ___ over time.|profit|revenue|supplier
+deflation|During our public transport fare policy meeting, transit economists noted that general ticket price ___ is rare during periods of rising fuel and labor costs.|income|salary|capital
+deflation|In our everyday conversation about buying electronics, my uncle advised me to wait a few months because retail price ___ usually happens to older smartphone models.|loan|savings|profit
+deflation|While touring the twentieth-century history museum, we read about how the Great Depression caused catastrophic wage cuts and destructive market ___ across global economies.|revenue|supplier|income
+deflation|In the macroeconomic lecture, the professor illustrated how asset price ___ increases the real burden of debt for borrowers whose incomes are shrinking.|salary|capital|loan
+liability|In the workplace email regarding office safety, the legal department reminded all managers that the company bears full legal ___ for any accidents on the premises.|allowance|profit|loan
+liability|During the job interview, the risk management director asked if I had experience reviewing contract clauses that limit corporate ___ for software bugs.|revenue|income|salary
+liability|While playing a corporate law simulation game, I carefully checked every supplier agreement to ensure our startup did not assume any hidden financial ___.|savings|capital|loan
+liability|During our public transport safety committee meeting, lawyers debated whether the city transit authority holds legal ___ for commuter injuries caused by sudden train stops.|income|salary|capital
+liability|In our everyday conversation about starting an online store, my legal-minded friend warned me that sole proprietorships expose personal assets to business debt ___ claims.|loan|savings|profit
+liability|While exploring the historical museum exhibit on maritime trade, we read insurance documents detailing shipowner ___ in cases of cargo loss during pirate attacks.|revenue|supplier|income
+liability|In the corporate governance seminar, the professor explained that establishing a limited company protects shareholders from personal financial ___ beyond their invested shares.|salary|capital|loan
+loss|In the workplace email about quarterly financials, the accountant reported a net operating ___ due to unexpectedly high shipping and raw material costs.|allowance|profit|loan
+loss|During the job interview, the hiring manager asked how I would handle a sudden inventory ___ caused by warehouse theft or damaged goods.|revenue|income|salary
+loss|While playing a retail management simulation game, my clothing boutique suffered a heavy financial ___ after ordering winter coats that customers refused to buy.|savings|capital|loan
+loss|In the news report on the airline industry, journalists revealed that international carriers suffered a staggering revenue ___ following the sudden closure of airspace.|profit|revenue|supplier
+loss|During our public transport budget review, transit accountants calculated the financial ___ incurred when antiquated buses broke down and required costly emergency repairs.|income|salary|capital
+loss|In our everyday conversation about the stock market, my cousin explained why selling shares during a market dip guarantees a permanent financial ___ rather than a temporary paper drop.|loan|savings|profit
+loss|While touring the business history museum, we saw exhibits about how the 1929 stock market crash led to the sudden financial ___ of thousands of independent investors.|revenue|supplier|income
+loss|In the corporate finance lecture, the professor emphasized that every risky venture capital project carries the potential for total capital ___ if the startup fails.|salary|capital|loan
+investment|In the workplace email regarding the new software upgrade, the IT director described the purchase as a crucial long-term ___ in company efficiency.|allowance|profit|loan
+investment|During the job interview for the financial planner role, the candidate was asked to recommend a low-risk retirement ___ portfolio for young professionals.|revenue|income|salary
+investment|While playing a virtual city-building game, I realized that building an underground subway system is the best infrastructure ___ to reduce city traffic congestion.|savings|capital|loan
+investment|In the news report on renewable energy, journalists highlighted how foreign venture ___ in Thai solar farms has surged over the past three years.|profit|revenue|supplier
+investment|During our public transport expansion meeting, the city council debated whether purchasing electric buses is a wise environmental ___ for our municipal budget.|income|salary|capital
+investment|In our everyday conversation about buying real estate, my father always says that purchasing a well-located condominium is the safest property ___ you can make.|loan|savings|profit
+investment|While visiting the museum exhibition on industrial history, we learned how 19th-century railway magnates funded their expansion through massive overseas ___.|revenue|supplier|income
+investment|In the corporate finance seminar, the professor explained that evaluating potential business projects requires calculating the expected return on ___ before committing funds.|salary|capital|loan
+retail|In the workplace email to the sales team, the general manager outlined our new strategy for expanding into major urban ___ store locations.|allowance|profit|loan
+retail|During the job interview, the applicant explained her previous experience managing inventory displays for a multinational ___ fashion chain.|revenue|income|salary
+retail|While playing a shopping mall management simulation game, I had to balance grocery and clothing ___ spaces to maximize daily customer traffic.|savings|capital|loan
+retail|In the news report on consumer shopping habits, journalists noted that high street ___ stores are struggling to compete with cheaper online delivery platforms.|profit|revenue|supplier
+retail|During our public transport accessibility meeting, transit planners suggested locating ticket kiosks inside busy suburban ___ shopping complexes for commuter convenience.|income|salary|capital
+retail|In our everyday conversation about buying clothes, my sister mentioned that she prefers boutique ___ shopping over buying items from large department stores.|loan|savings|profit
+retail|While touring the economic history museum, we examined old photographs of 19th-century downtown shopping districts where traditional ___ merchants sold goods directly to townsfolk.|revenue|supplier|income
+retail|In the marketing lecture, the professor explained why pricing strategies differ significantly between business-to-business suppliers and consumer-facing ___ brands.|salary|capital|loan
+wholesale|In the workplace email to the inventory manager, the director requested a price comparison between our current supplier and a new electronic ___ distributor.|allowance|profit|loan
+wholesale|During the job interview for the supply chain coordinator role, I was asked if I had managed large-scale ___ shipments for international trade.|revenue|income|salary
+wholesale|While playing a business tycoon simulation game, my primary income came from buying raw materials at cheap ___ prices and reselling them to smaller shops.|savings|capital|loan
+wholesale|In the news report on rising food costs, reporters explained how restaurant owners are bypassing local middlemen to buy fresh ingredients at direct ___ markets.|profit|revenue|supplier
+wholesale|During our public transport agency meeting, officials discussed purchasing spare bus parts through a government ___ contract to secure bulk discounts.|income|salary|capital
+wholesale|In our everyday conversation about buying party snacks, my cousin suggested visiting a massive ___ warehouse club where we can purchase drinks in bulk for less.|loan|savings|profit
+wholesale|While visiting the commercial history museum, we saw exhibits detailing how 20th-century merchants distributed goods from central shipping hubs to provincial ___ markets.|revenue|supplier|income
+wholesale|In the economics lecture, the professor explained that buying goods at ___ rates allows independent shop owners to make a healthy profit margin when selling to consumers.|salary|capital|loan
+economy|In the workplace email about travel budgets, the finance manager reminded everyone that company policy requires booking the most affordable ___ class flights for business trips.|allowance|profit|loan
+economy|During the job interview, the candidate was asked how global inflation trends might impact the stability of Thailand's national ___ over the next year.|revenue|income|salary
+economy|While playing a macroeconomics simulation game, my main goal was to manage interest rates carefully to prevent my virtual ___ from collapsing into high inflation.|savings|capital|loan
+economy|In the news report on international trade, analysts warned that supply chain disruptions could destabilize the recovering global ___ and slow down growth.|profit|revenue|supplier
+economy|During our public transport committee hearing, urban planners discussed how expanding the skytrain network stimulates the local ___ by connecting suburban workers to downtown jobs.|income|salary|capital
+economy|In our everyday conversation about rising fuel prices, my uncle explained how higher transportation costs ripple through the entire national ___ to make everyday groceries more expensive.|loan|savings|profit
+economy|While touring the national history museum, we read a fascinating exhibit on how agricultural reforms transformed the country's rural ___ during the mid-20th century.|revenue|supplier|income
+economy|In the university economics lecture, the professor emphasized that tourism plays a vital role in supporting millions of hospitality jobs across our national ___ every year.|salary|capital|loan
+recession|In the workplace email regarding budget cuts, the CEO warned that we must reduce discretionary spending to prepare for an upcoming economic ___.|allowance|profit|loan
+recession|During the job interview for the financial analyst position, the hiring manager asked how companies typically adjust their hiring strategies during a severe market ___.|revenue|income|salary
+recession|While playing a business strategy simulation game, my company faced bankruptcy when a sudden financial ___ wiped out consumer demand for luxury goods.|savings|capital|loan
+recession|In the news report on the housing market, financial journalists predicted that rising interest rates could push the property sector into a deep ___ by next year.|profit|revenue|supplier
+recession|During our public transport funding meeting, city officials noted that municipal ticket sales typically drop during an economic ___ because fewer people commute for leisure.|income|salary|capital
+recession|In our everyday conversation about job security, my older brother advised me to choose a stable industry that is less likely to suffer massive layoffs during a ___ .|loan|savings|profit
+recession|While exploring the twentieth-century history museum, we learned how the 1930s global ___ forced governments to implement massive public works programs to create jobs.|revenue|supplier|income
+startup|In the workplace email about office culture, the human resources director explained that working at a fast-paced ___ requires flexibility and wearing many different hats.|allowance|profit|loan
+startup|During the job interview, the founder of an AI-driven logistics firm asked if I was comfortable working long hours in a high-growth ___ environment.|revenue|income|salary
+startup|While playing a tech entrepreneurship simulation game, my main challenge was securing early seed funding to keep my software ___ alive for another six months.|savings|capital|loan
+startup|In the news report on the tech sector, journalists highlighted how young software engineers in Bangkok are leaving traditional corporate jobs to launch their own mobile app ___ projects.|profit|revenue|supplier
+startup|During our public transport innovation meeting, officials invited a local tech ___ to pitch their new ride-sharing algorithm designed to reduce rush hour congestion.|income|salary|capital
+startup|In our everyday conversation about career paths, my friend mentioned that she prefers the creative freedom of a small tech ___ over the rigid bureaucracy of a multinational corporation.|loan|savings|profit
+startup|While visiting the university innovation museum, we saw prototypes developed by student entrepreneurs who turned their class project into a successful tech ___.|revenue|supplier|income
+startup|In the business management lecture, the professor explained that unlike established corporations with decades of history, a typical ___ focuses on rapid scaling and innovative business models.|salary|capital|loan
+productivity|In the workplace email about office wellness, human resources noted that providing ergonomic chairs and better lighting significantly boosts daily employee ___.|allowance|profit|loan
+productivity|During the job interview, the operations manager asked how I would measure and improve line worker ___ in a manufacturing plant.|revenue|income|salary
+productivity|While playing a factory management simulation game, my primary goal was upgrading assembly line machinery to maximize worker output and factory ___.|savings|capital|loan
+productivity|In the news report on remote work trends, journalists discussed how flexible working hours have helped many corporate employees increase their overall daily ___ levels.|profit|revenue|supplier
+productivity|During our public transport infrastructure debate, transit planners argued that adding dedicated bus lanes improves commuter travel times and boosts urban workforce ___ overall.|income|salary|capital
+productivity|In our everyday conversation about study habits, my classmate explained that listening to instrumental music helps her maintain high concentration and academic ___ while preparing for exams.|loan|savings|profit
+productivity|While touring the industrial history museum, we learned how the introduction of assembly line technology in the 1920s revolutionized manufacturing ___ across the globe.|revenue|supplier|income
+productivity|In the business management seminar, the professor emphasized that employee burnout and fatigue are the primary causes of declining workplace ___ in modern corporate offices.|salary|capital|loan
+purchase|The art collector saved up for months so she could finally ___ the rare landscape painting from the local gallery.|assess|graduate|evacuate
+purchase|Before you ___ a flight ticket online, you should double check the passport rules for your destination country.|graduate|evacuate|assess
+purchase|Instead of renting textbooks every semester, some university students prefer to ___ used copies from senior students to save money.|evacuate|graduate|assess
+purchase|The museum audio guide suggested that wealthy families used to ___ luxurious silk fabrics directly from foreign merchants.|assess|evacuate|graduate
+purchase|According to the workplace email from the office manager, each team is allowed to ___ new ergonomic chairs for their desks.|graduate|assess|evacuate
+purchase|During a casual conversation between friends at the cafe, Mark mentioned he plans to ___ a secondhand bicycle for his daily commute.|evacuate|graduate|assess
+purchase|While reading a review about the latest electric vehicle, the critic noted that drivers who ___ this model will receive free charging for a year.|assess|evacuate|graduate
+acquire|The multinational corporation decided to ___ a smaller tech startup in order to integrate their advanced artificial intelligence software.|evacuate|graduate|assess
+acquire|Language learners often struggle to ___ a natural accent without listening to native speakers on a daily basis.|assess|evacuate|graduate
+acquire|The historian explained in his book how colonial powers tried to ___ land and resources from indigenous populations in the nineteenth century.|graduate|assess|evacuate
+acquire|When the art museum received a massive donation, the director used the funds to ___ several masterpieces by famous impressionist painters.|evacuate|assess|graduate
+acquire|In the workplace email about professional development, the HR department encouraged all staff members to ___ new certifications this quarter.|graduate|evacuate|assess
+acquire|During a casual conversation between friends about hobbies, Lisa shared how easy it was to ___ basic knitting skills through online videos.|evacuate|assess|graduate
+acquire|The food blogger wrote in her latest review that you can ___ a deeper appreciation for local cuisine by taking a street food cooking class.|evacuate|assess|graduate
+advertise|Local coffee shops often ___ their daily specials on chalkboards outside to attract hungry morning commuters rushing to the office.|graduate|evacuate|assess
+advertise|The university career center advised graduating students never to trust companies that ___ jobs with unusually high pay for very little work.|evacuate|assess|graduate
+advertise|Due to strict public health regulations, tobacco companies are no longer allowed to ___ cigarettes on television or billboards.|assess|evacuate|graduate
+advertise|During the cooking and food workshop, the chef explained why top restaurants rarely need to ___ on social media if their food is exceptional.|graduate|evacuate|assess
+advertise|The tech startup decided to ___ their new productivity app on popular technology podcasts to reach remote workers worldwide.|evacuate|assess|graduate
+advertise|While reading a movie review, I noticed the critic pointed out how heavily the film producers had to ___ the sequel before its release.|assess|evacuate|graduate
+advertise|In a workplace email sent by the marketing director, the team was asked to brainstorm creative ways to ___ the upcoming eco-friendly product line.|graduate|evacuate|assess
+advertise|During a casual conversation between friends planning a weekend trip, Tom offered to ___ their charity garage sale on his social media account.|assess|evacuate|graduate
+dividend|Tech startup founders often give up a portion of their initial salary in exchange for a stock ___ when the firm grows.|vendor|expense|inflation
+dividend|During the city council meeting, the treasurer explained that municipal bonds pay a reliable annual ___ to local investors.|interest rate|expense|vendor
+dividend|While learning about farming cooperatives in economics, we discovered how a rural agricultural cooperative distributes its yearly ___ to farmers.|market share|negotiation|inflation
+dividend|When checking my investment portfolio on my smartphone, I noticed the tech company had deposited a quarterly ___ directly into my account.|vendor|debt|expense
+dividend|During the extreme drought last summer, local orchards suffered such poor crop yields that the agricultural cooperative could not issue a single ___ to farmers.|interest rate|market share|vendor
+dividend|During the fierce winter storm that knocked out local power lines, the electric utility company still managed to pay out its scheduled ___ to shareholders.|market share|vendor|interest rate
+dividend|The urban planning committee debated whether investing municipal funds into a new transit project would hurt the city's short-term ___ payouts.|debt|expense|inflation
+expense|When working on the technology and social media marketing strategy, the team had to classify every software subscription as an operating ___ on the spreadsheet.|dividend|negotiation|vendor
+expense|Booking a hotel room abroad can become a major travel ___ if you forget to check for hidden resort fees and local city taxes.|interest rate|budget|debt
+expense|During the farming and rural life seminar, the instructor explained how machinery maintenance is the biggest daily ___ for modern grain producers.|market share|dividend|inflation
+expense|When a severe flash flood washed away our local bridge, the emergency repair work added an unexpected ___ to the city council meeting agenda.|negotiation|vendor|interest rate
+expense|After migrating our entire company database to a new cloud server, the IT director submitted a hefty tech ___ for the software licenses.|budget|debt|market share
+expense|While reviewing the monthly household budget with my spouse, we realized that dining out was our largest unnecessary ___ last month.|dividend|inflation|vendor
+expense|During the city council meeting, the treasurer pointed out that rising electricity bills were the main driver of the municipal transportation department ___ increase.|interest rate|negotiation|market share
+expense|When travelling abroad last autumn, my biggest daily ___ turned out to be unexpected museum entrance fees and guided city tours.|debt|dividend|budget
+inflation|When a severe heatwave destroys crops across the agricultural belt, food prices surge due to rapid agricultural ___ in the local markets.|expense|vendor|dividend
+inflation|If global supply chains remain broken by extreme weather events, consumers will continue suffering from persistent ___ that erodes their purchasing power.|interest rate|market share|debt
+inflation|During the city council meeting, the mayor warned that municipal project costs were climbing faster than standard economic ___ rates.|negotiation|budget|vendor
+inflation|While studying the impact of climate change on farming and rural life, we analyzed how rising fuel costs drive agricultural ___ higher every season.|dividend|expense|interest rate
+inflation|Tech workers negotiating their annual compensation packages often request salary adjustments to protect their savings from unexpected technological service cost ___ spikes.|market share|debt|negotiation
+inflation|When our travel agency booked a holiday package abroad last year, hidden currency fluctuations and local ___ made the vacation much more expensive than planned.|budget|vendor|expense
+inflation|During the recent winter storm emergency, the city council discussed how rising fuel prices caused by transport ___ were straining public relief funds.|dividend|interest rate|market share
+inflation|When analyzing historical data in our economics class, we saw how runaway ___ destroyed middle-class savings during the post-war rebuilding era.|debt|negotiation|budget
+debt|When the sudden flash flood destroyed our family farm equipment, we had to take on heavy agricultural ___ to buy a new tractor before harvest season.|dividend|expense|inflation
+debt|While discussing global economics in class, the professor explained how developing nations often accumulate dangerous levels of foreign ___ during severe droughts.|market share|vendor|negotiation
+debt|When planning a backpacking trip abroad, savvy students avoid carrying credit card ___ by paying for hostels and train tickets in advance.|expense|inflation|vendor
+debt|The city council meeting turned heated when residents demanded to know why municipal infrastructure projects had plunged the local government into massive public ___ load.|market share|interest rate|negotiation
+debt|During our farming and rural life documentary screening, we watched how a family business struggled for years to escape high mortgage ___ after a bad harvest.|budget|dividend|expense
+debt|When the severe summer storm ruined our town's main commercial district, local shop owners were forced into short-term business ___ just to survive the month.|vendor|inflation|market share
+debt|Tech entrepreneurs who overborrow during venture capital booms often find themselves drowning in high-interest business ___ when market demand suddenly drops.|interest rate|negotiation|budget
+market share|When the leading smartphone manufacturer launched its latest foldable device, industry analysts watched closely to see if it would steal ___ from rival brands.|expense|inflation|dividend
+market share|During the tech startup competition, the judges grilled the founders about their strategy to capture a meaningful ___ in the competitive social media app sector.|vendor|debt|interest rate
+market share|While reviewing global agricultural trends in class, we discussed how large corporate farms are gradually increasing their ___ by buying out family-owned plots.|negotiation|budget|expense
+market share|During the city council meeting, local business owners complained that a newly opened hypermarket was threatening the small retail vendors' traditional ___ in the district.|inflation|dividend|vendor
+market share|During the severe winter storm emergency, local delivery apps captured a massive ___ as frightened residents ordered grocery supplies straight to their phones.|budget|expense|inflation
+market share|The agriculture ministry report showed that organic produce producers managed to expand their domestic ___ by fifteen percent over the past year.|vendor|dividend|interest rate
+market share|During the corporate merger discussion, executives analyzed how combining the two software companies would create a tech giant with over half the global market ___ control.|debt|budget|negotiation
+negotiation|Before signing the farm lease, our agricultural cooperative entered into a tense verbal ___ with the landowner regarding irrigation rights during the dry season.|expense|inflation|dividend
+negotiation|During the city council meeting, the mayor announced that a successful ___ with local transit unions had finally prevented the planned bus strike.|vendor|interest rate|market share
+negotiation|When booking our vacation abroad through a tour operator, we spent an hour in price ___ to include free airport transfers in the package.|debt|budget|expense
+negotiation|Tech industry mergers often involve months of confidential ___ between executives before engineers can begin combining software platforms.|dividend|inflation|vendor
+negotiation|During the environmental summit, delegates engaged in a grueling international ___ to finalize carbon emission targets for farming and rural industries.|market share|interest rate|debt
+negotiation|When the severe storm damaged our roof, our homeowner insurance claim required a lengthy ___ with adjusters before repair funds were finally approved.|budget|expense|inflation
+negotiation|While studying business communication, our professor showed a video of a successful salary ___ between a software engineer and a tech company director.|vendor|market share|dividend
+negotiation|During the rural land dispute, villagers held a peaceful community ___ with the corporate developer to protect their ancestral farming grounds from being paved over.|interest rate|debt|budget
+budget|When planning our summer trip abroad, our first step was setting a strict travel ___ so we wouldn't run out of money mid-way.|dividend|expense|inflation
+budget|During the city council meeting, the finance director presented a balanced municipal ___ for repairing roads damaged by last season's severe flooding.|vendor|interest rate|market share
+budget|When launching our new tech startup, the founders carefully calculated every software license fee to ensure we stayed within our initial venture capital ___ limits.|inflation|vendor|interest rate
+budget|While studying farming and rural life economics, we learned how smallholders must manage a tight seasonal ___ to survive years with poor crop yields.|debt|market share|negotiation
+budget|After the severe winter storm knocked out the town's power grid, emergency repairs blew a massive hole in the local government's annual maintenance ___ account.|expense|inflation|dividend
+budget|When our school computer club decided to build a gaming PC, we pooled our savings and created a modest hardware ___ to buy parts online.|vendor|debt|market share
+budget|During the corporate restructuring meeting, the department head warned us that a shrinking operational ___ would force us to cut back on cloud computing services.|interest rate|negotiation|expense
+interest rate|When purchasing farmland, many farmers rely on fixed-loan options because a sudden spike in the central bank benchmark ___ can make monthly repayments unaffordable.|dividend|expense|inflation
+interest rate|While discussing monetary policy during the city council meeting, the financial advisor noted that a higher federal ___ was slowing down local real estate development.|vendor|market share|debt
+interest rate|When opening a high-yield savings account for your travel fund abroad, always check if the bank offers a competitive annual ___ on deposits.|negotiation|budget|expense
+interest rate|Tech startups relying on venture loans often struggle when macroeconomic conditions force commercial banks to raise the prevailing lending ___ unexpectedly high.|inflation|dividend|vendor
+interest rate|During our agriculture economics lecture, we analyzed how high borrowing costs and an unfavorable ___ can prevent farmers from purchasing new tractors.|market share|debt|negotiation
+interest rate|When the central bank announced a surprise cut to the benchmark ___, mortgage holders across the country celebrated lower monthly house payments.|budget|expense|inflation
+interest rate|While reviewing our household expenses, my spouse noticed that the credit card company had hiked its annual ___ on our unpaid balance.|vendor|market share|dividend
+interest rate|During the severe economic downturn, the government lowered the national ___ to encourage borrowing and stimulate rural farming investments.|debt|negotiation|budget
+vendor|Every Saturday at the rural farmers market, my mother buys fresh organic vegetables from her favorite local ___ who always gives us extra herbs.|dividend|expense|inflation
+vendor|When our office internet went down during an important video conference, our IT department immediately called our tech service ___ to send a technician.|interest rate|market share|debt
+vendor|While travelling abroad through the night market in Bangkok, tourists can bargain with almost every street food ___ for authentic local snacks.|negotiation|budget|expense
+vendor|When the farming cooperative needed new irrigation pumps, they invited bids from every agricultural machinery ___ in the province.|market share|interest rate|negotiation
+vendor|During the technology and social media conference, software developers visited every exhibition booth where an independent tech ___ was demonstrating new cloud tools.|debt|budget|expense
+vendor|When planning our school sports day, the student council contacted a trusted party equipment ___ to rent tents, chairs, and sound systems for the field.|dividend|inflation|market share
+vendor|During the sudden flash flood that hit our village, every local grocery ___ rushed to move their stock to higher shelves before water entered the shops.|interest rate|debt|budget
+stationary|The delivery van remained ___ in the heavy gridlock while the driver waited for the traffic to clear.|historic|sensible|personal
+stationary|Unlike the moving conveyor belts in the factory, this section of the assembly line is completely ___ during maintenance.|historical|economic|sensible
+stationary|The satellite needs to maintain a ___ orbit directly above the equator to provide continuous communication coverage.|loose|bored|boring
+stationary|During the intense workout class, participants had to hold a ___ plank position for sixty seconds without dropping their hips.|personal|historic|sensitive
+stationary|The security guard noticed that the usually busy security camera was stuck and completely ___ pointing at the fence.|historical|economic|sensible
+stationary|Botanists use specially designed frames to keep plant specimens ___ while they dry inside heavy press books.|sensible|loose|personal
+stationary|While the children ran around the park, the old metal merry-go-round remained ___ because its rusted gears were locked tight.|personal|historical|sensible
+historic|The museum hosted a special exhibition showcasing documents from the ___ peace treaty signed at the end of the century.|stationary|personal|sensible
+historic|The city council voted to preserve the ___ building downtown rather than demolish it for a new parking garage.|personal|sensible|sensitive
+historic|Historians consider the discovery of the ancient manuscript to be a ___ breakthrough for understanding medieval trade routes.|stationary|economic|bored
+historic|A bronze plaque was placed on the wall to mark the ___ site where the first transatlantic telegraph cable was connected.|personal|sensible|boring
+historic|The town celebrated its ___ anniversary with a grand parade featuring traditional costumes and music from the colonial era.|stationary|economic|tedious
+personal|The company policy prohibits employees from using office computers for ___ tasks like checking social media accounts.|stationary|historic|sensible
+personal|She kept her diary hidden in a locked drawer because it contained her deepest ___ reflections and private thoughts.|historical|economic|loose
+personal|During the interview, the journalist asked several questions that crossed the line into the celebrity's ___ life.|sensible|sensitive|bored
+personal|He decided to buy a ___ vehicle instead of relying on public transport to make his daily commute much faster.|stationary|economic|dull
+personal|The therapist reminded him that everyone handles grief differently based on their unique ___ history and background.|historical|loose|boring
+personal|When the laptop was stolen, the police asked the owner to provide a list of ___ items stored on the hard drive.|economic|sensible|tedious
+personal|Instead of reading the standard corporate handbook, the trainer shared a funny ___ anecdote about his first day on the job.|stationary|sensitive|historic
+personal|The artist explained that her latest sculpture was inspired by a deeply ___ experience she had during childhood travels.|historical|economic|sensible
+sensible|Wearing a sturdy helmet and knee pads is a ___ precaution for anyone learning how to skateboard down steep hills.|stationary|historic|personal
+sensible|Instead of buying the most expensive smartphone on the market, she chose a more ___ model that fit her actual budget.|historical|economic|loose
+sensible|The manager made a ___ decision to postpone the outdoor company picnic because dark storm clouds were gathering overhead.|personal|sensitive|bored
+sensible|A ___ traveler always checks the local weather forecast and packs an umbrella before heading out for the day.|stationary|economic|dull
+sensible|To avoid getting tired during the marathon, pacing yourself from the start is the most ___ strategy you can adopt.|historic|loose|boring
+sensible|The committee provided ___ guidelines that helped the students complete their research papers without unnecessary stress.|personal|historical|tedious
+sensible|Turning off appliances when they are not in use is a ___ habit that helps reduce your monthly electricity bill.|stationary|economic|sensitive
+sensible|When faced with an angry customer, staying calm and listening carefully is always the most ___ course of action.|historic|personal|bored
+loose|The carpenter warned us that the chair leg felt ___ and needed to be glued back together before someone sat on it.|stationary|historic|personal
+loose|Because she lost a lot of weight, her favorite winter coat felt much too ___ around the shoulders and waist.|historical|economic|sensible
+loose|The hiker tripped on the trail because a large rock had come ___ from the embankment after the heavy overnight rain.|personal|sensitive|bored
+loose|Make sure the lid on the paint tin is secure so it does not shake ___ and spill inside the trunk of the car.|stationary|economic|dull
+loose|During the storm, a ___ tree branch crashed onto the power lines and caused a temporary blackout in the neighborhood.|personal|historical|tedious
+loose|He wore a ___ cotton shirt to stay cool while working in the humid greenhouse during the hot afternoon hours.|stationary|economic|sensitive
+loose|The postal worker lost the apartment key because the old metal ring holding it together was too ___ and slipped off.|historic|personal|bored
+historical|The film director hired costume designers who specialized in creating authentic ___ clothing for the nineteenth-century drama.|sensible|economic|loose
+historical|Visiting the old battlefield gave the students a tangible connection to the ___ events they had only read about in textbooks.|personal|sensitive|bored
+historical|The library houses a vast collection of rare ___ maps that show how the coastline changed over the past three centuries.|stationary|economic|dull
+economic|The finance minister announced new measures to stimulate ___ growth and reduce unemployment across the manufacturing sector.|stationary|historic|personal
+economic|Experts are closely monitoring global ___ trends to predict how inflation rates will affect consumer spending next quarter.|historical|sensible|loose
+economic|The city experienced a major ___ boom after the international technology corporation opened its regional headquarters downtown.|personal|sensitive|bored
+economic|The sudden drop in oil prices had a severe ___ impact on countries that rely heavily on petroleum exports for revenue.|historic|loose|boring
+economic|Policy makers gathered in Geneva to discuss international ___ cooperation and trade tariffs affecting developing nations.|personal|historical|tedious
+economical|Driving a hybrid vehicle is much more ___ for commuters who travel long distances to work every single day.|stationary|historic|personal
+economical|Buying groceries in bulk can be an ___ way to feed a large family while keeping monthly expenses under control.|historical|sensible|loose
+economical|The engineer designed a simple water filtration system that proved to be both highly effective and surprisingly ___ to build.|personal|sensitive|bored
+economical|Switching to LED lightbulbs is an ___ upgrade for homeowners looking to lower their monthly power consumption.|stationary|economic|dull
+economical|The compact washing machine was designed to use minimal water and electricity, making it an ___ choice for small apartments.|historic|loose|boring
+economical|Using reusable shopping bags is not only better for the environment but also an ___ habit over the course of a year.|personal|historical|tedious
+economical|The restaurant owner found an ___ supplier for fresh vegetables, which helped reduce ingredient costs without sacrificing quality.|stationary|economic|sensitive
+economical|Packing your own lunch for university is a simple and ___ habit that saves a significant amount of money over time.|historic|personal|bored
+sensitive|The diplomat had to handle the delicate negotiations with extreme care because the topic was politically ___ for both nations.|stationary|historic|personal
+sensitive|Photographic film must be kept in total darkness because it is extremely ___ to light before the development process begins.|historical|sensible|loose
+sensitive|Children with eczema often have ___ skin that reacts badly to harsh chemical soaps and synthetic clothing fabrics.|personal|economic|bored
+sensitive|The database contains ___ personal information about bank customers, so cybersecurity measures must be strictly enforced.|stationary|economic|dull
+sensitive|Botanists study how certain plants are especially ___ to changes in soil moisture and temperature during spring growth.|historic|loose|boring
+sensitive|Journalists covering the conflict zone were trained not to reveal ___ military locations in their live broadcasts.|personal|historical|tedious
+bored|After waiting at the airport gate for four hours with no flight updates, the passengers grew visibly ___ and restless.|stationary|historic|personal
+bored|Employees who perform the exact same administrative tasks every day often become ___ and look for new job opportunities.|historical|sensible|loose
+bored|The lecture on tax law was so dry and repetitive that several students in the back row appeared completely ___ and sleepy.|personal|sensitive|economic
+bored|Children stuck indoors on a rainy afternoon can easily get ___ if they do not have any toys or games to play with.|stationary|economic|dull
+bored|Unlike the thrilling action movie we watched last night, this documentary left the audience feeling quite ___ by the end.|historic|loose|boring
+bored|Tourists on the delayed bus tour grew increasingly ___ as the guide droned on about local building regulations for an hour.|personal|historical|tedious
+bored|If a pet dog does not receive enough physical exercise and mental stimulation, it will quickly get ___ and chew on shoes.|stationary|economic|sensitive
+bored|The teenager sat staring out the window, clearly ___ with nothing to do during the long family road trip across the desert.|historic|personal|dull
+dull|The artist added brighter colors to the canvas because the landscape painting looked far too ___ under the gallery lights.|stationary|historic|personal
+dull|Kitchen knives lose their edge over time and become ___ unless they are sharpened regularly on a whetstone.|historical|sensible|loose
+dull|The sky remained overcast and ___ all afternoon, casting a gray shadow over the quiet coastal village.|personal|sensitive|bored
+dull|The polished silver spoons had become ___ and tarnished after sitting in the storage chest for over a decade.|stationary|economic|sensitive
+boring|The committee rejected the proposal because the opening arguments were too ___ to hold the board members' attention.|stationary|historic|personal
+boring|Unlike the exciting opening match of the tournament, the second half was rather ___ and lacked any real action.|historical|sensible|loose
+boring|Students complained that reading the dense eighteenth-century textbook chapter was a tedious and ___ assignment.|personal|sensitive|bored
+boring|The teacher tried to liven up the history lesson because the textbook chapters were often too ___ for the younger students.|historical|sensible|loose
+tedious|Repairing antique mechanical watches requires a ___ routine of cleaning tiny gears under a high-powered magnifying glass.|stationary|historic|personal
+tedious|Copying hundreds of handwritten addresses into the new computer spreadsheet proved to be a remarkably ___ afternoon task.|historical|sensible|loose
+tedious|Sorting through thousands of damaged archival photographs by hand is a painstaking and ___ process for museum interns.|personal|sensitive|bored
+tedious|Inventory workers spent the entire weekend doing the ___ job of counting every single item stored on the warehouse shelves.|stationary|economic|sensitive
+tedious|Preparing tax returns involves the ___ work of gathering receipts and verifying every small transaction from the past year.|historic|personal|bored
+stationery|Before the new term starts, the school supply shop is always packed with parents buying notebooks, pens, and other ___ for their children.|desert|dessert|personnel
+stationery|Online stores that specialize in minimalist planners and aesthetic pens have seen a huge surge in popularity among college students who love collecting ___ .|dessert|personnel|advice
+stationery|If you need to mail those formal wedding invitations, you should visit a specialty shop that carries high-quality envelopes and matching ___ .|personnel|advice|compliment
+stationery|The small independent bookstore decided to add a cozy corner featuring imported fountain pens, wax seals, and vintage ___ items.|advice|compliment|desert
+stationery|Working from home means I constantly go through sticky notes, printer paper, and other office ___ faster than I expected.|compliment|desert|dessert
+stationery|The graphic design studio ordered custom letterheads and heavy-cardstock envelopes to give their business correspondence a professional look through premium ___ .|desert|dessert|personnel
+stationery|During the back-to-school season, supermarkets clear out their seasonal aisles to make room for colorful backpacks, binders, and endless rows of ___ .|dessert|personnel|advice
+stationery|She organized her entire desk setup by color, matching her colorful highlighters, paperclips, and all her other daily ___ items into neat acrylic trays.|personnel|advice|compliment
+desert|The scorching afternoon sun beat down mercilessly on the cracked earth of the dry ___ where almost no vegetation could survive.|dessert|personnel|advice
+desert|Despite the harsh conditions of the arid ___, a surprising variety of resilient reptiles and nocturnal mammals manage to thrive there.|personnel|advice|compliment
+desert|Explorers crossing the vast sandy expanses of the Sahara ___ had to carry all their water in heavy leather pouches to survive the journey.|advice|compliment|stationery
+desert|Satellite imagery has been tracking how climate change is gradually causing the southern edge of the ___ to expand into once-fertile farmland.|compliment|stationery|dessert
+desert|When their vehicle broke down during a road trip through the Mojave ___, the stranded travelers had to wait hours for emergency rescue services.|stationery|dessert|personnel
+desert|Camels are uniquely adapted to long journeys across the hot, barren ___ because they can store fat and go days without drinking water.|dessert|personnel|advice
+desert|Documentary filmmakers spent six months recording the rare blooming of wildflowers that happens only when heavy rain occasionally touches the otherwise lifeless ___ .|personnel|advice|compliment
+desert|Local conservationists are planting drought-resistant shrubs along the borders of the ___ to stop the creeping sand from destroying nearby villages.|advice|compliment|stationery
+dessert|After finishing a heavy meal of spicy curry, everyone at the table eagerly looked at the menu to choose a sweet ___ to cool their palates.|personnel|advice|compliment
+dessert|The pastry chef spent hours crafting an intricate chocolate sculpture that would serve as the centerpiece ___ for the wedding reception.|advice|compliment|stationery
+dessert|Although she was trying to cut back on refined sugar, she could not resist ordering her favorite strawberry cheesecake for ___ .|compliment|stationery|desert
+dessert|Parents often use a small bowl of ice cream as a tasty ___ to reward their children for finishing all their vegetables.|stationery|desert|personnel
+dessert|Dietitians often suggest swapping out heavy, calorie-dense items like pastries for a refreshing bowl of fresh mixed berries as a healthier option for ___ .|personnel|advice|compliment
+dessert|When dining at traditional restaurants in Bangkok, you might find that mango sticky rice is the most popular and comforting choice of ___ available.|advice|compliment|stationery
+personnel|The corporate restructuring plan required the human resources department to lay off a significant portion of its administrative ___ to cut costs.|advice|compliment|stationery
+personnel|During the security breach at the tech company, only authorized ___ were allowed to enter the main server room with biometric clearance cards.|compliment|stationery|desert
+personnel|Hospital administrators held an urgent meeting to discuss how to support exhausted medical ___ during the peak of the flu season.|stationery|desert|dessert
+personnel|The airline announced that all ground ___ would receive specialized training to handle flight delays and passenger complaints more efficiently.|desert|dessert|advice
+personnel|Military commanders deployed additional ___ to the border region to assist with humanitarian relief efforts after the earthquake.|dessert|advice|compliment
+personnel|Finding qualified technical ___ with cybersecurity experience has become one of the biggest challenges for modern IT startup companies.|advice|compliment|stationery
+personnel|The factory manager walked the assembly line every morning to check in with the production ___ and ensure safety protocols were being followed.|compliment|stationery|desert
+personnel|Office managers are responsible for organizing team-building workshops to boost morale and improve communication among all department ___ .|stationery|desert|dessert
+advice|Before making a major investment in the stock market, it is wise to seek professional financial ___ from a certified planner.|compliment|stationery|desert
+advice|My older sister gave me some wonderful ___ on how to manage my time effectively during my final university examination period.|stationery|desert|dessert
+advice|Instead of trying to fix the faulty washing machine yourself, you should follow the expert ___ written in the repair manual.|desert|dessert|personnel
+advice|The career counselor offered practical ___ regarding resume writing and interview techniques for soon-to-be graduating students.|dessert|personnel|compliment
+advice|When building a new house, ignoring the architect's structural ___ can lead to dangerous safety hazards down the road.|personnel|compliment|stationery
+advice|The government launched a public awareness campaign offering health ___ on how to prevent mosquito-borne illnesses during the rainy season.|compliment|stationery|desert
+advice|Whenever I feel overwhelmed by my workload, I always turn to my mentor for calm and reassuring ___ that helps me refocus.|stationery|desert|dessert
+advice|Experienced travel bloggers often share useful ___ about hidden gems and local scams to help tourists navigate unfamiliar cities safely.|desert|dessert|personnel
+compliment|When the art teacher praised her watercolor painting, the shy student beamed with pride after receiving such a sweet ___ .|stationery|desert|dessert
+compliment|The restaurant manager thanked the polite server and passed the customer's glowing ___ directly to the head chef.|desert|dessert|personnel
+compliment|Instead of offering a constructive critique, the harsh judge's comments felt more like an insult than a genuine ___ on her performance.|dessert|personnel|advice
+compliment|Receiving a surprising ___ from her supervisor about her leadership skills gave her the confidence to apply for the promotion.|personnel|advice|stationery
+compliment|Social media platforms often trap users in loops where they constantly post photos just to chase the temporary validation of a digital ___ .|advice|stationery|desert
+compliment|The director paid the talented pianist a high ___ by comparing her technique to that of legendary classical concert performers.|stationery|desert|dessert
+compliment|Even a small, sincere ___ from a teammate can completely turn around a stressful day in a busy office environment.|desert|dessert|personnel
+compliment|During the award ceremony, the CEO made a point to single out the interns and offer a special ___ for their hard work.|dessert|personnel|advice
+except|Every single student in the advanced physics seminar completed the challenging assignment ___ the one who had been absent all week with a severe flu.|due to|despite|beside
+except|The national museum opens its doors to the public every day of the week ___ for major national holidays like New Year's Day.|instead of|in spite of|because of
+except|All members of the executive board voted in favor of the merger ___ for the financial director who raised serious concerns about corporate debt.|in addition to|due to|beside
+except|Modern automated assembly lines can handle almost any manufacturing task ___ when unexpected electrical power fluctuations disrupt the delicate robotic sensors.|despite|instead of|in spite of
+except|The recipe collection includes traditional desserts from every region of the country ___ for a rare pastry that originated in a remote mountain village.|because of|in addition to|beside
+except|All standard passenger vehicles manufactured after this year must feature advanced braking systems ___ for certain vintage cars registered under historical preservation laws.|due to|despite|in spite of
+except|The municipal library provides free internet access to all registered cardholders ___ during the annual system maintenance weekend when servers go offline for upgrades.|instead of|in addition to|because of
+except|Every team member contributed insightful market research data for the final presentation ___ for the junior analyst who was reassigned to a different department mid-project.|despite|beside|due to
+advise|During a job interview, the manager may ___ you on the company dress code before your first day.|borrow|lose|complement
+advise|When cooking a complex recipe, food experts often ___ home cooks to taste the dish before serving.|borrow|lose|complement
+advise|Concert promoters usually ___ event organizers to check the sound equipment twice before the band arrives.|borrow|lose|complement
+advise|Gaming streamers sometimes ___ their viewers on the safest websites to purchase digital expansion packs.|borrow|lose|complement
+advise|Nonprofit leaders tend to ___ volunteers on the best way to interact with elderly residents at the center.|borrow|lose|complement
+advise|History professors will ___ undergraduate students to consult primary source documents when writing research papers.|borrow|lose|complement
+advise|Career counselors strongly ___ applicants to tailor their resumes specifically to the job description.|borrow|lose|complement
+advise|Culinary instructors always ___ students to keep their knife blades sharp for safer vegetable preparation.|borrow|lose|complement
+borrow|Candidates waiting for a job interview should never ___ a pen from the interviewer's desk without asking.|advise|lose|complement
+borrow|Culinary students often need to ___ specialized baking pans from the school pantry for their practical exam.|advise|lose|complement
+borrow|Music fans can ___ acoustic guitars from the community center before the weekend concert series starts.|advise|lose|complement
+borrow|Gamers might ___ a high-end virtual reality headset from a local technology library to test new software.|advise|lose|complement
+borrow|Community volunteers need to ___ cleaning supplies from the municipal storage shed before the park cleanup event.|advise|lose|complement
+borrow|History researchers are allowed to ___ rare manuscripts from the university archives under strict supervision.|advise|lose|complement
+borrow|Applicants must not ___ interview questions from confidential employer guidebooks shared among career coaches.|advise|lose|complement
+borrow|Home bakers can ___ specialized pastry molds from the community kitchen when trying out advanced dessert recipes.|advise|lose|complement
+lose|An applicant who arrives late to a job interview is likely to ___ the opportunity completely.|advise|borrow|complement
+lose|Chefs cannot afford to ___ their concentration when working with hot oil in a busy restaurant kitchen.|advise|borrow|complement
+lose|A musician playing in a live concert must practice hard so they do not ___ their rhythm during the solo.|advise|borrow|complement
+lose|Esports competitors try extremely hard not to ___ control of their characters during high-stakes tournament matches.|advise|borrow|complement
+lose|Charity organizations strive not to ___ public trust when managing donations for emergency disaster relief.|advise|borrow|complement
+lose|Historians remind us that empires can easily ___ their influence if they ignore economic warning signs.|advise|borrow|complement
+lose|Candidates who talk too much about their past mistakes will ___ the confidence of the hiring manager quickly.|advise|borrow|complement
+lose|Chefs who fail to monitor the oven temperature will ___ their delicate soufflés in a matter of minutes.|advise|borrow|complement
+complement|The strong leadership skills shown in a job interview will ___ a candidate's technical qualifications nicely.|advise|borrow|lose
+complement|A rich chocolate sauce can ___ the bitter flavor of dark espresso in a gourmet dessert.|advise|borrow|lose
+complement|The lively acoustic guitar rhythm will ___ the smooth vocals of the lead singer during the acoustic set.|advise|borrow|lose
+complement|A well-designed controller layout can ___ the immersive graphics of a modern role-playing video game.|advise|borrow|lose
+complement|Enthusiastic volunteers and organized team leaders ___ each other to make community projects successful.|advise|borrow|lose
+complement|Primary source documents often ___ the traditional narrative found in old history textbooks.|advise|borrow|lose
+complement|A professional suit and a confident handshake together ___ the strong impression you want to make.|advise|borrow|lose
+complement|To create a balanced meal, chefs know that a touch of acidity will ___ rich, fatty meats.|advise|borrow|lose
+historic|The rock band performed their final live show at a ___ venue before officially disbanding after twenty years.|exhausted|adequate|versatile
+historic|During the city council meeting last night, several residents argued that tearing down the old theater would destroy a ___ landmark.|sympathetic|costly|widespread
+historic|While chatting over coffee, my friend mentioned visiting a ___ battleground during her summer road trip across the country.|bankrupt|apparent|round-trip
+historic|In the workplace email sent this morning, the director highlighted our recent sales figures as a ___ achievement for the company.|unauthorized|extracurricular|respiratory
+historic|While following a complicated recipe for handmade pasta, I read about how culinary historians trace its origins to a ___ moment in Italian food culture.|stingy|downhearted|extinct
+historic|Tourists flocked to the seaside town to photograph the ___ lighthouse that had guided ships through storms for over a century.|enthusiastic|stationary|pompous
+for instance|Many traditional street food vendors in Bangkok create delicious regional dishes using secret family recipes passed down through generations; the famous spicy papaya salad served near the weekend market, ___, attracts long queues of hungry tourists every single evening.|similarly|nevertheless|otherwise
+for instance|Modern smartphone applications have completely revolutionized how we manage our daily fitness routines and dietary habits; tracking your daily water intake and step count with a free mobile app, ___, can motivate you to maintain a much healthier lifestyle.|similarly|nevertheless|otherwise
+for instance|Learning how to cook authentic Italian cuisine at home requires mastering a few basic techniques involving fresh ingredients; making a classic handmade pasta dough from scratch, ___, is surprisingly satisfying once you get used to the kneading process.|similarly|nevertheless|otherwise
+for instance|Preparing for an upcoming backpacking adventure through rural Japan requires careful budgeting and advance research; booking your affordable youth hostel beds several months ahead of time, ___, will save you a lot of stress and money.|similarly|nevertheless|otherwise
+for instance|During the heated city council debate regarding public transportation reform, several local activists suggested innovative ways to reduce traffic congestion; implementing a dedicated bus lane along the main commercial avenue, ___, would significantly speed up morning commutes for everyone.|similarly|nevertheless|otherwise
+for instance|Professional athletes often incorporate specialized training methods into their daily schedules to prevent common injuries; doing targeted ankle stability exercises before a heavy soccer match, ___, helps players avoid painful sprains during intense plays.|similarly|nevertheless|otherwise
+on the other hand|Working from home gives employees flexible scheduling and saves them a daily commute; ___, it can sometimes blur the boundaries between professional duties and personal relaxation time.|moreover|consequently|similarly
+on the other hand|The newly released smartphone features an incredible camera and a stunning display; ___, its exorbitant price tag makes it unaffordable for most budget-conscious students.|besides|therefore|thus
+on the other hand|Classic novels offer deep psychological insights into human nature; ___, modern graphic novels engage readers through a powerful combination of visual art and concise dialogue.|furthermore|as a result|consequently
+on the other hand|Renting an apartment in the city center provides instant access to public transit and nightlife; ___, owning a house in the suburbs gives you a quiet backyard and much more living space.|moreover|thus|therefore
+on the other hand|Learning a second language improves cognitive function and boosts memory; ___, mastering complex grammar rules requires immense patience and daily practice.|besides|consequently|as a result
+on the other hand|Team sports teach children valuable lessons about cooperation and discipline; ___, individual athletic activities allow participants to set their own pace and focus entirely on personal improvement.|furthermore|thus|therefore
+on the other hand|Public libraries remain vital community hubs for free internet access and book lending; ___, digital e-readers allow avid fans to carry thousands of titles in a single lightweight device.|moreover|consequently|similarly
+on the other hand|Organic farming avoids synthetic pesticides and protects local biodiversity; ___, it often results in lower crop yields and higher prices for consumers.|moreover|therefore|besides
+on the other hand|Solar power is a clean and renewable source of energy that reduces carbon emissions; ___, its high initial installation cost can deter many homeowners.|thus|consequently|as a result
+on the other hand|Modern hospitals are equipped with advanced diagnostic tools that save countless lives daily; ___, the overwhelming waiting times in emergency rooms frustrate many patients.|therefore|thus|consequently
+on the other hand|The latest scientific study highlights the health benefits of eating dark chocolate; ___, excessive consumption can still lead to weight gain and other health issues.|otherwise|besides|furthermore
+on the other hand|Modern social media platforms help people stay connected across vast distances; ___, excessive scrolling can severely damage a teenager's mental health and productivity.|moreover|consequently|thus
+on the other hand|The latest company email stated that flexible working hours improve employee morale; ___, management insisted that all staff must still attend the mandatory morning briefing.|besides|otherwise|similarly
+on the other hand|My best friend thinks we should spend our entire weekend studying inside the library; ___, I believe going out for a relaxing walk in the park would be much better for our brains.|moreover|thus|consequently
+on the other hand|Attending live music concerts provides an unforgettable acoustic experience and great energy; ___, the extremely loud noise can cause permanent hearing damage if you do not wear protective earplugs.|besides|otherwise|similarly
+although|The local team lost the championship match ___ they played with incredible determination until the final whistle.|unless|so that|as long as
+although|Students in the lecture hall struggled to stay awake ___ the professor used colorful slides and engaging multimedia examples.|unless|as long as|provided that
+however|The local shelter had plenty of food for the stray cats; ___, they desperately needed volunteers to help clean the cages.|therefore|thus|consequently
+however|The indie rock band practiced for six hours every single day; ___, their live performance at the festival suffered from severe technical difficulties.|therefore|thus|consequently
+however|The neighborhood bakery tried launching a gluten-free menu; ___, the loyal morning customers still preferred traditional white bread rolls.|therefore|thus|consequently
+however|The new smartphone boasts an incredibly high-resolution camera lens; ___, the battery life drains much faster than previous models.|therefore|thus|consequently
+however|The professional soccer team dominated possession throughout the match; ___, their opponents scored a lucky goal in the final minute to win.|therefore|thus|consequently
+however|The organic vegetable farm installed modern irrigation systems; ___, the sudden unseasonal frost destroyed most of the young tomato plants.|therefore|thus|consequently
+however|The acoustic duo drew a massive crowd to the small cafe; ___, the venue manager complained that the music was entirely too loud.|therefore|thus|consequently
+however|The popular social media app promised strict privacy controls; ___, security researchers quickly discovered a major data leak in the system.|therefore|thus|consequently
+It's up to you.|Whether we adopt the stray cat or the shelter dog, ___ because I am happy taking care of either animal.|make an appointment|on the other hand|be allergic to
+It's up to you.|If you want to spend our club budget on new laptops or better cameras, ___ since you are the president.|be delayed|for instance|impact on
+It's up to you.|When organizing our volunteer schedule for the weekend clean-up, ___ regarding whether you prefer the morning shift or the afternoon shift.|make a reservation|as a result|out of stock
+It's up to you.|You can choose to delete your social media account or just take a temporary break, because ___ to handle your digital detox.|make an appointment|for instance|on the other hand
+It's up to you.|We can order the club t-shirts in blue or red, and since the price is identical, ___ to pick the color you like best.|be delayed|as a result|make a reservation
+It's up to you.|When our small business team discusses whether to launch the new coffee blend on Monday or Tuesday, ___ since both days are slow.|be allergic to|for instance|on the other hand
+get along with|Historians note that early explorers needed to ___ local guides to survive harsh jungle expeditions.|take off|put on|turn off
+get along with|During the university orientation week, freshmen try hard to ___ their new roommates and classmates.|give away|run out of|turn down
+get along with|In a corporate office, it is essential for department heads to ___ junior staff members to boost morale.|put off|call off|take off
+get along with|The manager stated in her recent email that employees must learn to ___ their colleagues across different departments.|run out of|turn down|put off
+get along with|Exchange students visiting Japan often wonder if they will quickly ___ their host families.|take off|put on|give away
+feud|The sports rivalry escalated into a fierce ___ after a controversial referee decision during the championship game.|salary|capital|debt
+feud|The sudden power outage during the storm sparked a heated ___ between local shop owners over who was responsible for backup generators.|capital|debt|salary
+feud|The municipal election campaign turned ugly when a public ___ erupted between the two leading candidates over city budget cuts.|salary|capital|factor
+feud|While visiting the historical museum, tourists learned about a violent medieval ___ that lasted for nearly a century.|salary|capital|debt
+feud|The workplace email from HR urged employees to resolve their ongoing personal ___ privately instead of arguing during office hours.|capital|salary|benefit
+enemy|In the multiplayer online sports game, players must work together as a team to defeat a powerful computer-controlled ___ before time runs out.|capital|salary|debt
+enemy|During the hurricane evacuation, misinformation spread across social media like a dangerous hidden ___ that threatened public safety.|salary|debt|capital
+enemy|The city council debated how to fight its worst urban ___ by investing heavily in public housing and job training programs.|capital|salary|debt
+enemy|When shopping online, consumers should treat unreliable websites and hidden subscription fees as a financial ___ to their monthly savings.|debt|capital|salary
+enemy|The museum curator warned visitors that dust and direct sunlight act as the ultimate ___ of historical paper documents and ancient paintings.|salary|debt|capital
+enemy|In the workplace email, the manager described poor communication between departments as the primary ___ holding back company growth.|capital|salary|debt
+enemy|Heavy snow and freezing temperatures became the runner's worst ___ during the annual winter marathon through the mountain pass.|debt|capital|salary
+enemy|While playing the fantasy video game, the hero finally faced his sworn ___ in a dramatic final boss battle.|salary|debt|capital
+superior to|Many consumers argue that locally sourced organic produce is often ___ imported fruits in terms of overall freshness and taste.|insufficient|unpredictable|reluctant
+superior to|In terms of computational speed and graphic rendering, the newly released gaming laptop is considered ___ older desktop models.|swamped|generous|stingy
+superior to|Historians noted that the tactical formation used by the invading army proved to be ___ the defensive strategies of the local militia.|tangible|relevant|impulsive
+superior to|During the tech conference, the keynote speaker demonstrated why their latest software update is far ___ any previous version on the market.|confidential|secretive|bankrupt
+superior to|Marine biologists pointed out that the diving endurance of Weddell seals is ___ that of many other diving mammals.|personal|pessimistic|considerate
+superior to|The veteran chef firmly believed that traditional cast-iron pans are ___ modern non-stick coatings when it comes to searing meat.|sensitive|efficient|financial
+superior to|Engineers testing the new bridge materials found that the carbon-fiber composite was much ___ standard steel under extreme tension.|stubborn|confident|disappointed
+be allergic to|The veterinarian warned us that our new kitten might cause breathing difficulties if anyone in our family turns out to ___ cats.|make an appointment|out of stock|split the bill
+be allergic to|Guests attending the cooking workshop must inform the instructor beforehand if they happen to ___ certain ingredients like peanuts or shellfish.|be delayed|make a reservation|out of stock
+be allergic to|Before ordering custom catering for the art club exhibition, the president double-checked that no invited members tend to ___ dairy products.|out of stock|be delayed|make an appointment
+be allergic to|Anyone planning to adopt a shelter puppy should first verify whether they might ___ animal fur during routine veterinary checkups.|be delayed|make an appointment|make a reservation
+be allergic to|Because the lead guitarist discovered he could ___ stage dust and theatrical smoke, the band had to modify their indoor concert setup.|split the bill|out of stock|be delayed
+loan|If you cannot afford the full tuition upfront, the university financial office can help you set up a student ___ to cover your fees.|drought|fare|allowance
+loan|Before buying his first family car, my uncle went to the local credit union to apply for a low-interest ___ with a five-year repayment plan.|drought|fare|allowance
+loan|The local government announced a special agricultural ___ program to help farmers buy seeds and fertilizer before the dry season begins.|drought|fare|allowance
+loan|During the heavy flooding, many small business owners had to take out an emergency ___ just to keep their shops open and pay their employees.|drought|fare|allowance
+loan|Instead of paying the entire amount for the kitchen renovation in cash, the homeowners decided to take out a bank ___ that they could pay off monthly.|drought|fare|allowance
+loan|Many university students rely on a government-backed education ___ to pay for their housing and textbook expenses until they graduate and find full-time work.|drought|fare|allowance
+loan|Because the family wanted to expand their small coffee shop into the empty storefront next door, they approached the bank for a commercial ___ to buy new equipment.|drought|fare|allowance
+loan|The company treasurer explained to the board of directors that taking out a short-term ___ was the only way to cover operating costs during the unexpected summer slow period.|drought|fare|allowance
+salary|During the final stage of the hiring process, the human resources manager called the successful candidate to discuss the proposed annual ___ and start date.|drought|fare|allowance
+salary|Every month, a large portion of Somchai's monthly ___ goes directly into his savings account and retirement fund before he spends any money on entertainment.|drought|fare|allowance
+salary|After working as an assistant programmer for three years, she finally received a well-deserved promotion and a significant increase in her base ___ at the end of the fiscal year.|drought|fare|allowance
+salary|When workers unionized across the manufacturing plant, their main demand was a higher hourly wage and a more competitive starting ___ for all newly hired assembly line operators.|drought|fare|allowance
+salary|Although the position required working long hours during the peak tourism season, the attractive base ___ and monthly performance bonuses convinced many young graduates to apply.|drought|fare|allowance
+salary|The young accountant carefully tracked every expense and compared her monthly ___ against her rent, utility bills, and grocery costs to ensure she stayed within her household budget.|drought|fare|allowance
+salary|Many corporate executives receive a modest base ___ combined with heavy performance incentives tied directly to annual company profits and shareholder value growth.|drought|fare|allowance
+salary|Before accepting the job offer at the international marketing firm, she made sure to negotiate not just her starting ___, but also remote work days and annual health checkups.|drought|fare|allowance
+historical|The film review praised the director for recreating authentic ___ costumes that brought the medieval battle scenes to life.|prolonged|severe|chronic
+historical|The school field trip allowed the students to explore ancient artifacts housed inside the newly renovated ___ museum downtown.|severe|chronic|prolonged
+historical|The documentary explored the ___ background of the ancient fortress before it became a popular tourist destination.|prolonged|chronic|severe
+breathtaking|The online travel forum was flooded with photos of the ___ landscape found along the remote mountain trail.|historic|financial|relevant
+breathtaking|While browsing through the digital art gallery, I stumbled upon a ___ digital painting of a futuristic metropolis.|severe|historic|financial
+breathtaking|Our community volunteer group managed to capture a ___ sunset over the newly cleaned local riverbank.|relevant|severe|historic
+breathtaking|When the famous chef revealed the final plated dish, the cooking competition judges gasped at its ___ presentation.|historic|financial|relevant
+breathtaking|If you are ordering a new smartphone online, make sure to check the high-resolution images that show its ___ design details.|severe|historic|financial
+enclosed|Please ensure that your registration receipt is ___ within the same envelope as your final application form.|financial|abundant|temporary
+employee|To improve customer service, the restaurant manager trained every single ___ on effective communication skills.|dividend|welfare|loss
+employee|The manufacturing plant hired an extra ___ to operate the new heavy machinery safely.|luggage|side effect|evidence
+employee|During the annual review, the supervisor praised the dedicated ___ for exceeding project targets.|immunity|dedication|discrimination
+employee|Any disgruntled ___ who wishes to file a formal complaint should contact the human resources department.|phenomenon|excursion|allergy
+employee|The startup offered shares to each key ___ as a way to encourage long-term commitment.|priority|ceremony|belief
+employee|Before starting the shift, the new ___ received a safety manual detailing workplace procedures.|preservative|opportunity|prosperity
+employee|An experienced human resources professional interviewed the potential ___ regarding their previous work history.|pollution|spirit|inflammation
+employee|The tech firm provides a monthly wellness stipend to help every ___ maintain a healthy lifestyle.|data breach|custom|population
+establish|The film critic praised the director for the ability to ___ a dark and haunting atmosphere right from the opening scene.|borrow|worship|assume
+establish|Many rescue dogs require patient training in order to ___ a sense of safety and trust with their new owners.|navigate|borrow|worship
+establish|According to the local morning news report, authorities have managed to ___ a new temporary shelter for families displaced by the sudden storm.|assume|worship|navigate
+establish|During the high school basketball tournament, the talented point guard tried hard to ___ a new scoring record for the team.|borrow|worship|navigate
+establish|In order to help young plants ___ deep and healthy roots during the dry season, farmers must water the fields regularly.|navigate|borrow|worship
+establish|When reading the historical biography, readers can see how the visionary leader worked tirelessly to ___ an independent nation.|assume|worship|navigate
+establish|The tech company decided to launch a major marketing campaign online to ___ its brand presence across Southeast Asia.|borrow|worship|navigate
 `;

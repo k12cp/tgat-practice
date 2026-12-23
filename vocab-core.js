@@ -30,23 +30,30 @@
   }
 
   // 4 ตัวเลือก: เลือกตัวลวงชนิดคำเดียวกันในหมวดเดียวกันก่อน (ยากเหมือนข้อสอบ) แล้วค่อยขยายออก
-  function makeChoices(target, all, rng = Math.random) {
+  // first = ตัวลวงที่อยากได้ก่อน (ที่เขียนคู่กับประโยค) · คลังเล็กไม่พอ → ยอมให้ตัวลวงเหมือนกันเอง ถ้ายังไม่พอก็ได้น้อยกว่า 4 ข้อ
+  function makeChoices(target, all, rng = Math.random, first = []) {
     const pool = shuffle(all.filter((x) => canDistract(target, x)), rng);
     const tiers = [
+      pool.filter((x) => first.includes(x.w)),
       pool.filter((x) => x.pos === target.pos && x.cat === target.cat),
       pool.filter((x) => x.pos === target.pos),
       pool,
     ];
     const picks = [];
-    for (const x of tiers.flat()) {
+    for (const ok of [canDistract, (p, x) => p !== x]) for (const x of tiers.flat()) {
       if (picks.length === 3) break;
-      if (picks.every((p) => canDistract(p, x))) picks.push(x);
+      if (picks.every((p) => ok(p, x))) picks.push(x);
     }
     return shuffle([target, ...picks], rng);
   }
 
   // บทความ text completion: "ข้อความ [คำตอบ|ลวง|ลวง|ลวง] ข้อความ" → parts สลับ ข้อความ/ช่อง ({ opts } ตัวแรกคือคำตอบ)
-  const parsePassage = (s) => s.split(/\[([^\]]+)\]/).map((x, i) => (i % 2 ? { opts: x.split('|') } : x));
+  // ช่อง grammar: [g<ด่าน>:คำตอบ|ลวง|ลวง|ลวง~เหตุผลภาษาไทย] → { opts, g: ด่าน 1–5, why } · ช่องคำศัพท์ g = 0
+  const parsePassage = (s) => s.split(/\[([^\]]+)\]/).map((x, i) => {
+    if (!(i % 2)) return x;
+    const m = x.match(/^g(\d):([^~]*)~(.*)$/);
+    return m ? { opts: m[2].split('|'), g: +m[1], why: m[3] } : { opts: x.split('|'), g: 0 };
+  });
 
   // ประโยค quiz: 'คำ|ประโยค ___|ลวง|ลวง|ลวง' (คำเดียวมีได้หลายบรรทัด) → Map คำ → [{ s, d: [ลวง] }]
   const parseSent = (text) => {
