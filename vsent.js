@@ -1,6 +1,4 @@
-﻿// ประโยคเติมคำสำหรับ Quiz ศัพท์ — บรรทัดละ: คำ|ประโยคที่มี ___ 1 ช่อง|ตัวลวง|ตัวลวง|ตัวลวง
-// คำตอบต้องลงช่องได้ในรูปเดิม (ไม่ผันรูป) · ตัวลวงต้องมีใน words.js และผิดตามบริบทชัดเจน · แก้แล้วรัน node app/vocab.test.js
-globalThis.VSENT = `
+﻿globalThis.VSENT=`
 allergy|Her ___ to peanuts is so serious that she carries medicine everywhere.|infection|injury|symptom
 alleviation|The new medicine brought quick ___ of his back pain.|inflammation|deprivation|consumption
 asthma|People with ___ often carry an inhaler in case they suddenly cannot breathe.|diabetes|hypertension|obesity

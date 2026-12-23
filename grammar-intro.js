@@ -1,5 +1,4 @@
-﻿// คำนำ Grammar (markdown) — แก้ข้อความใน `...` ได้เลย · ถ้าจะพิมพ์ backtick ในเนื้อหาให้ใส่ \` · เป็น .js เพื่อให้เปิด index.html จากไฟล์ตรงๆ ได้ (file:// ใช้ fetch ไม่ได้)
-const GRAMMAR_INTRO = `# คำนำ Grammar ในแอป (ร่างให้ตรวจ)
+﻿const GRAMMAR_INTRO=`# คำนำ Grammar ในแอป (ร่างให้ตรวจ)
 
 ที่มา: หนังสือพิชิต TGAT1 หน้า 66–86 (Infinitive, Gerund, Participle, คำเชื่อมกับบุพบท, วิธีหาประธาน, Voices, Tense) + ข้อที่เคยผิดใน \`ผลการฝึก.md\`
 **ทำไมต้องฝึก:** ใน Text completion ของ TGAT1 ช่อง grammar ที่ออกบ่อย (ย้อนหลัง 10 ปี) เรียงตามนี้ 1 ชนิดคำ + ลำดับคำ · 2 กริยาไม่แท้ · 3 บุพบท · 4 ประธาน-กริยา · 5 คำเชื่อม · 6 tense · 7 passive · 8 relative clause · 9 quantifier · 10 parallel

@@ -1,8 +1,4 @@
-﻿// คลังศัพท์ TGAT1 — แต่ละบรรทัด: คำ|ชนิดคำ|คำแปล|ที่มา|กลุ่มคำเหมือน
-// ที่มา: e = 📕 รุ่นพี่จำจากห้องสอบ TGAT ENG 66/67 · m = 📘 หลายสถาบันตรงกัน/เจอในข้อสอบแนว · s = 📗 รายการศัพท์มาตรฐาน B1–B2
-// กลุ่มคำเหมือน: คำในกลุ่มเดียวกันจะไม่ถูกใช้เป็นตัวลวงของกันและกัน (กันข้อกำกวม) — ดูที่มาใน ศัพท์/แหล่งข้อมูล.md
-globalThis.VOCAB_CATS = [
-{ id: 'health', name: 'สุขภาพ โรค ยา', icon: '🩺', data: `
+﻿globalThis.VOCAB_CATS=[{id:"health",name:"สุขภาพ โรค ยา",icon:"🩺",data:`
 allergy|n.|โรคภูมิแพ้|e|
 alleviate|v.|บรรเทา|e|ease
 alleviation|n.|การบรรเทา|m|ease
@@ -70,8 +66,7 @@ sprain|n.|ข้อเคล็ด|m|
 dehydration|n.|ภาวะขาดน้ำ|s|
 respiratory|adj.|เกี่ยวกับระบบทางเดินหายใจ|m|
 surgery|n.|การผ่าตัด|s|
-`},
-{ id: 'emotion', name: 'อารมณ์ นิสัยคน', icon: '😶', data: `
+`},{id:"emotion",name:"อารมณ์ นิสัยคน",icon:"😶",data:`
 anxious|adj.|วิตกกังวล|e|worry
 concerned|adj.|เป็นห่วง|m|worry
 nervous|adj.|ประหม่า|m|worry
@@ -128,8 +123,7 @@ cautious|adj.|ระมัดระวัง|s|
 diligent|adj.|ขยัน|s|
 indifferent|adj.|ไม่สนใจ, เฉยเมย|s|
 resentful|adj.|ขุ่นเคือง|s|
-`},
-{ id: 'work', name: 'เรียน งาน อีเมล', icon: '💼', data: `
+`},{id:"work",name:"เรียน งาน อีเมล",icon:"💼",data:`
 registration|n.|การลงทะเบียน|e|
 enclosed|adj.|ที่แนบมาด้วย|e|attach
 attach|v.|แนบ|m|attach
@@ -187,8 +181,7 @@ promote|v.|เลื่อนตำแหน่ง, ส่งเสริม|m|p
 resign|v.|ลาออก|s|
 workload|n.|ปริมาณงาน|s|
 confidential|adj.|เป็นความลับ|m|
-`},
-{ id: 'travel', name: 'ท่องเที่ยว บริการ', icon: '✈️', data: `
+`},{id:"travel",name:"ท่องเที่ยว บริการ",icon:"✈️",data:`
 departure|n.|การออกเดินทาง|e|
 direction|n.|ทิศทาง|e|
 navigate|v.|นำทาง, หาเส้นทาง|e|
@@ -229,8 +222,7 @@ accessible|adj.|เข้าถึงได้|m|
 discount|n.|ส่วนลด|m|
 warranty|n.|การรับประกันสินค้า|s|
 voucher|n.|บัตรกำนัล|s|
-`},
-{ id: 'phrasal', name: 'Phrasal verb สำนวน', icon: '🧩', data: `
+`},{id:"phrasal",name:"Phrasal verb สำนวน",icon:"🧩",data:`
 look for|phr.v.|มองหา|e|search
 look up|phr.v.|ค้นหา (คำศัพท์/ข้อมูล)|s|search
 look after|phr.v.|ดูแล (คน/สัตว์)|e|
@@ -283,8 +275,7 @@ swamped|adj.|งานล้นมือ|m|
 in the same boat|idiom|ตกที่นั่งเดียวกัน|s|
 It's up to you.|phr.|แล้วแต่คุณ|m|
 I couldn't agree more.|phr.|เห็นด้วยอย่างยิ่ง|m|
-`},
-{ id: 'connector', name: 'คำเชื่อม', icon: '🔗', data: `
+`},{id:"connector",name:"คำเชื่อม",icon:"🔗",data:`
 whereas|conj.|ในขณะที่ (ใช้เปรียบเทียบ)|e|
 however|adv.|อย่างไรก็ตาม|m|
 therefore|adv.|ดังนั้น|m|therefore
@@ -312,8 +303,7 @@ for instance|phr.|ตัวอย่างเช่น|s|
 similarly|adv.|ในทำนองเดียวกัน|m|
 so that|conj.|เพื่อที่จะ|s|
 whether|conj.|ไม่ว่า...หรือไม่|m|
-`},
-{ id: 'tradition', name: 'ประเพณี ความเชื่อ ตำนาน', icon: '🏮', data: `
+`},{id:"tradition",name:"ประเพณี ความเชื่อ ตำนาน",icon:"🏮",data:`
 ancestor|n.|บรรพบุรุษ|e|
 eternity|n.|ชั่วนิรันดร์|e|
 worship|v.|บูชา, สักการะ|e|respect
@@ -353,8 +343,7 @@ spirit|n.|วิญญาณ, จิตใจ|s|
 betray|v.|ทรยศ|s|
 curse|n.|คำสาป|s|
 monarch|n.|กษัตริย์|s|
-`},
-{ id: 'environment', name: 'สิ่งแวดล้อม สังคม เทคโนโลยี', icon: '🌏', data: `
+`},{id:"environment",name:"สิ่งแวดล้อม สังคม เทคโนโลยี",icon:"🌏",data:`
 sustainable|adj.|ยั่งยืน|m|
 reduce|v.|ลด|m|reduce
 dwindle|v.|ลดน้อยลงเรื่อยๆ|e|reduce
@@ -411,8 +400,7 @@ welfare|n.|สวัสดิการ|s|
 population|n.|ประชากร|s|
 generation|n.|คนรุ่น (เดียวกัน)|m|
 crisis|n.|วิกฤต|m|
-`},
-{ id: 'business', name: 'การเงิน ธุรกิจ', icon: '💰', data: `
+`},{id:"business",name:"การเงิน ธุรกิจ",icon:"💰",data:`
 allowance|n.|เบี้ยเลี้ยง, ค่าขนม|m|
 capital|n.|เงินทุน|m|
 deflation|n.|ภาวะเงินฝืด|m|
@@ -450,8 +438,7 @@ acquire|v.|ได้มา, ซื้อกิจการ|m|buy
 salary|n.|เงินเดือน|m|
 savings|n.|เงินออม|m|
 financial|adj.|เกี่ยวกับการเงิน|m|
-`},
-{ id: 'academic', name: 'คำวิชาการ คำทั่วไป', icon: '📚', data: `
+`},{id:"academic",name:"คำวิชาการ คำทั่วไป",icon:"📚",data:`
 crucial|adj.|สำคัญยิ่ง|e|important
 significant|adj.|มีนัยสำคัญ, มาก|m|important
 essential|adj.|จำเป็นอย่างยิ่ง|m|important
@@ -548,8 +535,7 @@ unpredictable|adj.|คาดเดาไม่ได้|m|
 optimize|v.|ทำให้ดีที่สุด|m|
 ethical|adj.|ถูกหลักจริยธรรม|m|
 instant|adj.|ทันที|m|
-`},
-{ id: 'confused', name: 'คำที่สับสนง่าย', icon: '⚠️', data: `
+`},{id:"confused",name:"คำที่สับสนง่าย",icon:"⚠️",data:`
 affect|v.|ส่งผลต่อ|m|
 effect|n.|ผล, ผลกระทบ|m|effect
 accept|v.|ยอมรับ|m|accept
@@ -586,5 +572,4 @@ desert|n.|ทะเลทราย|s|
 dessert|n.|ของหวาน|s|
 personal|adj.|ส่วนตัว|s|
 personnel|n.|บุคลากร|s|
-`},
-];
+`}];

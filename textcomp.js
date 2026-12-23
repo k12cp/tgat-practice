@@ -1,177 +1,39 @@
-﻿// TGAT1 Text completion — บทความเติมคำ · ใช้ $, nav, back, esc, icon, store, practiced จาก index.html · วาดลง #vocab
-const TextComp = (() => {
-  const { shuffle, parsePassage, parse, SRC_LABEL } = VocabCore;
-  const BY = new Map(parse(VOCAB_CATS).map((x) => [x.w.toLowerCase(), x]));
-  const PER_ROUND = 8; // สนามจริง 7–8 ช่องต่อบทความ
-  const KEY = 'tgat-tc-v1';
-  const root = $('vocab');
-  const db = store.get(KEY, null) || { seen: {}, hist: [] }; // seen[ชื่อบทความ] = เลขช่องที่เคยเจอ
-  db.gs ||= {}; // gs[ด่าน] = [ถูก, ทั้งหมด] ของช่อง grammar
-  const MODES = { v: 'คำศัพท์', g: 'Grammar', mix: 'ผสม' };
-  const LV = ['', 'V. แท้', 'หลังคำนี้ใช้รูปไหน', 'ชนิดคำ', 'คำเชื่อม clause', 'บุพบทเฉพาะคำ']; // ตรงกับด่านใน Grammar
-  const save = () => store.set(KEY, db);
-  const word = (o) => BY.get(o.toLowerCase());
-
-  function render(html) { showOnly('vocab'); root.innerHTML = html; }
-  const on = (sel, fn) => root.querySelectorAll(sel).forEach((el) => el.addEventListener('click', fn));
-  const topbar = (title, right = '', ic = 'back') =>
-    `<div class="topbar"><button class="ib" data-back aria-label="${ic === 'x' ? 'ออก' : 'กลับ'}">${icon(ic)}</button>${title}${right}</div>`;
-  const pct = (h) => { const r = h.reduce((a, x) => a + x.r, 0), n = h.reduce((a, x) => a + x.n, 0); return n ? Math.round((100 * r) / n) : null; };
-
-  // ตัวกรองเหมือนตอนสร้าง session ในคลังศัพท์: ช่องจะถูกถามเมื่อคำตอบอยู่ในหมวด/ที่มาที่เลือก
-  const pick = { mode: 'v', cats: new Set(VOCAB_CATS.map((c) => c.id)), srcs: new Set(Object.keys(SRC_LABEL)), lv: new Set([1, 2, 3, 4, 5]) };
-  const PS = PASSAGES.map((p) => ({ p, parts: parsePassage(p.s) }));
-  const blanksOf = (parts) => parts.flatMap((x, i) => (typeof x === 'string' ? [] : [i]));
-  const eligible = ({ parts }) => blanksOf(parts).filter((i) => {
-    const b = parts[i];
-    if (b.g) return pick.mode !== 'v' && pick.lv.has(b.g);
-    if (pick.mode === 'g') return false;
-    const w = word(b.opts[0]); return pick.cats.has(w.cat) && pick.srcs.has(w.src);
-  });
-
-  // เลือกบทความที่ยังมีช่อง (ตามตัวกรอง) ไม่เคยเจอมากที่สุด แล้วเลือกช่องที่ยังไม่เคยเจอก่อน → วนครบทุกช่องก่อนจะเจอซ้ำ
-  function pickRound() {
-    const all = PS.map(({ p, parts }) => {
-      const idx = eligible({ parts }), seen = new Set(db.seen[p.t] || []);
-      return { p, parts, idx, fresh: idx.filter((i) => !seen.has(i)), old: idx.filter((i) => seen.has(i)) };
-    }).filter((x) => x.idx.length);
-    const best = Math.max(...all.map((x) => x.fresh.length));
-    const c = shuffle(all.filter((x) => x.fresh.length === best))[0];
-    if (!c.fresh.length) { c.fresh = c.old; c.old = []; db.seen[c.p.t] = db.seen[c.p.t].filter((i) => !c.idx.includes(i)); } // ช่องตามตัวกรองครบแล้ว เริ่มวนใหม่
-    const asked = [...shuffle(c.fresh), ...shuffle(c.old)].slice(0, PER_ROUND).sort((a, b) => a - b);
-    return { t: c.p.t, parts: c.parts, asked, m: pick.mode };
-  }
-
-  function setup() {
-    const h = db.hist;
-    const allOn = pick.cats.size === VOCAB_CATS.length;
-    const perCat = {}, perLv = {};
-    for (const { parts } of PS) for (const i of blanksOf(parts)) {
-      const b = parts[i];
-      if (b.g) { perLv[b.g] = (perLv[b.g] || 0) + 1; continue; }
-      const w = word(b.opts[0]); if (pick.srcs.has(w.src)) perCat[w.cat] = (perCat[w.cat] || 0) + 1;
-    }
-    const gRate = (d) => { const [r, n] = db.gs[d] || [0, 0]; return n ? ` · ถูก ${Math.round((100 * r) / n)}%` : ''; };
-    const counts = PS.map(eligible).map((x) => x.length), n = counts.reduce((a, b) => a + b, 0), np = counts.filter(Boolean).length;
-    render(`
-    ${topbar('<div class="title">Text completion</div>')}
+﻿const TextComp=(()=>{const{shuffle:j,parsePassage:D,parse:x,SRC_LABEL:E}=VocabCore,z=new Map(x(VOCAB_CATS).map(t=>[t.w.toLowerCase(),t])),M=8,V="tgat-tc-v1",m=$("vocab"),r=store.get(V,null)||{seen:{},hist:[]};r.gs||={};const B={v:"คำศัพท์",g:"Grammar",mix:"ผสม"},G=["","V. แท้","หลังคำนี้ใช้รูปไหน","ชนิดคำ","คำเชื่อม clause","บุพบทเฉพาะคำ"],Y=()=>store.set(V,r),w=t=>z.get(t.toLowerCase());function A(t){showOnly("vocab"),m.innerHTML=t}const g=(t,a)=>m.querySelectorAll(t).forEach(e=>e.addEventListener("click",a)),O=(t,a="",e="back")=>`<div class="topbar"><button class="ib" data-back aria-label="${e==="x"?"ออก":"กลับ"}">${icon(e)}</button>${t}${a}</div>`,T=t=>{const a=t.reduce((i,o)=>i+o.r,0),e=t.reduce((i,o)=>i+o.n,0);return e?Math.round(100*a/e):null},c={mode:"v",cats:new Set(VOCAB_CATS.map(t=>t.id)),srcs:new Set(Object.keys(E)),lv:new Set([1,2,3,4,5])},C=PASSAGES.map(t=>({p:t,parts:D(t.s)})),_=t=>t.flatMap((a,e)=>typeof a=="string"?[]:[e]),q=({parts:t})=>_(t).filter(a=>{const e=t[a];if(e.g)return c.mode!=="v"&&c.lv.has(e.g);if(c.mode==="g")return!1;const i=w(e.opts[0]);return c.cats.has(i.cat)&&c.srcs.has(i.src)});function H(){const t=C.map(({p:o,parts:d})=>{const h=q({parts:d}),l=new Set(r.seen[o.t]||[]);return{p:o,parts:d,idx:h,fresh:h.filter(s=>!l.has(s)),old:h.filter(s=>l.has(s))}}).filter(o=>o.idx.length),a=Math.max(...t.map(o=>o.fresh.length)),e=j(t.filter(o=>o.fresh.length===a))[0];e.fresh.length||(e.fresh=e.old,e.old=[],r.seen[e.p.t]=r.seen[e.p.t].filter(o=>!e.idx.includes(o)));const i=[...j(e.fresh),...j(e.old)].slice(0,M).sort((o,d)=>o-d);return{t:e.p.t,parts:e.parts,asked:i,m:c.mode}}function k(){const t=r.hist,a=c.cats.size===VOCAB_CATS.length,e={},i={};for(const{parts:s}of C)for(const n of _(s)){const b=s[n];if(b.g){i[b.g]=(i[b.g]||0)+1;continue}const p=w(b.opts[0]);c.srcs.has(p.src)&&(e[p.cat]=(e[p.cat]||0)+1)}const o=s=>{const[n,b]=r.gs[s]||[0,0];return b?` · ถูก ${Math.round(100*n/b)}%`:""},d=C.map(q).map(s=>s.length),h=d.reduce((s,n)=>s+n,0),l=d.filter(Boolean).length;A(`
+    ${O('<div class="title">Text completion</div>')}
     <main>
-      <p class="muted" style="margin:.2rem 0 0">บทความสั้นแนวข้อสอบ TGAT1 เติมสูงสุด ${PER_ROUND} ช่อง ช่องละ 4 ตัวเลือก · บทความแต่งใหม่ ไม่ใช่ข้อสอบจริง</p>
+      <p class="muted" style="margin:.2rem 0 0">บทความสั้นแนวข้อสอบ TGAT1 เติมสูงสุด ${M} ช่อง ช่องละ 4 ตัวเลือก · บทความแต่งใหม่ ไม่ใช่ข้อสอบจริง</p>
       <div class="h2">ประเภทช่อง</div>
-      <div class="seg">${Object.entries(MODES).map(([k, l]) => `<button data-mode="${k}" aria-pressed="${pick.mode === k}">${l}</button>`).join('')}</div>
-      ${pick.mode === 'v' ? '' : `<div class="h2">ด่าน Grammar · ตัวเลขคือจำนวนช่อง</div>
-      <div class="chips">${[1, 2, 3, 4, 5].map((d) => `<button class="chip" data-lv="${d}" aria-pressed="${pick.lv.has(d)}">${d}. ${LV[d]}<span class="n">${perLv[d] || 0}${gRate(d)}</span></button>`).join('')}</div>`}
-      ${pick.mode === 'g' ? '' : `<div class="h2">หมวดคำศัพท์ · ตัวเลขคือจำนวนช่อง</div>
+      <div class="seg">${Object.entries(B).map(([s,n])=>`<button data-mode="${s}" aria-pressed="${c.mode===s}">${n}</button>`).join("")}</div>
+      ${c.mode==="v"?"":`<div class="h2">ด่าน Grammar · ตัวเลขคือจำนวนช่อง</div>
+      <div class="chips">${[1,2,3,4,5].map(s=>`<button class="chip" data-lv="${s}" aria-pressed="${c.lv.has(s)}">${s}. ${G[s]}<span class="n">${i[s]||0}${o(s)}</span></button>`).join("")}</div>`}
+      ${c.mode==="g"?"":`<div class="h2">หมวดคำศัพท์ · ตัวเลขคือจำนวนช่อง</div>
       <div class="chips">
-        <button class="chip" id="mix" aria-pressed="${allOn}">ผสมทุกหมวด</button>
-        ${VOCAB_CATS.map((c) => `<button class="chip" data-cat="${c.id}" aria-pressed="${pick.cats.has(c.id)}">${c.name}<span class="n">${perCat[c.id] || 0}</span></button>`).join('')}
+        <button class="chip" id="mix" aria-pressed="${a}">ผสมทุกหมวด</button>
+        ${VOCAB_CATS.map(s=>`<button class="chip" data-cat="${s.id}" aria-pressed="${c.cats.has(s.id)}">${s.name}<span class="n">${e[s.id]||0}</span></button>`).join("")}
       </div>
       <div class="h2">ที่มาของคำ</div>
-      <div class="chips">${Object.entries(SRC_LABEL).map(([k, l]) => `<button class="chip" data-src="${k}" aria-pressed="${pick.srcs.has(k)}"><span class="badge ${k}">${l}</span></button>`).join('')}</div>`}
-      <p class="muted center" style="font-size:.9rem">${n ? `มี ${n} ช่อง ใน ${np} บทความ` : 'ไม่มีช่องตามตัวกรองนี้ เลือกหมวด/ที่มาเพิ่ม'}</p>
+      <div class="chips">${Object.entries(E).map(([s,n])=>`<button class="chip" data-src="${s}" aria-pressed="${c.srcs.has(s)}"><span class="badge ${s}">${n}</span></button>`).join("")}</div>`}
+      <p class="muted center" style="font-size:.9rem">${h?`มี ${h} ช่อง ใน ${l} บทความ`:"ไม่มีช่องตามตัวกรองนี้ เลือกหมวด/ที่มาเพิ่ม"}</p>
       <div class="stats" style="margin-top:1rem">
-        <div class="stat"><b>${h.length}</b><span>ชุดที่ทำ</span></div>
-        <div class="stat"><b>${pct(h) ?? '–'}${pct(h) === null ? '' : '%'}</b><span>ถูกรวม</span></div>
-        <div class="stat"><b>${Object.values(db.seen).reduce((a, s) => a + s.length, 0)}</b><span>ช่องที่เคยเจอ</span></div>
+        <div class="stat"><b>${t.length}</b><span>ชุดที่ทำ</span></div>
+        <div class="stat"><b>${T(t)??"–"}${T(t)===null?"":"%"}</b><span>ถูกรวม</span></div>
+        <div class="stat"><b>${Object.values(r.seen).reduce((s,n)=>s+n.length,0)}</b><span>ช่องที่เคยเจอ</span></div>
       </div>
-      ${h.length ? `<div class="h2">ล่าสุด</div><ul class="wl">${h.slice(0, 5).map((x) => `<li><div class="wd">${esc(x.t)}<div class="th">${x.d}</div></div><span class="sc">${x.r}/${x.n}</span></li>`).join('')}</ul>` : ''}
+      ${t.length?`<div class="h2">ล่าสุด</div><ul class="wl">${t.slice(0,5).map(s=>`<li><div class="wd">${esc(s.t)}<div class="th">${s.d}</div></div><span class="sc">${s.r}/${s.n}</span></li>`).join("")}</ul>`:""}
     </main>
-    <footer><button class="btn pri" id="go" ${n ? '' : 'disabled'}>${icon('play')}เริ่มบทความ</button></footer>`);
-    on('[data-mode]', (e) => { pick.mode = e.currentTarget.dataset.mode; setup(); });
-    on('[data-lv]', (e) => { const d = +e.currentTarget.dataset.lv; pick.lv.has(d) ? pick.lv.delete(d) : pick.lv.add(d); setup(); });
-    on('#mix', () => { allOn ? pick.cats.clear() : VOCAB_CATS.forEach((c) => pick.cats.add(c.id)); setup(); });
-    on('[data-cat]', (e) => { const c = e.currentTarget.dataset.cat; pick.cats.has(c) ? pick.cats.delete(c) : pick.cats.add(c); setup(); });
-    on('[data-src]', (e) => { const k = e.currentTarget.dataset.src; pick.srcs.has(k) ? pick.srcs.delete(k) : pick.srcs.add(k); setup(); });
-    on('#go', () => nav(() => play(pickRound())));
-  }
-
-  function play(round) {
-    const { t, parts, asked } = round;
-    const opts = Object.fromEntries(asked.map((i) => [i, shuffle(parts[i].opts)])); // สุ่มลำดับครั้งเดียวต่อรอบ
-    const got = {}; // เลขช่อง → ตัวเลือกที่ตอบ
-    let k = 0, locked = false;
-
-    const text = () => parts.map((x, i) => {
-      if (typeof x === 'string') return esc(x);
-      const a = x.opts[0];
-      if (!asked.includes(i)) return esc(a); // ช่องที่ไม่ได้ถาม เติมคำให้เลย
-      const n = asked.indexOf(i) + 1;
-      if (i in got) return `<span class="blank ${got[i] === a ? 'ok' : 'bad'}"><i>${n}</i>${esc(a)}</span>`;
-      return `<span class="blank${i === asked[k] ? ' cur' : ''}"><i>${n}</i>&ensp;&ensp;&ensp;&ensp;</span>`;
-    }).join('');
-
-    function draw() {
-      if (k >= asked.length) return finish();
-      const i = asked[k];
-      locked = false;
-      render(`
-      ${topbar(`<div class="sub">ช่อง ${k + 1}/${asked.length} · ถูก ${Object.entries(got).filter(([j, o]) => o === parts[j].opts[0]).length}</div>`, '<span style="width:2.9rem"></span>', 'x')}
-      <div class="progress"><i style="width:${Math.round((100 * k) / asked.length)}%"></i></div>
-      <main><h2 class="tc-title">${esc(t)}</h2><p class="passage">${text()}</p></main>
-      <footer><div class="opts">${opts[i].map((o, j) => `<button class="opt" data-j="${j}"><span class="bub">${j + 1}</span><span>${esc(o)}</span></button>`).join('')}</div></footer>`);
-      root.querySelector('.blank.cur')?.scrollIntoView({ block: 'center' });
-      on('[data-j]', (e) => {
-        if (locked) return;
-        locked = true;
-        const b = parts[i], pick = opts[i][+e.currentTarget.dataset.j], a = b.opts[0], ok = pick === a;
-        got[i] = pick;
-        if (b.g) { const s = (db.gs[b.g] ||= [0, 0]); s[0] += ok; s[1]++; }
-        else Vocab.mark(word(a).w, ok); // นับเข้าสถิติคำของคลังศัพท์ด้วย → ไปโผล่ใน "คำที่เคยผิด"
-        practiced();
-        root.querySelectorAll('[data-j]').forEach((b) => {
-          const o = opts[i][+b.dataset.j];
-          if (o === a) b.classList.add('ok'); else if (o === pick) b.classList.add('bad');
-        });
-        root.querySelector('.passage').innerHTML = text();
-        if (ok) return setTimeout(() => { k++; draw(); }, 650);
-        navigator.vibrate?.([60, 50, 60]);
-        // เฉลยไว้เหนือตัวเลือก (อยู่ในจอเสมอ) ไม่เลื่อนบทความหนีช่องที่เพิ่งตอบ
-        root.querySelector('footer').insertAdjacentHTML('afterbegin', `<p class="muted" style="font-size:.9rem;margin:0">${b.g ? `<b>${esc(a)}</b> · ${esc(b.why)}` : `${esc(a)} = ${esc(word(a).th)} · ${esc(pick)} = ${esc(word(pick).th)}`}<br>แตะตรงไหนก็ได้เพื่อไปช่องต่อไป</p>`);
-        root.insertAdjacentHTML('beforeend', '<button class="tapnext" aria-label="ไปช่องต่อไป"></button>');
-        root.querySelector('.tapnext').onclick = () => { k++; draw(); };
-      });
-    }
-
-    function finish() {
-      const r = asked.filter((i) => got[i] === parts[i].opts[0]).length;
-      db.seen[t] = [...new Set([...(db.seen[t] || []), ...asked])];
-      db.hist.unshift({ t, r, n: asked.length, m: round.m, d: new Date().toLocaleDateString('th-TH', { day: 'numeric', month: 'short' }) });
-      db.hist = db.hist.slice(0, 50);
-      save();
-      nav(() => result(round, got, r), true);
-    }
-    draw();
-  }
-
-  function result(round, got, r) {
-    const { t, parts, asked } = round;
-    const miss = asked.filter((i) => got[i] !== parts[i].opts[0]);
-    render(`
-    ${topbar('<div class="title">จบบทความ</div>')}
+    <footer><button class="btn pri" id="go" ${h?"":"disabled"}>${icon("play")}เริ่มบทความ</button></footer>`),g("[data-mode]",s=>{c.mode=s.currentTarget.dataset.mode,k()}),g("[data-lv]",s=>{const n=+s.currentTarget.dataset.lv;c.lv.has(n)?c.lv.delete(n):c.lv.add(n),k()}),g("#mix",()=>{a?c.cats.clear():VOCAB_CATS.forEach(s=>c.cats.add(s.id)),k()}),g("[data-cat]",s=>{const n=s.currentTarget.dataset.cat;c.cats.has(n)?c.cats.delete(n):c.cats.add(n),k()}),g("[data-src]",s=>{const n=s.currentTarget.dataset.src;c.srcs.has(n)?c.srcs.delete(n):c.srcs.add(n),k()}),g("#go",()=>nav(()=>P(H())))}function P(t){const{t:a,parts:e,asked:i}=t,o=Object.fromEntries(i.map(p=>[p,j(e[p].opts)])),d={};let h=0,l=!1;const s=()=>e.map((p,u)=>{if(typeof p=="string")return esc(p);const v=p.opts[0];if(!i.includes(u))return esc(v);const f=i.indexOf(u)+1;return u in d?`<span class="blank ${d[u]===v?"ok":"bad"}"><i>${f}</i>${esc(v)}</span>`:`<span class="blank${u===i[h]?" cur":""}"><i>${f}</i>&ensp;&ensp;&ensp;&ensp;</span>`}).join("");function n(){if(h>=i.length)return b();const p=i[h];l=!1,A(`
+      ${O(`<div class="sub">ช่อง ${h+1}/${i.length} · ถูก ${Object.entries(d).filter(([u,v])=>v===e[u].opts[0]).length}</div>`,'<span style="width:2.9rem"></span>',"x")}
+      <div class="progress"><i style="width:${Math.round(100*h/i.length)}%"></i></div>
+      <main><h2 class="tc-title">${esc(a)}</h2><p class="passage">${s()}</p></main>
+      <footer><div class="opts">${o[p].map((u,v)=>`<button class="opt" data-j="${v}"><span class="bub">${v+1}</span><span>${esc(u)}</span></button>`).join("")}</div></footer>`),m.querySelector(".blank.cur")?.scrollIntoView({block:"center"}),g("[data-j]",u=>{if(l)return;l=!0;const v=e[p],f=o[p][+u.currentTarget.dataset.j],S=v.opts[0],L=f===S;if(d[p]=f,v.g){const y=r.gs[v.g]||=[0,0];y[0]+=L,y[1]++}else Vocab.mark(w(S).w,L);if(practiced(),m.querySelectorAll("[data-j]").forEach(y=>{const R=o[p][+y.dataset.j];R===S?y.classList.add("ok"):R===f&&y.classList.add("bad")}),m.querySelector(".passage").innerHTML=s(),L)return setTimeout(()=>{h++,n()},650);navigator.vibrate?.([60,50,60]),m.querySelector("footer").insertAdjacentHTML("afterbegin",`<p class="muted" style="font-size:.9rem;margin:0">${v.g?`<b>${esc(S)}</b> · ${esc(v.why)}`:`${esc(S)} = ${esc(w(S).th)} · ${esc(f)} = ${esc(w(f).th)}`}<br>แตะตรงไหนก็ได้เพื่อไปช่องต่อไป</p>`),m.insertAdjacentHTML("beforeend",'<button class="tapnext" aria-label="ไปช่องต่อไป"></button>'),m.querySelector(".tapnext").onclick=()=>{h++,n()}})}function b(){const p=i.filter(u=>d[u]===e[u].opts[0]).length;r.seen[a]=[...new Set([...r.seen[a]||[],...i])],r.hist.unshift({t:a,r:p,n:i.length,m:t.m,d:new Date().toLocaleDateString("th-TH",{day:"numeric",month:"short"})}),r.hist=r.hist.slice(0,50),Y(),nav(()=>I(t,d,p),!0)}n()}function I(t,a,e){const{t:i,parts:o,asked:d}=t,h=d.filter(l=>a[l]!==o[l].opts[0]);A(`
+    ${O('<div class="title">จบบทความ</div>')}
     <main>
-      <div class="big-score" style="color:${r / asked.length >= 0.7 ? 'var(--ok)' : 'var(--ink)'}">${r}/${asked.length}</div>
-      ${miss.length ? `<div class="h2">ช่องที่ผิด</div><ul class="wl">${miss.map((i) => {
-        const b = parts[i];
-        if (b.g) return `<li><div class="wd"><span class="w">${esc(b.opts[0])}</span> <span class="p">ด่าน ${b.g}</span><div class="th">${esc(b.why)} · ตอบ ${esc(got[i])}</div></div></li>`;
-        const a = word(b.opts[0]), p = word(got[i]); return `<li><div class="wd"><span class="w">${esc(a.w)}</span> <span class="p">${a.pos}</span><div class="th">${esc(a.th)} · ตอบ ${esc(p.w)} = ${esc(p.th)}</div></div></li>`;
-      }).join('')}</ul>` : ''}
-      <div class="h2">${esc(t)}</div>
-      <p class="passage">${parts.map((x, i) => typeof x === 'string' ? esc(x) : asked.includes(i) ? `<span class="blank ${got[i] === x.opts[0] ? 'ok' : 'bad'}"><i>${asked.indexOf(i) + 1}</i>${esc(x.opts[0])}</span>` : esc(x.opts[0])).join('')}</p>
+      <div class="big-score" style="color:${e/d.length>=.7?"var(--ok)":"var(--ink)"}">${e}/${d.length}</div>
+      ${h.length?`<div class="h2">ช่องที่ผิด</div><ul class="wl">${h.map(l=>{const s=o[l];if(s.g)return`<li><div class="wd"><span class="w">${esc(s.opts[0])}</span> <span class="p">ด่าน ${s.g}</span><div class="th">${esc(s.why)} · ตอบ ${esc(a[l])}</div></div></li>`;const n=w(s.opts[0]),b=w(a[l]);return`<li><div class="wd"><span class="w">${esc(n.w)}</span> <span class="p">${n.pos}</span><div class="th">${esc(n.th)} · ตอบ ${esc(b.w)} = ${esc(b.th)}</div></div></li>`}).join("")}</ul>`:""}
+      <div class="h2">${esc(i)}</div>
+      <p class="passage">${o.map((l,s)=>typeof l=="string"?esc(l):d.includes(s)?`<span class="blank ${a[s]===l.opts[0]?"ok":"bad"}"><i>${d.indexOf(s)+1}</i>${esc(l.opts[0])}</span>`:esc(l.opts[0])).join("")}</p>
     </main>
-    <footer><div class="row"><button class="btn" id="done">${icon('check')}เสร็จ</button><button class="btn pri" id="again">${icon('again')}บทความต่อไป</button></div></footer>`);
-    on('#done', back);
-    on('#again', () => nav(() => play(pickRound()), true));
-  }
-
-  return {
-    setup,
-    summary: () => (db.hist.length ? `ทำแล้ว ${db.hist.length} บทความ · ถูก ${pct(db.hist)}%` : `${PASSAGES.length} บทความ · คำศัพท์ Grammar ผสม`),
-    report() {
-      if (!db.hist.length) return '';
-      const gl = [1, 2, 3, 4, 5].filter((d) => db.gs[d]).map((d) => `ด่าน ${d} ${LV[d]} ${db.gs[d][0]}/${db.gs[d][1]}`);
-      return `TGAT1 Text completion: ${db.hist.length} บทความ, ถูก ${pct(db.hist)}%\n` +
-        (gl.length ? `ช่อง Grammar: ${gl.join(', ')}\n` : '') +
-        db.hist.slice(0, 10).map((x) => `- ${x.d} [${MODES[x.m || 'v']}] ${x.t}: ${x.r}/${x.n}`).join('\n');
-    },
-  };
-})();
+    <footer><div class="row"><button class="btn" id="done">${icon("check")}เสร็จ</button><button class="btn pri" id="again">${icon("again")}บทความต่อไป</button></div></footer>`),g("#done",back),g("#again",()=>nav(()=>P(H()),!0))}return{setup:k,summary:()=>r.hist.length?`ทำแล้ว ${r.hist.length} บทความ · ถูก ${T(r.hist)}%`:`${PASSAGES.length} บทความ · คำศัพท์ Grammar ผสม`,report(){if(!r.hist.length)return"";const t=[1,2,3,4,5].filter(a=>r.gs[a]).map(a=>`ด่าน ${a} ${G[a]} ${r.gs[a][0]}/${r.gs[a][1]}`);return`TGAT1 Text completion: ${r.hist.length} บทความ, ถูก ${T(r.hist)}%
+`+(t.length?`ช่อง Grammar: ${t.join(", ")}
+`:"")+r.hist.slice(0,10).map(a=>`- ${a.d} [${B[a.m||"v"]}] ${a.t}: ${a.r}/${a.n}`).join(`
+`)}}})();
